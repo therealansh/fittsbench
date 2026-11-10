@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fittsbench"
+version = "0.1.0"
+description = "Incremental, offline analysis of FittsBench browser sessions"
+requires-python = ">=3.11"
+dependencies = ["matplotlib>=3.8,<4"]
+
+[tool.setuptools.packages.find]
+include = ["fittsbench*"]

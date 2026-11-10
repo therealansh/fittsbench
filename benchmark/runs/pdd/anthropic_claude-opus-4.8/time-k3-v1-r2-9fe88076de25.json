@@ -1,0 +1,148 @@
+{
+  "geometry": [
+    {
+      "cond_id": "ID2_D353",
+      "distance": 353.0,
+      "distance_px": 1275.0,
+      "geom_units": "mm",
+      "id_shannon": 1.996940200250942,
+      "nominal_id": 2.0,
+      "width": 118.0,
+      "width_px": 425.0
+    },
+    {
+      "cond_id": "ID4_D353",
+      "distance": 353.0,
+      "distance_px": 1275.0,
+      "geom_units": "mm",
+      "id_shannon": 4.00191720299429,
+      "nominal_id": 4.0,
+      "width": 23.5,
+      "width_px": 85.0
+    },
+    {
+      "cond_id": "ID6_D353",
+      "distance": 353.0,
+      "distance_px": 1275.0,
+      "geom_units": "mm",
+      "id_shannon": 6.016104293605884,
+      "nominal_id": 6.0,
+      "width": 5.54,
+      "width_px": 20.0
+    },
+    {
+      "cond_id": "ID8_D212",
+      "distance": 212.0,
+      "distance_px": 765.0,
+      "geom_units": "mm",
+      "id_shannon": 8.002374472165224,
+      "nominal_id": 8.0,
+      "width": 0.83,
+      "width_px": 3.0
+    },
+    {
+      "cond_id": "ID8_D353",
+      "distance": 353.0,
+      "distance_px": 1275.0,
+      "geom_units": "mm",
+      "id_shannon": 8.004485108168133,
+      "nominal_id": 8.0,
+      "width": 1.38,
+      "width_px": 5.0
+    }
+  ],
+  "model_id": "anthropic/claude-opus-4.8",
+  "model_params": {
+    "created": 1788731655,
+    "id": "gen-1788731655-2vy1FV3dyaAp4Tt3Kswy",
+    "max_completion_tokens": 4096,
+    "model": "anthropic/claude-opus-4.8",
+    "object": "chat.completion",
+    "pin": null,
+    "provider": "Claude Platform on AWS",
+    "served_model": "anthropic/claude-opus-4.8",
+    "served_provider": "Claude Platform on AWS",
+    "service_tier": "default",
+    "usage": {
+      "completion_tokens": 738,
+      "completion_tokens_details": {
+        "audio_tokens": 0,
+        "image_tokens": 0,
+        "reasoning_tokens": 0
+      },
+      "cost": 0.021125,
+      "cost_details": {
+        "upstream_inference_completions_cost": 0.01845,
+        "upstream_inference_cost": 0.021125,
+        "upstream_inference_prompt_cost": 0.002675
+      },
+      "is_byok": false,
+      "prompt_tokens": 535,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "video_tokens": 0
+      },
+      "total_tokens": 1273
+    }
+  },
+  "note": "",
+  "parse_status": "ok",
+  "predictions": [
+    {
+      "cond_id": "ID2_D353",
+      "value": 467.7
+    },
+    {
+      "cond_id": "ID4_D353",
+      "value": 856.9
+    },
+    {
+      "cond_id": "ID6_D353",
+      "value": 1247.9
+    },
+    {
+      "cond_id": "ID8_D212",
+      "value": 1633.5
+    },
+    {
+      "cond_id": "ID8_D353",
+      "value": 1634.1
+    }
+  ],
+  "provider": "openrouter",
+  "raw_text": "Using Fitts's law, I calibrate with the measured data.\n\nID = log2(D/W + 1)\n\nFor D=212:\n- ID2: log2(212/70.6+1) = log2(4.003) = 2.001, T=449.85\n- ID4: log2(212/14.1+1) = log2(16.035) = 4.003, T=894.269\n- ID6: log2(212/3.32+1) = log2(64.855) = 6.019, T=1230.02\n\nLinear regression: slope b, intercept a.\nPoints: (2.001, 449.85), (4.003, 894.269), (6.019, 1230.02)\n\nMean ID = 4.008, Mean T = 858.05\nSxy: (2.001-4.008)(449.85-858.05)=(-2.007)(-408.2)=819.3\n(4.003-4.008)(894.269-858.05)=(-0.005)(36.22)=-0.18\n(6.019-4.008)(1230.02-858.05)=(2.011)(371.97)=748.03\nSum=1567.15\nSxx: 4.028+0.000025+4.044=8.072\nb=194.15, a=858.05-194.15*4.008=79.96\n\nNow predictions (D=353):\n- ID2_D353: log2(353/118+1)=log2(3.992)=1.997 \u2192 79.96+194.15*1.997=467.7\n- ID4_D353: log2(353/23.5+1)=log2(16.02)=4.002 \u2192 856.9\n- ID6_D353: log2(353/5.54+1)=log2(64.72)=6.016 \u2192 1247.9\n- ID8_D212: log2(212/0.83+1)=log2(256.4)=8.002 \u2192 1633.5\n- ID8_D353: log2(353/1.38+1)=log2(256.8)=8.005 \u2192 1634.1\n\n{\"predictions\":[{\"cond_id\":\"ID2_D353\",\"time_ms\":467.7},{\"cond_id\":\"ID4_D353\",\"time_ms\":856.9},{\"cond_id\":\"ID6_D353\",\"time_ms\":1247.9},{\"cond_id\":\"ID8_D212\",\"time_ms\":1633.5},{\"cond_id\":\"ID8_D353\",\"time_ms\":1634.1}]}",
+  "spec": {
+    "anchor_cond_ids": [
+      "ID6_D212",
+      "ID2_D212",
+      "ID4_D212"
+    ],
+    "dataset": "pdd",
+    "model": "anthropic/claude-opus-4.8",
+    "n_anchors": 3,
+    "prompt": "You are estimating human pointing performance in a controlled experiment.\nDevice: mouse, constant gain 4.36, cursor constrained to horizontal movement.\nInstruction: click the targets as fast as possible while maintaining an error rate below 5%.\n\nMeasured results from the same experiment, for calibration:\n- id ID2_D212\n  Target-centre distance: 212 mm\n  Target width: 70.6 mm\n  measured: 449.85 ms\n- id ID4_D212\n  Target-centre distance: 212 mm\n  Target width: 14.1 mm\n  measured: 894.269 ms\n- id ID6_D212\n  Target-centre distance: 212 mm\n  Target width: 3.32 mm\n  measured: 1230.02 ms\n\nPredict the mean time in milliseconds to complete one selection for each of the following conditions.\n- id ID2_D353\n  Target-centre distance: 353 mm\n  Target width: 118 mm\n- id ID4_D353\n  Target-centre distance: 353 mm\n  Target width: 23.5 mm\n- id ID6_D353\n  Target-centre distance: 353 mm\n  Target width: 5.54 mm\n- id ID8_D212\n  Target-centre distance: 212 mm\n  Target width: 0.83 mm\n- id ID8_D353\n  Target-centre distance: 353 mm\n  Target width: 1.38 mm\n\nRespond with JSON only. No prose, no code fences.\n{\"predictions\":[{\"cond_id\":\"<id>\",\"time_ms\":<number>}, ...]} with exactly 5 entries, one per condition id given above.",
+    "prompt_version": "v1",
+    "protocol_version": 1,
+    "repeat": 2,
+    "run_id": "9fe88076de25",
+    "scored_cond_ids": [
+      "ID2_D353",
+      "ID4_D353",
+      "ID6_D353",
+      "ID8_D212",
+      "ID8_D353"
+    ],
+    "split_seed": 518,
+    "task": "time",
+    "time_var": "pdd_click_to_click"
+  },
+  "time_base_provenance": "",
+  "timestamp_utc": "2026-09-06T21:54:24Z",
+  "usage": {
+    "completion_tokens": 738,
+    "latency_ms": 8845.702999969944,
+    "prompt_tokens": 535
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "figure": "figure1_collected_phone_including",
+  "git_sha": "800595bc91da82043de6a07d24bc56aa23591183",
+  "runs": [
+    "14577227b84d",
+    "438f156724a0",
+    "44a0e055216d",
+    "47755da8f40e",
+    "48c0b5532e0c",
+    "4dbc5eb17994",
+    "5a486fad831e",
+    "5cd15fd2bdfc",
+    "65158ab4a482",
+    "7fc928ee5e53",
+    "8a1a44def653",
+    "9af836afdfed",
+    "a3de91fe010c",
+    "a517fe63f542",
+    "ac22f8bd8e10",
+    "b6e47ffb2300",
+    "c645af8b60fd",
+    "fd27cf16822b"
+  ],
+  "sources": "data/README.md"
+}

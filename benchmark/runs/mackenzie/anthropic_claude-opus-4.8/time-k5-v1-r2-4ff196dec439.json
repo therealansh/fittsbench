@@ -1,0 +1,240 @@
+{
+  "geometry": [
+    {
+      "cond_id": "A8W4",
+      "distance": 8.0,
+      "distance_px": 64.0,
+      "geom_units": "experimental_units",
+      "id_shannon": 1.584962500721156,
+      "nominal_id": 2.0,
+      "width": 4.0,
+      "width_px": 32.0
+    },
+    {
+      "cond_id": "A8W2",
+      "distance": 8.0,
+      "distance_px": 64.0,
+      "geom_units": "experimental_units",
+      "id_shannon": 2.321928094887362,
+      "nominal_id": 3.0,
+      "width": 2.0,
+      "width_px": 16.0
+    },
+    {
+      "cond_id": "A32W8",
+      "distance": 32.0,
+      "distance_px": 256.0,
+      "geom_units": "experimental_units",
+      "id_shannon": 2.321928094887362,
+      "nominal_id": 3.0,
+      "width": 8.0,
+      "width_px": 64.0
+    },
+    {
+      "cond_id": "A8W1",
+      "distance": 8.0,
+      "distance_px": 64.0,
+      "geom_units": "experimental_units",
+      "id_shannon": 3.169925001442312,
+      "nominal_id": 4.0,
+      "width": 1.0,
+      "width_px": 8.0
+    },
+    {
+      "cond_id": "A32W4",
+      "distance": 32.0,
+      "distance_px": 256.0,
+      "geom_units": "experimental_units",
+      "id_shannon": 3.169925001442312,
+      "nominal_id": 4.0,
+      "width": 4.0,
+      "width_px": 32.0
+    },
+    {
+      "cond_id": "A64W8",
+      "distance": 64.0,
+      "distance_px": 512.0,
+      "geom_units": "experimental_units",
+      "id_shannon": 3.169925001442312,
+      "nominal_id": 4.0,
+      "width": 8.0,
+      "width_px": 64.0
+    },
+    {
+      "cond_id": "A16W1",
+      "distance": 16.0,
+      "distance_px": 128.0,
+      "geom_units": "experimental_units",
+      "id_shannon": 4.087462841250339,
+      "nominal_id": 5.0,
+      "width": 1.0,
+      "width_px": 8.0
+    },
+    {
+      "cond_id": "A32W2",
+      "distance": 32.0,
+      "distance_px": 256.0,
+      "geom_units": "experimental_units",
+      "id_shannon": 4.087462841250339,
+      "nominal_id": 5.0,
+      "width": 2.0,
+      "width_px": 16.0
+    },
+    {
+      "cond_id": "A64W4",
+      "distance": 64.0,
+      "distance_px": 512.0,
+      "geom_units": "experimental_units",
+      "id_shannon": 4.087462841250339,
+      "nominal_id": 5.0,
+      "width": 4.0,
+      "width_px": 32.0
+    },
+    {
+      "cond_id": "A32W1",
+      "distance": 32.0,
+      "distance_px": 256.0,
+      "geom_units": "experimental_units",
+      "id_shannon": 5.044394119358453,
+      "nominal_id": 6.0,
+      "width": 1.0,
+      "width_px": 8.0
+    },
+    {
+      "cond_id": "A64W2",
+      "distance": 64.0,
+      "distance_px": 512.0,
+      "geom_units": "experimental_units",
+      "id_shannon": 5.044394119358453,
+      "nominal_id": 6.0,
+      "width": 2.0,
+      "width_px": 16.0
+    }
+  ],
+  "model_id": "anthropic/claude-opus-4.8",
+  "model_params": {
+    "created": 1788731499,
+    "id": "gen-1788731499-zLsUniYBfXdmvOxEsVBg",
+    "max_completion_tokens": 8192,
+    "model": "anthropic/claude-opus-4.8",
+    "object": "chat.completion",
+    "pin": null,
+    "provider": "Claude Platform on AWS",
+    "served_model": "anthropic/claude-opus-4.8",
+    "served_provider": "Claude Platform on AWS",
+    "service_tier": "default",
+    "usage": {
+      "completion_tokens": 997,
+      "completion_tokens_details": {
+        "audio_tokens": 0,
+        "image_tokens": 0,
+        "reasoning_tokens": 0
+      },
+      "cost": 0.02895,
+      "cost_details": {
+        "upstream_inference_completions_cost": 0.024925,
+        "upstream_inference_cost": 0.02895,
+        "upstream_inference_prompt_cost": 0.004025
+      },
+      "is_byok": false,
+      "prompt_tokens": 805,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "video_tokens": 0
+      },
+      "total_tokens": 1802
+    }
+  },
+  "note": "",
+  "parse_status": "ok",
+  "predictions": [
+    {
+      "cond_id": "A8W4",
+      "value": 344.0
+    },
+    {
+      "cond_id": "A8W2",
+      "value": 474.0
+    },
+    {
+      "cond_id": "A32W8",
+      "value": 474.0
+    },
+    {
+      "cond_id": "A8W1",
+      "value": 624.0
+    },
+    {
+      "cond_id": "A32W4",
+      "value": 624.0
+    },
+    {
+      "cond_id": "A64W8",
+      "value": 624.0
+    },
+    {
+      "cond_id": "A16W1",
+      "value": 786.0
+    },
+    {
+      "cond_id": "A32W2",
+      "value": 786.0
+    },
+    {
+      "cond_id": "A64W4",
+      "value": 786.0
+    },
+    {
+      "cond_id": "A32W1",
+      "value": 955.0
+    },
+    {
+      "cond_id": "A64W2",
+      "value": 955.0
+    }
+  ],
+  "provider": "openrouter",
+  "raw_text": "I'll fit Fitts's law: MT = a + b\u00b7log2(A/W + 1)\n\nLet me compute the index of difficulty (ID) for calibration points:\n- A8W8: log2(64/64+1)=log2(2)=1.0 \u2192 254\n- A16W8: log2(128/64+1)=log2(3)=1.585 \u2192 344\n- A16W4: log2(128/32+1)=log2(5)=2.322 \u2192 472\n- A16W2: log2(128/16+1)=log2(9)=3.170 \u2192 603\n- A64W1: log2(512/8+1)=log2(65)=6.022 \u2192 1137\n\nLinear regression: mean ID=2.820, mean MT=562.\nSlope b\u2248 \u03a3(ID-ID\u0304)(MT-MT\u0304)/\u03a3(ID-ID\u0304)\u00b2\nDeviations: (-1.82,-308),(-1.235,-218),(-0.498,-90),(0.35,41),(3.202,575)\nNumerator: 560.6+269.2+44.8+14.4+1841=2730\nDenominator: 3.312+1.525+0.248+0.1225+10.25=15.46\nb\u2248176.6, a=562-176.6\u00b72.820=562-498=64\n\nMT = 64 + 176.6\u00b7ID\n\n- A8W4: log2(64/32+1)=log2(3)=1.585 \u2192 64+280=344\n- A8W2: log2(64/16+1)=log2(5)=2.322 \u2192 64+410=474\n- A32W8: log2(256/64+1)=log2(5)=2.322 \u2192 474\n- A8W1: log2(64/8+1)=log2(9)=3.170 \u2192 64+560=624\n- A32W4: log2(256/32+1)=log2(9)=3.170 \u2192 624\n- A64W8: log2(512/64+1)=log2(9)=3.170 \u2192 624\n- A16W1: log2(128/8+1)=log2(17)=4.087 \u2192 64+722=786\n- A32W2: log2(256/16+1)=log2(17)=4.087 \u2192 786\n- A64W4: log2(512/32+1)=log2(17)=4.087 \u2192 786\n- A32W1: log2(256/8+1)=log2(33)=5.044 \u2192 64+891=955\n- A64W2: log2(512/16+1)=log2(33)=5.044 \u2192 955\n\n{\"predictions\":[{\"cond_id\":\"A8W4\",\"time_ms\":344},{\"cond_id\":\"A8W2\",\"time_ms\":474},{\"cond_id\":\"A32W8\",\"time_ms\":474},{\"cond_id\":\"A8W1\",\"time_ms\":624},{\"cond_id\":\"A32W4\",\"time_ms\":624},{\"cond_id\":\"A64W8\",\"time_ms\":624},{\"cond_id\":\"A16W1\",\"time_ms\":786},{\"cond_id\":\"A32W2\",\"time_ms\":786},{\"cond_id\":\"A64W4\",\"time_ms\":786},{\"cond_id\":\"A32W1\",\"time_ms\":955},{\"cond_id\":\"A64W2\",\"time_ms\":955}]}",
+  "spec": {
+    "anchor_cond_ids": [
+      "A16W2",
+      "A64W1",
+      "A8W8",
+      "A16W8",
+      "A16W4"
+    ],
+    "dataset": "mackenzie",
+    "model": "anthropic/claude-opus-4.8",
+    "n_anchors": 5,
+    "prompt": "You are estimating human pointing performance in a controlled experiment.\nDevice: stylus on a digitising tablet, serial point-select task.\nInstruction: tap alternately between the two targets as quickly and accurately as possible.\n\nMeasured results from the same experiment, for calibration:\n- id A8W8\n  Target-centre distance: 64 pixels\n  Target width: 64 pixels\n  measured: 254 ms\n- id A16W8\n  Target-centre distance: 128 pixels\n  Target width: 64 pixels\n  measured: 344 ms\n- id A16W4\n  Target-centre distance: 128 pixels\n  Target width: 32 pixels\n  measured: 472 ms\n- id A16W2\n  Target-centre distance: 128 pixels\n  Target width: 16 pixels\n  measured: 603 ms\n- id A64W1\n  Target-centre distance: 512 pixels\n  Target width: 8 pixels\n  measured: 1137 ms\n\nPredict the mean time in milliseconds to complete one selection for each of the following conditions.\n- id A8W4\n  Target-centre distance: 64 pixels\n  Target width: 32 pixels\n- id A8W2\n  Target-centre distance: 64 pixels\n  Target width: 16 pixels\n- id A32W8\n  Target-centre distance: 256 pixels\n  Target width: 64 pixels\n- id A8W1\n  Target-centre distance: 64 pixels\n  Target width: 8 pixels\n- id A32W4\n  Target-centre distance: 256 pixels\n  Target width: 32 pixels\n- id A64W8\n  Target-centre distance: 512 pixels\n  Target width: 64 pixels\n- id A16W1\n  Target-centre distance: 128 pixels\n  Target width: 8 pixels\n- id A32W2\n  Target-centre distance: 256 pixels\n  Target width: 16 pixels\n- id A64W4\n  Target-centre distance: 512 pixels\n  Target width: 32 pixels\n- id A32W1\n  Target-centre distance: 256 pixels\n  Target width: 8 pixels\n- id A64W2\n  Target-centre distance: 512 pixels\n  Target width: 16 pixels\n\nRespond with JSON only. No prose, no code fences.\n{\"predictions\":[{\"cond_id\":\"<id>\",\"time_ms\":<number>}, ...]} with exactly 11 entries, one per condition id given above.",
+    "prompt_version": "v1",
+    "protocol_version": 1,
+    "repeat": 2,
+    "run_id": "4ff196dec439",
+    "scored_cond_ids": [
+      "A8W4",
+      "A8W2",
+      "A32W8",
+      "A8W1",
+      "A32W4",
+      "A64W8",
+      "A16W1",
+      "A32W2",
+      "A64W4",
+      "A32W1",
+      "A64W2"
+    ],
+    "split_seed": 518,
+    "task": "time",
+    "time_var": "mackenzie_mt"
+  },
+  "time_base_provenance": "",
+  "timestamp_utc": "2026-09-06T21:51:50Z",
+  "usage": {
+    "completion_tokens": 997,
+    "latency_ms": 11428.904415806755,
+    "prompt_tokens": 805
+  }
+}

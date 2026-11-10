@@ -1,0 +1,1 @@
+GLM availability check requested November 7, 2026. Reuses completed cells and cumulative spending. Only --probe is launched; no full queue is started automatically. Provider, inference settings, budget and bounded retry policy are unchanged.

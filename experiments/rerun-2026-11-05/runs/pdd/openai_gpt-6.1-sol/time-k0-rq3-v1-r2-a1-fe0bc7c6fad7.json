@@ -1,0 +1,245 @@
+{
+  "geometry": [
+    {
+      "cond_id": "ID2_D212",
+      "distance": 212.0,
+      "distance_px": 765.0,
+      "geom_units": "mm",
+      "id_shannon": 2.001021377062759,
+      "nominal_id": 2.0,
+      "width": 70.6,
+      "width_px": 255.0
+    },
+    {
+      "cond_id": "ID2_D353",
+      "distance": 353.0,
+      "distance_px": 1275.0,
+      "geom_units": "mm",
+      "id_shannon": 1.996940200250942,
+      "nominal_id": 2.0,
+      "width": 118.0,
+      "width_px": 425.0
+    },
+    {
+      "cond_id": "ID4_D212",
+      "distance": 212.0,
+      "distance_px": 765.0,
+      "geom_units": "mm",
+      "id_shannon": 4.003193924352735,
+      "nominal_id": 4.0,
+      "width": 14.1,
+      "width_px": 51.0
+    },
+    {
+      "cond_id": "ID4_D353",
+      "distance": 353.0,
+      "distance_px": 1275.0,
+      "geom_units": "mm",
+      "id_shannon": 4.00191720299429,
+      "nominal_id": 4.0,
+      "width": 23.5,
+      "width_px": 85.0
+    },
+    {
+      "cond_id": "ID6_D212",
+      "distance": 212.0,
+      "distance_px": 765.0,
+      "geom_units": "mm",
+      "id_shannon": 6.019155278672506,
+      "nominal_id": 6.0,
+      "width": 3.32,
+      "width_px": 12.0
+    },
+    {
+      "cond_id": "ID6_D353",
+      "distance": 353.0,
+      "distance_px": 1275.0,
+      "geom_units": "mm",
+      "id_shannon": 6.016104293605884,
+      "nominal_id": 6.0,
+      "width": 5.54,
+      "width_px": 20.0
+    },
+    {
+      "cond_id": "ID8_D212",
+      "distance": 212.0,
+      "distance_px": 765.0,
+      "geom_units": "mm",
+      "id_shannon": 8.002374472165224,
+      "nominal_id": 8.0,
+      "width": 0.83,
+      "width_px": 3.0
+    },
+    {
+      "cond_id": "ID8_D353",
+      "distance": 353.0,
+      "distance_px": 1275.0,
+      "geom_units": "mm",
+      "id_shannon": 8.004485108168133,
+      "nominal_id": 8.0,
+      "width": 1.38,
+      "width_px": 5.0
+    }
+  ],
+  "model_id": "openai/gpt-6.1-sol",
+  "model_params": {
+    "budget_charge": 0.00273,
+    "request": {
+      "max_tokens": 8192,
+      "messages": [
+        {
+          "content": "You are estimating human pointing performance in a controlled experiment.\nDevice: mouse, constant gain 4.36, cursor constrained to horizontal movement.\nInstruction: click the targets as fast as possible while maintaining an error rate below 5%.\n\nConditions (structured JSON):\n[{\"cond_id\": \"ID2_D212\", \"distance_mm\": 212.0, \"width_mm\": 70.6}, {\"cond_id\": \"ID2_D353\", \"distance_mm\": 353.0, \"width_mm\": 118.0}, {\"cond_id\": \"ID4_D212\", \"distance_mm\": 212.0, \"width_mm\": 14.1}, {\"cond_id\": \"ID4_D353\", \"distance_mm\": 353.0, \"width_mm\": 23.5}, {\"cond_id\": \"ID6_D212\", \"distance_mm\": 212.0, \"width_mm\": 3.32}, {\"cond_id\": \"ID6_D353\", \"distance_mm\": 353.0, \"width_mm\": 5.54}, {\"cond_id\": \"ID8_D212\", \"distance_mm\": 212.0, \"width_mm\": 0.83}, {\"cond_id\": \"ID8_D353\", \"distance_mm\": 353.0, \"width_mm\": 1.38}]\n\nPredict the mean click-to-click time in milliseconds for every condition. Respond with JSON only, with no prose or code fences.\n{\"predictions\":[{\"cond_id\":\"<id>\",\"time_ms\":<number>}, ...]} with exactly 8 entries.",
+          "role": "user"
+        }
+      ],
+      "model": "openai/gpt-6.1-sol",
+      "provider": {
+        "allow_fallbacks": false,
+        "max_price": {
+          "completion": 10.0,
+          "prompt": 2.0
+        },
+        "only": [
+          "openai"
+        ]
+      },
+      "reasoning": {
+        "effort": "low",
+        "exclude": true
+      },
+      "response_format": {
+        "type": "json_object"
+      }
+    },
+    "response": {
+      "choices": [
+        {
+          "finish_reason": "stop",
+          "index": 0,
+          "logprobs": null,
+          "message": {
+            "content": "{\"predictions\":[{\"cond_id\":\"ID2_D212\",\"time_ms\":520},{\"cond_id\":\"ID2_D353\",\"time_ms\":555},{\"cond_id\":\"ID4_D212\",\"time_ms\":860},{\"cond_id\":\"ID4_D353\",\"time_ms\":895},{\"cond_id\":\"ID6_D212\",\"time_ms\":1200},{\"cond_id\":\"ID6_D353\",\"time_ms\":1235},{\"cond_id\":\"ID8_D212\",\"time_ms\":1540},{\"cond_id\":\"ID8_D353\",\"time_ms\":1575}]}",
+            "reasoning_details": [
+              {
+                "data": "gAAAAABq7QsWxZIjTvG5jLQ6ZSvv0PBLZRHFkZg5Gwc5XClvexW16fEs9bfaT4VLaI-Fu4SY0WyMpziYhT3Lau7mwC7rWaTCgI5IroA9wuMnnh_KsR932zN45axEdv64c5FDkDLJ6aNFBvC8PbwPd9zYh8nf1tnXl69tewBP9dGI8rPCAsJ3itF7pcRpClh1mEUlTjkgzE3gqK_QeF3YX9_vD7OTQAeMMEf3DxVpt23T5C31mAQKh6kOh9WucHQvaLZBObhrHOMWDLJzLsvmD9cZO4M77GsIKzttalJDH587c80OeIM1pXBdJrpt21zi18cZzv908HDC6SZg26RndLJ3VXNeBuEqNXRMtdpvwSNA8jJ7kPM65IgLBO-a5aOHJ3yX8fY7wdBFXfk6A2A-aDhiOqkwRfawBN-rm9vMu0mNGV6xEo7u9Y8K1DdPts-ACDJdcGQrHrDzyiimOXsC8dMDiLRvHazi6JgkhjD7jbZLge2KYGSG6y-483hK95hnX37kyZTo4z2cm1s7LGy80Fhz41Cs6LSflvjB81LadI3JSsebLbEO08bA91XAtXDfuij4JdUCB64BkC_0h-qZOc77BI2ax2VIpLbpY4N317B3jarmXsfJeuJ6mpcBDr0YhqX-qIPH2GIjHOL5gNogfY5g2tW5oJ2E8-mwApdHrg_wzWiG3OrfC7nBhrSsk4eprHasfpZYvWDqZsZvaOUx7I-YeA1ViXtIjfH4PInE3Ac8aYTVktbTXdq6IRZCZDbigb7AcEKM_7mZkzEE1PKvuXMyqyBwLppodsle5E0U2K7pIzgfy9Su9OHoAgM9TL972u68r3Qq3S2oq91R8_bkf9onJ4RL39yTwnV068De7qxvsP34cjxzSCWBmeMfLiAnG_IQAmZgU-0FWvzWlrbr4ACx2K8lNrGg91yYlLQC2KE41cI-2QiNYHgNZpumYEFlFff96PulpuMHJ4UgU2og4IYq_ZI4TGjCp4rD24bP3Je9R-8wOyoeLXZiqOPpY8nkMOs5FfWD7yk7_oa3Ddw-6P7u2sgX-M6-0PU6qEq7TGxrHN2_phOk0oGbNbeIZOcUSLAtHW3vZogg6vd4mzMw9YNLsis96ysMmViPL-2Znefl-wb7oluuX9glovu6gdTMOZg-iL5sc1LZZSshUB9SsZ1BQraxLB0kENmW17hJcj8Gj-mbccPi1ck_yLaFtwUCSy6qhnhHetjEKuP-zPm2ZZqpVlmm3-en3n6hDJMBTsEfKcup-SVZo0YlC9u4VTynj1hFE6VvZMRdwQtq_XVrKQVVZt4SIvJih7kQUsRYYqLubeVNOy7msXq9rcbzjkpZxYKS-MzPbMbyZXia67s9rqWkaILOTmb2yzNUFUsN1EjMX4EEuZTtC83KVmCTjPF9MXNtMHEGi89SIFIpcR9H5wCP-vaUEA-1qijBRnZC4gpk3vIGoeFAQJKgkabRai6p-cIJup9RDsyxxF1voHWIOHKMSQwJou2LaI_M93zDTK76zf2NjgygbpOJAuIXpeCTi1wDRrt1j1uJyxKp4WkIsgUxVEIbkvq4sR1BHfwRjwRfiXWCb99CGvCKmUhROnWBuO02m_IYpWbmCFPBnBnL-Cx2DCuYJBlbGGwA0l1NsyAOgPHAC5LSz6BQbW3sDYHkZ-8gs1IMRTAYscffXHoGAQdCP1BvafDfHgMYGdCYxFwMLnrTJOuYzrjN87f_mVJ5iWZ1GBvB-Kfrj0mZlBPP80ebgHY6vyIfs3rURk9znipRtNuAmspAZ_bXMMDmIIQruVs9zVHX2UFCjDArAmSqUxLDiGgQRFn0NprodFRoxL8wMDvwA9GBgqck_c9DTEc_C1DI1khiStXqieqFARQR0_nZ3k4Bj3JQ3vsCdohVa9S6Vl6A96yl8ka6uwMcEpbPpwkNHHUc_Wqdhlz48khhMr6XN8fC2dOolaXjUz7n42cVqQmNZk_lcuXXzoMz2QE_pCikEdkTSTjGxs-tTG0JU4wXZ3KPuWE3LggN2djft6Kqe8WxdUH1821eMJvhAfOKiZjF003-WpoFpgpuJTWBFV7ICfMBDAFL-NnNdHQYKWkhdC4TjL0ZA-8F5l8WBT4ijyDAQQW4CbaYN3wmSB-GA77XURDNGPFsUl_dbAR7vIdbZJypg2wQHviHHdW-9oKwLQuIe6RfpD_k1alonEaJB_H2-F8nlZOAMJ5gjs9NhXfdM6AQchM4ifS1M_f9ML_Y62pJom1gYQJ8x2If7yuF21vgdae0Znwtt0ncwDXEM2fuephagjr6FNt3380A2GQfIt9DGVtp1ehpf3791TJhGQsaryfJPfqwiluw8R0ZRVnCImhCnYin8wmfc1EZ90J3icVrWbSAgz3CduYk4X2Uv7-_GcbpAUi7eiNMDjQ4p_93E6-OO2p5kSanCLm2C1K6k5I2GG1DqSx7jW_1hoRfEloSROoOR-g9p5nt6MEGQUtblpIOMKvfC0U=.eyJlbmRwb2ludF9zbHVnIjoib3BlbmFpL2dwdC02LjEtc29sLTIwMjYwOTI5fG9wZW5haSJ9",
+                "format": "openai-responses-v1",
+                "id": "rs_0b974e66caf559a1016aed0b14b9a487d1ae4749a2a4dadc46",
+                "index": 0,
+                "type": "reasoning.encrypted"
+              }
+            ],
+            "refusal": null,
+            "role": "assistant"
+          },
+          "native_finish_reason": "completed"
+        }
+      ],
+      "created": 1793919763,
+      "id": "gen-1793919763-xkKo9eQguvMElz1wjlt3",
+      "model": "openai/gpt-6.1-sol",
+      "object": "chat.completion",
+      "provider": "OpenAI",
+      "service_tier": "default",
+      "system_fingerprint": null,
+      "usage": {
+        "completion_tokens": 206,
+        "completion_tokens_details": {
+          "audio_tokens": 0,
+          "image_tokens": 0,
+          "reasoning_tokens": 83
+        },
+        "cost": 0.00273,
+        "cost_details": {
+          "upstream_inference_completions_cost": 0.00206,
+          "upstream_inference_cost": 0.00273,
+          "upstream_inference_prompt_cost": 0.00067
+        },
+        "is_byok": false,
+        "prompt_tokens": 335,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "video_tokens": 0
+        },
+        "total_tokens": 541
+      }
+    },
+    "served_model": "openai/gpt-6.1-sol",
+    "served_provider": "OpenAI"
+  },
+  "note": "",
+  "parse_status": "ok",
+  "predictions": [
+    {
+      "cond_id": "ID2_D212",
+      "value": 520.0
+    },
+    {
+      "cond_id": "ID2_D353",
+      "value": 555.0
+    },
+    {
+      "cond_id": "ID4_D212",
+      "value": 860.0
+    },
+    {
+      "cond_id": "ID4_D353",
+      "value": 895.0
+    },
+    {
+      "cond_id": "ID6_D212",
+      "value": 1200.0
+    },
+    {
+      "cond_id": "ID6_D353",
+      "value": 1235.0
+    },
+    {
+      "cond_id": "ID8_D212",
+      "value": 1540.0
+    },
+    {
+      "cond_id": "ID8_D353",
+      "value": 1575.0
+    }
+  ],
+  "provider": "openrouter",
+  "raw_text": "{\"predictions\":[{\"cond_id\":\"ID2_D212\",\"time_ms\":520},{\"cond_id\":\"ID2_D353\",\"time_ms\":555},{\"cond_id\":\"ID4_D212\",\"time_ms\":860},{\"cond_id\":\"ID4_D353\",\"time_ms\":895},{\"cond_id\":\"ID6_D212\",\"time_ms\":1200},{\"cond_id\":\"ID6_D353\",\"time_ms\":1235},{\"cond_id\":\"ID8_D212\",\"time_ms\":1540},{\"cond_id\":\"ID8_D353\",\"time_ms\":1575}]}",
+  "spec": {
+    "anchor_cond_ids": [],
+    "attempt": 1,
+    "cell_id": "fcfa317f3d58",
+    "dataset": "pdd",
+    "image_hashes": [],
+    "image_paths": [],
+    "model": "openai/gpt-6.1-sol",
+    "n_anchors": 0,
+    "prompt": "You are estimating human pointing performance in a controlled experiment.\nDevice: mouse, constant gain 4.36, cursor constrained to horizontal movement.\nInstruction: click the targets as fast as possible while maintaining an error rate below 5%.\n\nConditions (structured JSON):\n[{\"cond_id\": \"ID2_D212\", \"distance_mm\": 212.0, \"width_mm\": 70.6}, {\"cond_id\": \"ID2_D353\", \"distance_mm\": 353.0, \"width_mm\": 118.0}, {\"cond_id\": \"ID4_D212\", \"distance_mm\": 212.0, \"width_mm\": 14.1}, {\"cond_id\": \"ID4_D353\", \"distance_mm\": 353.0, \"width_mm\": 23.5}, {\"cond_id\": \"ID6_D212\", \"distance_mm\": 212.0, \"width_mm\": 3.32}, {\"cond_id\": \"ID6_D353\", \"distance_mm\": 353.0, \"width_mm\": 5.54}, {\"cond_id\": \"ID8_D212\", \"distance_mm\": 212.0, \"width_mm\": 0.83}, {\"cond_id\": \"ID8_D353\", \"distance_mm\": 353.0, \"width_mm\": 1.38}]\n\nPredict the mean click-to-click time in milliseconds for every condition. Respond with JSON only, with no prose or code fences.\n{\"predictions\":[{\"cond_id\":\"<id>\",\"time_ms\":<number>}, ...]} with exactly 8 entries.",
+    "prompt_version": "rq3-v1",
+    "protocol_version": 4,
+    "repeat": 2,
+    "representation": "structured",
+    "run_id": "fe0bc7c6fad7",
+    "scored_cond_ids": [
+      "ID2_D212",
+      "ID2_D353",
+      "ID4_D212",
+      "ID4_D353",
+      "ID6_D212",
+      "ID6_D353",
+      "ID8_D212",
+      "ID8_D353"
+    ],
+    "split_seed": 518,
+    "task": "time",
+    "time_var": "pdd_click_to_click"
+  },
+  "time_base_provenance": "inherited: PD-Dataset.pickle carries processed-data indices with no timestamp column, so 2 ms per index comes from Mueller et al. (2017), where 1,000 Hz acquisition is downsampled to 500 Hz. Not re-measured.",
+  "timestamp_utc": "2026-11-05T23:02:47.752081+00:00",
+  "usage": {
+    "completion_tokens": 206,
+    "latency_ms": 4591.586083988659,
+    "prompt_tokens": 335
+  }
+}

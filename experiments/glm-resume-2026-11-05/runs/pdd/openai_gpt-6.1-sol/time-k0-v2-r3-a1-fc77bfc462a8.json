@@ -1,0 +1,245 @@
+{
+  "geometry": [
+    {
+      "cond_id": "ID2_D212",
+      "distance": 212.0,
+      "distance_px": 765.0,
+      "geom_units": "mm",
+      "id_shannon": 2.001021377062759,
+      "nominal_id": 2.0,
+      "width": 70.6,
+      "width_px": 255.0
+    },
+    {
+      "cond_id": "ID2_D353",
+      "distance": 353.0,
+      "distance_px": 1275.0,
+      "geom_units": "mm",
+      "id_shannon": 1.996940200250942,
+      "nominal_id": 2.0,
+      "width": 118.0,
+      "width_px": 425.0
+    },
+    {
+      "cond_id": "ID4_D212",
+      "distance": 212.0,
+      "distance_px": 765.0,
+      "geom_units": "mm",
+      "id_shannon": 4.003193924352735,
+      "nominal_id": 4.0,
+      "width": 14.1,
+      "width_px": 51.0
+    },
+    {
+      "cond_id": "ID4_D353",
+      "distance": 353.0,
+      "distance_px": 1275.0,
+      "geom_units": "mm",
+      "id_shannon": 4.00191720299429,
+      "nominal_id": 4.0,
+      "width": 23.5,
+      "width_px": 85.0
+    },
+    {
+      "cond_id": "ID6_D212",
+      "distance": 212.0,
+      "distance_px": 765.0,
+      "geom_units": "mm",
+      "id_shannon": 6.019155278672506,
+      "nominal_id": 6.0,
+      "width": 3.32,
+      "width_px": 12.0
+    },
+    {
+      "cond_id": "ID6_D353",
+      "distance": 353.0,
+      "distance_px": 1275.0,
+      "geom_units": "mm",
+      "id_shannon": 6.016104293605884,
+      "nominal_id": 6.0,
+      "width": 5.54,
+      "width_px": 20.0
+    },
+    {
+      "cond_id": "ID8_D212",
+      "distance": 212.0,
+      "distance_px": 765.0,
+      "geom_units": "mm",
+      "id_shannon": 8.002374472165224,
+      "nominal_id": 8.0,
+      "width": 0.83,
+      "width_px": 3.0
+    },
+    {
+      "cond_id": "ID8_D353",
+      "distance": 353.0,
+      "distance_px": 1275.0,
+      "geom_units": "mm",
+      "id_shannon": 8.004485108168133,
+      "nominal_id": 8.0,
+      "width": 1.38,
+      "width_px": 5.0
+    }
+  ],
+  "model_id": "openai/gpt-6.1-sol",
+  "model_params": {
+    "budget_charge": 0.00361,
+    "request": {
+      "max_tokens": 8192,
+      "messages": [
+        {
+          "content": "- id ID2_D212\n  Target-centre distance: 212 mm\n  Target width: 70.6 mm\n- id ID2_D353\n  Target-centre distance: 353 mm\n  Target width: 118 mm\n- id ID4_D212\n  Target-centre distance: 212 mm\n  Target width: 14.1 mm\n- id ID4_D353\n  Target-centre distance: 353 mm\n  Target width: 23.5 mm\n- id ID6_D212\n  Target-centre distance: 212 mm\n  Target width: 3.32 mm\n- id ID6_D353\n  Target-centre distance: 353 mm\n  Target width: 5.54 mm\n- id ID8_D212\n  Target-centre distance: 212 mm\n  Target width: 0.83 mm\n- id ID8_D353\n  Target-centre distance: 353 mm\n  Target width: 1.38 mm\n\nThe conditions above come from a controlled pointing experiment.\nDevice: mouse, constant gain 4.36, cursor constrained to horizontal movement.\nInstruction: click the targets as fast as possible while maintaining an error rate below 5%.\n\nFor every condition listed, give your best estimate of the mean time in milliseconds to complete one selection.\nAnswer with JSON and nothing else, without code fences.\n{\"predictions\":[{\"cond_id\":\"<id>\",\"time_ms\":<number>}, ...]} with exactly 8 entries, one per condition id given above.",
+          "role": "user"
+        }
+      ],
+      "model": "openai/gpt-6.1-sol",
+      "provider": {
+        "allow_fallbacks": false,
+        "max_price": {
+          "completion": 10.0,
+          "prompt": 2.0
+        },
+        "only": [
+          "openai"
+        ]
+      },
+      "reasoning": {
+        "effort": "low",
+        "exclude": true
+      },
+      "response_format": {
+        "type": "json_object"
+      }
+    },
+    "response": {
+      "choices": [
+        {
+          "finish_reason": "stop",
+          "index": 0,
+          "logprobs": null,
+          "message": {
+            "content": "{\"predictions\":[{\"cond_id\":\"ID2_D212\",\"time_ms\":350},{\"cond_id\":\"ID2_D353\",\"time_ms\":380},{\"cond_id\":\"ID4_D212\",\"time_ms\":610},{\"cond_id\":\"ID4_D353\",\"time_ms\":640},{\"cond_id\":\"ID6_D212\",\"time_ms\":900},{\"cond_id\":\"ID6_D353\",\"time_ms\":930},{\"cond_id\":\"ID8_D212\",\"time_ms\":1250},{\"cond_id\":\"ID8_D353\",\"time_ms\":1280}]}",
+            "reasoning_details": [
+              {
+                "data": "gAAAAABq7Qv2wLDi-ctPyWk99GD1D7ZLU7QqxHxkrLuLrUKGMbIe2aeWgDASs-9Hp6-HUGd1A8B7W5X2-EF5JpfsXK9dTGU1wHCc1kOO2j_MzcwtYGh6k2l505Ax2nYmEtlEgYhIzu10a2PRcI5HMD97hPz7-djJj1yV514Iq8NrFhvviGXGTf0Po_0A0EbjgOCTZNvNo7gEKJfjR5YFB_OG9xOS884LZ3B8xWqRztIwhCqJVT48nUs2xFnC9BXGKNzOxalHkTo7Q9sRBBKKrHkzHVaYFaRalJx6TRgNA5_DsTfqg8DpCpkHnwruiQ-VTXTB4yVABstNyTh5zjWSESgr7kV0E8TxptdbqsOHRfwI-j92f5Jp0gY31mZaimEmoaHR1jtigd0YIepV0rztHYgc5TtXJBE8vEdrcI2-G5x3buk5ApOSjNPfKhjDaa0BDXxpZFNEJEYss1uQok0h1I3gGcdXFQiwGoenld6bbDt9LK3G_vHQU6ZdbdqaVhIlcSY3UQpX7a8goY7ORn1ozA26hieoGDFf-QwapAz6sXCoQbHGOZiJ04SA7oE0fDoWdM5fOKGfCY4m7oDlQhLm4ZJEt2EpWuplnVyE2RqcS3c8sgjSc399zrDdXIOKSHqDM-UFoVljWX88qsqRWZj49W-tzlvsKBSR3exmaZMyLduqN8o9UR41XrVgvImp4WyrUcSfGqbxGuyCz7Ulb57lo3v1GVTSRmJEBk8UgXKQMEm-N7p-4j2oITAtmz025QcrJHxvCdsS910I7JluyRjYv0bkFfhiRYbMWqg1SwecEhprfXOn7fHbDlBU9YtFTRKJJMhaXugDbt8uYbmLYoLKePCjeyf7GzLxsBJATKqNNTV3JxbPJWPgoOxsym8gYmFuVXjbij0DLTexwHU-yCjh7RqMv4xoqvy8Yo1mkQcSwqljQ-5TJi05_3nx_cb8shmnKNLFuVKONGEz-h79G4wrAKZBz2VnYmfweQn7C-e4Ew2uXhByg9lUn5nKIaTkp3Pm9Eq3_NSUUg7Mdc1z7rfZt4Jh_weQsYnHP26_M3vz6EfCcPbSKppH8HdDs75IG8DgX-JHIuOXKFWtTTENCHhNdO7sqLSpre7W9rMXqIhuXW8ev8BFiDntI5XdyPbLUJcPV_v5eiS8ZVstXHM4azXtkD5VSVsTqVHILajvipLel6QFmNsHXrWG1fgxrXZLYoEhaD0V2BO4aIaC1qQ8JzjeMwfwsqN_TVH_-O73Lg8yl7OG9aK36sxStal690Txy-sa9IUuzsqIT4DiO-qnkKN86wEWTSY_hhX-7NBPvuPUttGmpd0W34XQoSazgBgbRfV3IoTBSDhrVVl3zq9_jhP14nrREMbmC-n4jVEjuWMc80I9QjqKlYI5iVvAQIz0DNlx9AM3f382i4NZo6LnbnOC09NPqDEYvYJcDLqSfFfIhzzurf-_NYgPF2z3w7tY0Nx_ffLPVxtSOLnbmRJLC-acHq5T9CNbzqqNEoz5vlFzB9CPgFVZmm17ReIMNhyEnSzy8wxL5lpIu-ZRRx5WkUeLjRMvJLOqmUBIerIBC_kx7fJxBWLl3U51hzrpn0RwbsFRfMmeUA1_iN_zbliJyzzinNs1GcrIvILSDAG0A8o95bMYsAahSEu_RIl406vu0c7bOAY-nRLlIdNsNMK_wXU1x3XwbbHfXENUx2EuJVeW6pQbRNW8iv4aHW3LLrc3JMgMhwPhNildYVwPmk1LDgPV7Km7XQCRB8kjLBOIdSJXsFla6EN_o34K9WkrWEdV_XRUXYODtl0nCKQMCfwpBdP44CexATiKXGmaAwROta3sVgMtkAnjuelrn38vLuSiWUCNfhA-dzZ2s-ZOcU2KRQBUuLF-uBmHElMSdw-n75-PSH-PMvZoVFA-G_ZwcN0df0Mr4ZnLJ8nZiPFtmW9YRrL2n-X6oK4hQUAEAh6fkzeF2lNqf8AzaPDe_Pkw9yJFXz4Du888o7tpVwbs9fYWLHCGOPzlZ70NQULStzjJnIfeuO6h6NFfwoXvrd6x4Z2UdD2wXe_-xJRciZFsz-J8TDoK6Kqwl1_KLg32Cqzas7L9r6IuK_S63ED-ukSW5c-Lr7TU-l5O1wMKtbNd5454JFWQ-9XJkNE0_Dj1RjhAOg4G62GgCClYQTWwLm4MVZtyGAx8AGENGgmH1Q2HFGWEAh9U30SGITscJ3Mtr1TGwmxKNo2OXGegDrIwL4Fnr5RD31OKj_QYh25P_WQfaZFWX_ZI6_aK6heXV6UmtnYtt7EuXq8cGE4BZEb4gYAjbkBhi5X33e7KYgzmlm8hi_Z6g1HfDlQbq1idHT7F6dlVS1HiNkOymEoSs6Ntv95ChZKwv9qKBcVLi_h27pXSfY0o-G5u64zKAzoAY3hSNraxEMp-KQEdaqvACcj0NMnyu-VD6_dc4kOA-XH66_MS8DdTZtVXTTaVtc70xbe6n0IGXHrjN3oOMBZx2znFPy5HcwqcOJ8Y-iJhZMLJcxXKbMjuhsS754HsYovjoHwRLpZCPbgrfOuoGdeBN68qksZe8AV5EicO8pW8_D9wgxCUM9gfawHxnep1fSlAY64y6C4YUabi4hOJbv9Y9TwaUTSFJig0g-JoFoJ1WlSFURvgmHHLo9CZ4C0EPi6ruPqrBm4ZolFXDZHbB5qkG7VFFvjMMrDzdAq5Fu3M9O7jrE9W5p9pnidzsp50oSNHkwyGb2mv1vJQfOBZF6lo39YGFjo_C52hWMpkeKDh1RmeHAt7rZJe4Dd8Gd0rn25pnnwhusofEzZzgtSE9L5K54Usnf7KJks_XmcSF_mXa6oGV4N6fBAFBxRhNigbmW5k8UQZwGlYNIIl8IS-zC1UDAO466JONgPpf2OMc48fKmclRV5f0qA_qvxrCg96ULSNNVfPdocqoHAGtTRymyfhYygBS_wSrA76RnkBHoo9q_VMi_7H8CJm2R5KpVYN2wAoCTW_WhZ1PG0ueVqWWNGgHPQJSb42qwM7i88ncNP1izRC-37OqUPNHq0rq41MyiEKQzUaJDQaOqyDn60OZoWipjqy5s7noGpU4hr2FWyZSxa_qj3QvFpp8Wv-2rcaBBooYhuUqeTB3qkMLcckxFKor2c7ExWZ43E7SPDEYN5mqBXlX6pEVurRDxIC2nPhVlKUhrh4LNrY2-2I5NNvG74Fv1VvS9ccfBflyaAqucEGha067qNdqKDOQ7yjWCDTMO1lvmOG99CjYHFrWNFSitvXS5Db90mZZSVGtddbznL_EkK0p6NhDdAk0oQSjSoSbedj_MxO8TJQ0eqjRUr5UanefYeoY5jHL0ziC4gyShhIENQYDnruxt72kV1mniy1qzRbOshjkdt17-qoFNlCDuWvNf_XID2GyvXb3O70ZMArMfL7Fb1PFTfbzaTnhIWnLl6ej4T8ew==.eyJlbmRwb2ludF9zbHVnIjoib3BlbmFpL2dwdC02LjEtc29sLTIwMjYwOTI5fG9wZW5haSJ9",
+                "format": "openai-responses-v1",
+                "id": "rs_083dc497913db38c016aed0bf17c3087d19ebff9ce4d756c86",
+                "index": 0,
+                "type": "reasoning.encrypted"
+              }
+            ],
+            "refusal": null,
+            "role": "assistant"
+          },
+          "native_finish_reason": "completed"
+        }
+      ],
+      "created": 1793919984,
+      "id": "gen-1793919984-y5W7HJtuQOFR9RqxYtPT",
+      "model": "openai/gpt-6.1-sol",
+      "object": "chat.completion",
+      "provider": "OpenAI",
+      "service_tier": "default",
+      "system_fingerprint": null,
+      "usage": {
+        "completion_tokens": 295,
+        "completion_tokens_details": {
+          "audio_tokens": 0,
+          "image_tokens": 0,
+          "reasoning_tokens": 174
+        },
+        "cost": 0.00361,
+        "cost_details": {
+          "upstream_inference_completions_cost": 0.00295,
+          "upstream_inference_cost": 0.00361,
+          "upstream_inference_prompt_cost": 0.00066
+        },
+        "is_byok": false,
+        "prompt_tokens": 330,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "video_tokens": 0
+        },
+        "total_tokens": 625
+      }
+    },
+    "served_model": "openai/gpt-6.1-sol",
+    "served_provider": "OpenAI"
+  },
+  "note": "",
+  "parse_status": "ok",
+  "predictions": [
+    {
+      "cond_id": "ID2_D212",
+      "value": 350.0
+    },
+    {
+      "cond_id": "ID2_D353",
+      "value": 380.0
+    },
+    {
+      "cond_id": "ID4_D212",
+      "value": 610.0
+    },
+    {
+      "cond_id": "ID4_D353",
+      "value": 640.0
+    },
+    {
+      "cond_id": "ID6_D212",
+      "value": 900.0
+    },
+    {
+      "cond_id": "ID6_D353",
+      "value": 930.0
+    },
+    {
+      "cond_id": "ID8_D212",
+      "value": 1250.0
+    },
+    {
+      "cond_id": "ID8_D353",
+      "value": 1280.0
+    }
+  ],
+  "provider": "openrouter",
+  "raw_text": "{\"predictions\":[{\"cond_id\":\"ID2_D212\",\"time_ms\":350},{\"cond_id\":\"ID2_D353\",\"time_ms\":380},{\"cond_id\":\"ID4_D212\",\"time_ms\":610},{\"cond_id\":\"ID4_D353\",\"time_ms\":640},{\"cond_id\":\"ID6_D212\",\"time_ms\":900},{\"cond_id\":\"ID6_D353\",\"time_ms\":930},{\"cond_id\":\"ID8_D212\",\"time_ms\":1250},{\"cond_id\":\"ID8_D353\",\"time_ms\":1280}]}",
+  "spec": {
+    "anchor_cond_ids": [],
+    "attempt": 1,
+    "cell_id": "dcb2ac350abe",
+    "dataset": "pdd",
+    "image_hashes": [],
+    "image_paths": [],
+    "model": "openai/gpt-6.1-sol",
+    "n_anchors": 0,
+    "prompt": "- id ID2_D212\n  Target-centre distance: 212 mm\n  Target width: 70.6 mm\n- id ID2_D353\n  Target-centre distance: 353 mm\n  Target width: 118 mm\n- id ID4_D212\n  Target-centre distance: 212 mm\n  Target width: 14.1 mm\n- id ID4_D353\n  Target-centre distance: 353 mm\n  Target width: 23.5 mm\n- id ID6_D212\n  Target-centre distance: 212 mm\n  Target width: 3.32 mm\n- id ID6_D353\n  Target-centre distance: 353 mm\n  Target width: 5.54 mm\n- id ID8_D212\n  Target-centre distance: 212 mm\n  Target width: 0.83 mm\n- id ID8_D353\n  Target-centre distance: 353 mm\n  Target width: 1.38 mm\n\nThe conditions above come from a controlled pointing experiment.\nDevice: mouse, constant gain 4.36, cursor constrained to horizontal movement.\nInstruction: click the targets as fast as possible while maintaining an error rate below 5%.\n\nFor every condition listed, give your best estimate of the mean time in milliseconds to complete one selection.\nAnswer with JSON and nothing else, without code fences.\n{\"predictions\":[{\"cond_id\":\"<id>\",\"time_ms\":<number>}, ...]} with exactly 8 entries, one per condition id given above.",
+    "prompt_version": "v2",
+    "protocol_version": 4,
+    "repeat": 3,
+    "representation": "text",
+    "run_id": "fc77bfc462a8",
+    "scored_cond_ids": [
+      "ID2_D212",
+      "ID2_D353",
+      "ID4_D212",
+      "ID4_D353",
+      "ID6_D212",
+      "ID6_D353",
+      "ID8_D212",
+      "ID8_D353"
+    ],
+    "split_seed": 518,
+    "task": "time",
+    "time_var": "pdd_click_to_click"
+  },
+  "time_base_provenance": "inherited: PD-Dataset.pickle carries processed-data indices with no timestamp column, so 2 ms per index comes from Mueller et al. (2017), where 1,000 Hz acquisition is downsampled to 500 Hz. Not re-measured.",
+  "timestamp_utc": "2026-11-05T23:06:31.183718+00:00",
+  "usage": {
+    "completion_tokens": 295,
+    "latency_ms": 7160.507083055563,
+    "prompt_tokens": 330
+  }
+}

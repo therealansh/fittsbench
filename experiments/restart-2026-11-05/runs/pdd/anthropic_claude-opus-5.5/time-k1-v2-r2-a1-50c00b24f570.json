@@ -1,0 +1,233 @@
+{
+  "geometry": [
+    {
+      "cond_id": "ID2_D212",
+      "distance": 212.0,
+      "distance_px": 765.0,
+      "geom_units": "mm",
+      "id_shannon": 2.001021377062759,
+      "nominal_id": 2.0,
+      "width": 70.6,
+      "width_px": 255.0
+    },
+    {
+      "cond_id": "ID2_D353",
+      "distance": 353.0,
+      "distance_px": 1275.0,
+      "geom_units": "mm",
+      "id_shannon": 1.996940200250942,
+      "nominal_id": 2.0,
+      "width": 118.0,
+      "width_px": 425.0
+    },
+    {
+      "cond_id": "ID4_D212",
+      "distance": 212.0,
+      "distance_px": 765.0,
+      "geom_units": "mm",
+      "id_shannon": 4.003193924352735,
+      "nominal_id": 4.0,
+      "width": 14.1,
+      "width_px": 51.0
+    },
+    {
+      "cond_id": "ID4_D353",
+      "distance": 353.0,
+      "distance_px": 1275.0,
+      "geom_units": "mm",
+      "id_shannon": 4.00191720299429,
+      "nominal_id": 4.0,
+      "width": 23.5,
+      "width_px": 85.0
+    },
+    {
+      "cond_id": "ID6_D212",
+      "distance": 212.0,
+      "distance_px": 765.0,
+      "geom_units": "mm",
+      "id_shannon": 6.019155278672506,
+      "nominal_id": 6.0,
+      "width": 3.32,
+      "width_px": 12.0
+    },
+    {
+      "cond_id": "ID6_D353",
+      "distance": 353.0,
+      "distance_px": 1275.0,
+      "geom_units": "mm",
+      "id_shannon": 6.016104293605884,
+      "nominal_id": 6.0,
+      "width": 5.54,
+      "width_px": 20.0
+    },
+    {
+      "cond_id": "ID8_D212",
+      "distance": 212.0,
+      "distance_px": 765.0,
+      "geom_units": "mm",
+      "id_shannon": 8.002374472165224,
+      "nominal_id": 8.0,
+      "width": 0.83,
+      "width_px": 3.0
+    },
+    {
+      "cond_id": "ID8_D353",
+      "distance": 353.0,
+      "distance_px": 1275.0,
+      "geom_units": "mm",
+      "id_shannon": 8.004485108168133,
+      "nominal_id": 8.0,
+      "width": 1.38,
+      "width_px": 5.0
+    }
+  ],
+  "model_id": "anthropic/claude-opus-5.5",
+  "model_params": {
+    "budget_charge": 0.015336,
+    "request": {
+      "max_tokens": 8192,
+      "messages": [
+        {
+          "content": "- id ID2_D212\n  Target-centre distance: 212 mm\n  Target width: 70.6 mm\n- id ID2_D353\n  Target-centre distance: 353 mm\n  Target width: 118 mm\n- id ID4_D212\n  Target-centre distance: 212 mm\n  Target width: 14.1 mm\n- id ID4_D353\n  Target-centre distance: 353 mm\n  Target width: 23.5 mm\n- id ID6_D353\n  Target-centre distance: 353 mm\n  Target width: 5.54 mm\n- id ID8_D212\n  Target-centre distance: 212 mm\n  Target width: 0.83 mm\n- id ID8_D353\n  Target-centre distance: 353 mm\n  Target width: 1.38 mm\n\nThe conditions above come from a controlled pointing experiment.\nDevice: mouse, constant gain 4.36, cursor constrained to horizontal movement.\nInstruction: click the targets as fast as possible while maintaining an error rate below 5%.\n\nMeasured results from the same experiment, for calibration:\n- id ID6_D212\n  Target-centre distance: 212 mm\n  Target width: 3.32 mm\n  measured: 1230.02 ms\n\nFor every condition listed, give your best estimate of the mean time in milliseconds to complete one selection.\nAnswer with JSON and nothing else, without code fences.\n{\"predictions\":[{\"cond_id\":\"<id>\",\"time_ms\":<number>}, ...]} with exactly 7 entries, one per condition id given above.",
+          "role": "user"
+        }
+      ],
+      "model": "anthropic/claude-opus-5.5",
+      "provider": {
+        "allow_fallbacks": false,
+        "max_price": {
+          "completion": 20.0,
+          "prompt": 4.0
+        },
+        "only": [
+          "anthropic"
+        ]
+      },
+      "reasoning": {
+        "effort": "low",
+        "exclude": true
+      },
+      "response_format": {
+        "type": "json_object"
+      }
+    },
+    "response": {
+      "choices": [
+        {
+          "finish_reason": "stop",
+          "index": 0,
+          "logprobs": null,
+          "message": {
+            "content": "Approach: apply Fitts' law with a slope typical for mouse pointing, anchored to the single measured condition. With only one calibration point, the slope is an assumption, not a fit.\n\n**Index of difficulty.** The condition IDs match the Shannon formulation, ID = log2(D/W + 1). For example, ID6_D212 gives 212/3.32 = 63.9, plus 1 is 64.9, which is about 6. The labels therefore stand for ID values of 2, 4, 6 and 8 bits.\n\n**Calibration.**\n- At ID = 6, the measured time is 1230 ms.\n- I assume a slope of b \u2248 170 ms/bit, typical for a mouse.\n- The intercept is then a = 1230 \u2212 6 \u00d7 170 = 210 ms.\n\n**Predictions by ID.**\n- ID 2: 210 + 2 \u00d7 170 = 550 ms\n- ID 4: 210 + 4 \u00d7 170 = 890 ms\n- ID 6: 210 + 6 \u00d7 170 = 1230 ms\n- ID 8: 210 + 8 \u00d7 170 = 1570 ms\n\n**Adjustments.**\n- **ID 8 (widths 0.83 and 1.38 mm):** these very small targets likely need extra corrective time beyond the linear trend. I raised the estimates by roughly 150\u2013200 ms, to about 1750 ms.\n- **Distance effect:** at equal ID, I gave the longer distance (353 mm) a small increase over 212 mm.\n\n{\"predictions\":[{\"cond_id\":\"ID2_D212\",\"time_ms\":560},{\"cond_id\":\"ID2_D353\",\"time_ms\":600},{\"cond_id\":\"ID4_D212\",\"time_ms\":880},{\"cond_id\":\"ID4_D353\",\"time_ms\":920},{\"cond_id\":\"ID6_D353\",\"time_ms\":1270},{\"cond_id\":\"ID8_D212\",\"time_ms\":1750},{\"cond_id\":\"ID8_D353\",\"time_ms\":1700}]}",
+            "refusal": null,
+            "role": "assistant"
+          },
+          "native_finish_reason": "end_turn"
+        }
+      ],
+      "created": 1793919842,
+      "id": "gen-1793919842-qnPM7tMXIPs4hGtLIkr7",
+      "model": "anthropic/claude-opus-5.5",
+      "object": "chat.completion",
+      "provider": "Anthropic",
+      "service_tier": "default",
+      "system_fingerprint": null,
+      "usage": {
+        "completion_tokens": 664,
+        "completion_tokens_details": {
+          "audio_tokens": 0,
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+        },
+        "cost": 0.015336,
+        "cost_details": {
+          "upstream_inference_completions_cost": 0.01328,
+          "upstream_inference_cost": 0.015336,
+          "upstream_inference_prompt_cost": 0.002056
+        },
+        "is_byok": false,
+        "prompt_tokens": 514,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "video_tokens": 0
+        },
+        "total_tokens": 1178
+      }
+    },
+    "served_model": "anthropic/claude-opus-5.5",
+    "served_provider": "Anthropic"
+  },
+  "note": "Valid prediction JSON extracted from surrounding text; raw response retained.",
+  "parse_status": "ok",
+  "predictions": [
+    {
+      "cond_id": "ID2_D212",
+      "value": 560.0
+    },
+    {
+      "cond_id": "ID2_D353",
+      "value": 600.0
+    },
+    {
+      "cond_id": "ID4_D212",
+      "value": 880.0
+    },
+    {
+      "cond_id": "ID4_D353",
+      "value": 920.0
+    },
+    {
+      "cond_id": "ID6_D353",
+      "value": 1270.0
+    },
+    {
+      "cond_id": "ID8_D212",
+      "value": 1750.0
+    },
+    {
+      "cond_id": "ID8_D353",
+      "value": 1700.0
+    }
+  ],
+  "provider": "openrouter",
+  "raw_text": "Approach: apply Fitts' law with a slope typical for mouse pointing, anchored to the single measured condition. With only one calibration point, the slope is an assumption, not a fit.\n\n**Index of difficulty.** The condition IDs match the Shannon formulation, ID = log2(D/W + 1). For example, ID6_D212 gives 212/3.32 = 63.9, plus 1 is 64.9, which is about 6. The labels therefore stand for ID values of 2, 4, 6 and 8 bits.\n\n**Calibration.**\n- At ID = 6, the measured time is 1230 ms.\n- I assume a slope of b \u2248 170 ms/bit, typical for a mouse.\n- The intercept is then a = 1230 \u2212 6 \u00d7 170 = 210 ms.\n\n**Predictions by ID.**\n- ID 2: 210 + 2 \u00d7 170 = 550 ms\n- ID 4: 210 + 4 \u00d7 170 = 890 ms\n- ID 6: 210 + 6 \u00d7 170 = 1230 ms\n- ID 8: 210 + 8 \u00d7 170 = 1570 ms\n\n**Adjustments.**\n- **ID 8 (widths 0.83 and 1.38 mm):** these very small targets likely need extra corrective time beyond the linear trend. I raised the estimates by roughly 150\u2013200 ms, to about 1750 ms.\n- **Distance effect:** at equal ID, I gave the longer distance (353 mm) a small increase over 212 mm.\n\n{\"predictions\":[{\"cond_id\":\"ID2_D212\",\"time_ms\":560},{\"cond_id\":\"ID2_D353\",\"time_ms\":600},{\"cond_id\":\"ID4_D212\",\"time_ms\":880},{\"cond_id\":\"ID4_D353\",\"time_ms\":920},{\"cond_id\":\"ID6_D353\",\"time_ms\":1270},{\"cond_id\":\"ID8_D212\",\"time_ms\":1750},{\"cond_id\":\"ID8_D353\",\"time_ms\":1700}]}",
+  "spec": {
+    "anchor_cond_ids": [
+      "ID6_D212"
+    ],
+    "attempt": 1,
+    "cell_id": "05df2467c255",
+    "dataset": "pdd",
+    "image_hashes": [],
+    "image_paths": [],
+    "model": "anthropic/claude-opus-5.5",
+    "n_anchors": 1,
+    "prompt": "- id ID2_D212\n  Target-centre distance: 212 mm\n  Target width: 70.6 mm\n- id ID2_D353\n  Target-centre distance: 353 mm\n  Target width: 118 mm\n- id ID4_D212\n  Target-centre distance: 212 mm\n  Target width: 14.1 mm\n- id ID4_D353\n  Target-centre distance: 353 mm\n  Target width: 23.5 mm\n- id ID6_D353\n  Target-centre distance: 353 mm\n  Target width: 5.54 mm\n- id ID8_D212\n  Target-centre distance: 212 mm\n  Target width: 0.83 mm\n- id ID8_D353\n  Target-centre distance: 353 mm\n  Target width: 1.38 mm\n\nThe conditions above come from a controlled pointing experiment.\nDevice: mouse, constant gain 4.36, cursor constrained to horizontal movement.\nInstruction: click the targets as fast as possible while maintaining an error rate below 5%.\n\nMeasured results from the same experiment, for calibration:\n- id ID6_D212\n  Target-centre distance: 212 mm\n  Target width: 3.32 mm\n  measured: 1230.02 ms\n\nFor every condition listed, give your best estimate of the mean time in milliseconds to complete one selection.\nAnswer with JSON and nothing else, without code fences.\n{\"predictions\":[{\"cond_id\":\"<id>\",\"time_ms\":<number>}, ...]} with exactly 7 entries, one per condition id given above.",
+    "prompt_version": "v2",
+    "protocol_version": 4,
+    "repeat": 2,
+    "representation": "text",
+    "run_id": "50c00b24f570",
+    "scored_cond_ids": [
+      "ID2_D212",
+      "ID2_D353",
+      "ID4_D212",
+      "ID4_D353",
+      "ID6_D353",
+      "ID8_D212",
+      "ID8_D353"
+    ],
+    "split_seed": 518,
+    "task": "time",
+    "time_var": "pdd_click_to_click"
+  },
+  "time_base_provenance": "inherited: PD-Dataset.pickle carries processed-data indices with no timestamp column, so 2 ms per index comes from Mueller et al. (2017), where 1,000 Hz acquisition is downsampled to 500 Hz. Not re-measured.",
+  "timestamp_utc": "2026-11-05T23:04:09.331395+00:00",
+  "usage": {
+    "completion_tokens": 664,
+    "latency_ms": 7042.706707958132,
+    "prompt_tokens": 514
+  }
+}

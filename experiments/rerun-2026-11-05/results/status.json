@@ -1,0 +1,18 @@
+{
+  "complete": false,
+  "expected_calls": 1065,
+  "remaining_cells": 589,
+  "scope": {
+    "collected_phone_excluding": 168,
+    "collected_phone_including": 168,
+    "collected_trackpad_excluding": 168,
+    "collected_trackpad_including": 168,
+    "error": 6,
+    "mackenzie": 168,
+    "offgrid": 42,
+    "pdd": 168,
+    "rq3": 9
+  },
+  "spent_or_reserved": 3.1634284558,
+  "successful_cells": 476
+}

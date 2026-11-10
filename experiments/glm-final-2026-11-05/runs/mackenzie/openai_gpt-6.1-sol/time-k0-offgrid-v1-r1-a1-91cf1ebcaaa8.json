@@ -1,0 +1,305 @@
+{
+  "geometry": [
+    {
+      "cond_id": "OG-mackenzie-01",
+      "distance": 1.5075980443813624,
+      "distance_px": 12.0607843550509,
+      "geom_units": "experimental_units",
+      "id_shannon": 1.3263061097616862,
+      "nominal_id": NaN,
+      "width": 1.0,
+      "width_px": 8.0
+    },
+    {
+      "cond_id": "OG-mackenzie-02",
+      "distance": 11.128558927512897,
+      "distance_px": 89.02847142010317,
+      "geom_units": "experimental_units",
+      "id_shannon": 1.919202664917453,
+      "nominal_id": NaN,
+      "width": 4.0,
+      "width_px": 32.0
+    },
+    {
+      "cond_id": "OG-mackenzie-03",
+      "distance": 6.955599324977772,
+      "distance_px": 55.64479459982218,
+      "geom_units": "experimental_units",
+      "id_shannon": 2.162789983215248,
+      "nominal_id": NaN,
+      "width": 2.0,
+      "width_px": 16.0
+    },
+    {
+      "cond_id": "OG-mackenzie-04",
+      "distance": 40.22484045358509,
+      "distance_px": 321.7987236286807,
+      "geom_units": "experimental_units",
+      "id_shannon": 2.5917045601767263,
+      "nominal_id": NaN,
+      "width": 8.0,
+      "width_px": 64.0
+    },
+    {
+      "cond_id": "OG-mackenzie-05",
+      "distance": 5.94689423002013,
+      "distance_px": 47.57515384016104,
+      "geom_units": "experimental_units",
+      "id_shannon": 2.7963681317362132,
+      "nominal_id": NaN,
+      "width": 1.0,
+      "width_px": 8.0
+    },
+    {
+      "cond_id": "OG-mackenzie-06",
+      "distance": 35.00404206480992,
+      "distance_px": 280.0323365184794,
+      "geom_units": "experimental_units",
+      "id_shannon": 3.2855517359053934,
+      "nominal_id": NaN,
+      "width": 4.0,
+      "width_px": 32.0
+    },
+    {
+      "cond_id": "OG-mackenzie-07",
+      "distance": 27.409231294831866,
+      "distance_px": 219.2738503586549,
+      "geom_units": "experimental_units",
+      "id_shannon": 3.8781971701144617,
+      "nominal_id": NaN,
+      "width": 2.0,
+      "width_px": 16.0
+    },
+    {
+      "cond_id": "OG-mackenzie-08",
+      "distance": 166.731400242039,
+      "distance_px": 1333.851201936312,
+      "geom_units": "experimental_units",
+      "id_shannon": 4.448995081960738,
+      "nominal_id": NaN,
+      "width": 8.0,
+      "width_px": 64.0
+    },
+    {
+      "cond_id": "OG-mackenzie-09",
+      "distance": 19.64013889761681,
+      "distance_px": 157.1211111809345,
+      "geom_units": "experimental_units",
+      "id_shannon": 4.3673807742836415,
+      "nominal_id": NaN,
+      "width": 1.0,
+      "width_px": 8.0
+    },
+    {
+      "cond_id": "OG-mackenzie-10",
+      "distance": 104.03557439689698,
+      "distance_px": 832.2845951751758,
+      "geom_units": "experimental_units",
+      "id_shannon": 4.755362636933222,
+      "nominal_id": NaN,
+      "width": 4.0,
+      "width_px": 32.0
+    },
+    {
+      "cond_id": "OG-mackenzie-11",
+      "distance": 63.54246415106958,
+      "distance_px": 508.33971320855665,
+      "geom_units": "experimental_units",
+      "id_shannon": 5.034358008715541,
+      "nominal_id": NaN,
+      "width": 2.0,
+      "width_px": 16.0
+    },
+    {
+      "cond_id": "OG-mackenzie-12",
+      "distance": 356.55206962550733,
+      "distance_px": 2852.416557004058,
+      "geom_units": "experimental_units",
+      "id_shannon": 5.509981081762988,
+      "nominal_id": NaN,
+      "width": 8.0,
+      "width_px": 64.0
+    }
+  ],
+  "model_id": "openai/gpt-6.1-sol",
+  "model_params": {
+    "budget_charge": 0.00551,
+    "request": {
+      "max_tokens": 8192,
+      "messages": [
+        {
+          "content": "You are estimating human pointing performance in a controlled experiment.\nDevice: stylus on a digitising tablet, serial point-select task.\nInstruction: tap alternately between the two targets as quickly and accurately as possible.\n\nPredict the mean time in milliseconds to complete one selection for each of the following conditions.\n- id OG-mackenzie-01\n  Target-centre distance: 12.0608 pixels\n  Target width: 8 pixels\n- id OG-mackenzie-02\n  Target-centre distance: 89.0285 pixels\n  Target width: 32 pixels\n- id OG-mackenzie-03\n  Target-centre distance: 55.6448 pixels\n  Target width: 16 pixels\n- id OG-mackenzie-04\n  Target-centre distance: 321.799 pixels\n  Target width: 64 pixels\n- id OG-mackenzie-05\n  Target-centre distance: 47.5752 pixels\n  Target width: 8 pixels\n- id OG-mackenzie-06\n  Target-centre distance: 280.032 pixels\n  Target width: 32 pixels\n- id OG-mackenzie-07\n  Target-centre distance: 219.274 pixels\n  Target width: 16 pixels\n- id OG-mackenzie-08\n  Target-centre distance: 1333.85 pixels\n  Target width: 64 pixels\n- id OG-mackenzie-09\n  Target-centre distance: 157.121 pixels\n  Target width: 8 pixels\n- id OG-mackenzie-10\n  Target-centre distance: 832.285 pixels\n  Target width: 32 pixels\n- id OG-mackenzie-11\n  Target-centre distance: 508.34 pixels\n  Target width: 16 pixels\n- id OG-mackenzie-12\n  Target-centre distance: 2852.42 pixels\n  Target width: 64 pixels\n\nRespond with JSON only. No prose, no code fences.\n{\"predictions\":[{\"cond_id\":\"<id>\",\"time_ms\":<number>}, ...]} with exactly 12 entries, one per condition id given above.",
+          "role": "user"
+        }
+      ],
+      "model": "openai/gpt-6.1-sol",
+      "provider": {
+        "allow_fallbacks": false,
+        "max_price": {
+          "completion": 10.0,
+          "prompt": 2.0
+        },
+        "only": [
+          "openai"
+        ]
+      },
+      "reasoning": {
+        "effort": "low",
+        "exclude": true
+      },
+      "response_format": {
+        "type": "json_object"
+      }
+    },
+    "response": {
+      "choices": [
+        {
+          "finish_reason": "stop",
+          "index": 0,
+          "logprobs": null,
+          "message": {
+            "content": "{\"predictions\":[{\"cond_id\":\"OG-mackenzie-01\",\"time_ms\":292},{\"cond_id\":\"OG-mackenzie-02\",\"time_ms\":378},{\"cond_id\":\"OG-mackenzie-03\",\"time_ms\":414},{\"cond_id\":\"OG-mackenzie-04\",\"time_ms\":476},{\"cond_id\":\"OG-mackenzie-05\",\"time_ms\":506},{\"cond_id\":\"OG-mackenzie-06\",\"time_ms\":576},{\"cond_id\":\"OG-mackenzie-07\",\"time_ms\":662},{\"cond_id\":\"OG-mackenzie-08\",\"time_ms\":745},{\"cond_id\":\"OG-mackenzie-09\",\"time_ms\":733},{\"cond_id\":\"OG-mackenzie-10\",\"time_ms\":789},{\"cond_id\":\"OG-mackenzie-11\",\"time_ms\":830},{\"cond_id\":\"OG-mackenzie-12\",\"time_ms\":899}]}",
+            "reasoning_details": [
+              {
+                "data": "gAAAAABq7QmLPo-W0CAvxIyf1P3xs8LVnlfSfXoZoUsSTJxkTK1R_aN78WhYUSi96ETpaRTiS_F0d88O5yeJq8wW9Z3NwR8OyRkZI8JYJZxKvpI5_5JQZ7jNrruuMVdfZZURZM5gAq3guMVDYgroshvdEqtvhMsYCgPZQIk-QkeTbWmfXdMDPP18MnY2-okMLFOeftzbqjvu_ZPTOtJaaiT3nfqmOlbTC2UdqtaWnl-IZ2vuSF5kXQdRpyjG9NQNzLt_BP2_3WeRTf5AlnShYeC22M4nVDK8JsG8w3r_H3BaX07isFiZ8OevyEsteoTin5CjXoWyuMzT-AALzikw_1rRtRoJSwxW8-mAwvvE0vh-rlpuh_N58zwLH_wayyV823fyWL-U4Y5HYNnHUhe7NbqoYOAj14hQtneM5AK5FJyBaXIhyGkDw4-7CcmpS19rh7jw7y8wdbJpGtlbSUhvzwcBYN_0G1snMOyqyGNyVc2gJSvdLpuP7Woh56XdJ4h95dsFPQDxa2ee6xBpBXyX5q_dMdwLhn62SwGITFwdVJr1pbUO_6KUEBjuoVl6W7k_YPVgb5raOOaixIFGPcPTFtDOZGasVTOqSfbVHpddIQRBzsNwKSfLA-7VZ-fO2_y74UuxTC1R3GJXRjt7JmdMuHm1TiJSjaEWkEMgXt2S0yuFVCQVU_O4MSdkTEbBUdjw_vEhnKV2cyS1w2lWkPYX4I5bz7q9nbKaRde09r8BxulCr3Ksqh2WI3WyuXsspXehpjRqnz9OkLAuYCZhQVz9jpSRUU2dkjAH6NIpUlHa7XrWfBWdb5a-sidYnBIbPwwORwYbFwhlodinWIGLHif_uFXJl4-i6YemAVK3LX06_6mRyxH3iOlYfgIt3i9d7rA_c_oAqtsdRlztLd7m6Il2HCcWRRJurVQtWWG-UJZl9ykY8rLT0eLaKQapX0zNd3B7Gf8tHS31uKdoxge46HJwzETqA4W3Dnm6jw4V29gUBIPa7SBDcBhTSv-BqPDS3siUIvpLb-7naVVs9U2jF-8OMASZmQHm5ByTH82tW5pRBAIk5va9jth8LEeZhDbCW4swrRfPMjosM6OxVgXa7IVZ_1oY25OcS_cPIlZ-Mycgx31EumyCC6KhT4Pn5MT7LZJKrMU5azExTsk8h6vICQmw_G10_omC-zyL_3ok4BHS9MHB5U2MmNmX5Ay8PrE1tbtqv_hCsH4UEvNuSw9daJC4lYOb3fbLnQxalcl_Nk3hsVs6qSgwZwZnzcred9pUgHyty-JpYfyh9I6tnanlxchpEdL9o_PlV6JijWk20rXz9gUywiid6PxwDjebycpg41QJER4q9sZxsnDi1rqXvfxxXFvZN7eR1vbuVR3sAftYBbVWusa_Ki97AhtH6AyilBz_pNppp5fuui7vI6wEjnlpESYib2SXIlm--ZacMyKTBS1PYbW1BXVgOsTrGUEKn-QL1SzhPm82cmSkWxAtglkZnfs7MigEvKjTiRWCD_792iVgad9SCR2kQzxDf281Ufaj4X5vV5YwQ5Y1j-WtyBpjtYfRY8SR0bMKixdtAm3QYR7M69G6Nxn3rw8CQy6vO9R_dYATMCgISAxR8fWFpW_nKhM7ioV7et363L8NG7xvxR7f37ttplQeYQCA5aIVaXH6B9s1zXMqtq2xUmoloX3k9dmx_IVpCw_gOtgiUk__XpJpc2Vv3MSNejqWCkswhODrp-RGbezB4i4Ah7NthKZsnOwzFMEBHauLaNk_fqs7ppgGK3Hjst00lK2Q4lwMcEcxhTM_iAW_0Kgovbohars7OBz42Yg_-3u5U5h6Wx6Wzw2l3wktrcTjyNgoXkcjU_qnM0S6VfHaq17pevdFs8zSZ2Fl0gaHbDl_qnwpbimD58vrwsZpJvTNSXDu4EoMVbI3lql2NWEo2ytT7Ba2-rOMdnb7QWxLCFvn66wcQScsFn64uxJSldq__XOlffJS5yWa4M_QGwH_iRUJXOSqbo8dfBwFHssF1SiAMs6tYw9H1ErML8yl7Q4exut32tV8ziA7ZgM_lLqVp1iyWF0CJqEPCQTRrWffu19l7xul5UYsZRC1FFWQ01X1l5zeCGgMxzHI6Pyr0bSong-HLrSIKyVQNTK5pwzSy9zG5Sy9iJmB1gxkFw4RvQbt1VdB6_s8OUCxxHBtc3VDydp45QeVq8kKi55UcRMzsTsICgrvMzjySau2ogRNUVaDTEM-JfkIJpnUmde3pUrQKnvP9yfsiD4tF4TJGScCe_tLGiY40zyR5dIadd2DrWvhdgYPbvN75VKPFude0lOsWN4YPwvlIdpUCQnmlzV_ld6uPnaVydGQ-ayEpQ7ZBnGklqUNRLhjAatj0X61va4JR3-ordahx_IhJtsgfgdBPj7ktD2TazVmsG-mDsLj52NWokfvp-Poj3p79FncWcWWI3oeICLBv47HccJbhqU6diHG6evCAdT7QUTuX6z5aUDPpOVIbcJIzc4VDKW9nws8pDkZR8xxQx9VzWD3910cQsiDf8sdWZzYmTKnC9u6EwIJ5Cj4UPO-ikVtYrI21hfL-BvRfA7WQcnud0qd6p7OAW6zJ3eHGBmD3WdWDA2Kmm0u5v_IyUqmHPuLuP-N3AHXjM0kvHC8HRwjXb2kSChURo5QBrgpTuCvziehEKJhG6gL0tDZ2AvrnAkr4yMoZJB30Afh0jm66RV5x8T8At6s59Ma3WQri1ukSmCgMpDyXHUnYtc7ZwmO1jCROuciH8FCYB8SIvZJh7shkSoqlSEoZNcqUSqIuClHaWl6LgN9BUdrnG9anm8EYYftiCEXFwP98Nw1MhIJzukDY5G71yU3mgcTW2gX7F45rS4MIALchuSFHiwnXFcF-E1WBcAbjQA9tSM4kGWpf_Hdw2aa4sRpA0FwjC_mYqb4FTjGMS7pk-o4AceZdA4xC89FaIMFYAwbk5YNN1jrRHzeH2CnI_ZXkhxXfVe8HgxCJWAIFVjErE6-c7G-_E2__nemCFLFp_kNxHUe2hbpaHwVHL7Q2i_onI_V1qKyXmkWs29o9-vWFKR01a3vMqjgEHRNT-yKi5OIkWQ-tPbrjCeNT8hGcveqx7AmT_7PmzLUfz1JXeDadY4fUYotB4keVew3DXey_NBQ5g836ZM2BzvoV6cp-TIpo53SkzU6yu6qFzvYhobAOVzUIwLmQlhQsyquuCKTtIesqsumjz0H7fMx8Nw6dbb8aluUrPSC9STllDJ1SVHowbllQ_5mQWegKakuRlIfqs1brim9RiT5VW2YC7wWxW6MeMiEczRLPlpu29UaEtvoi-W8yqYYd-Z80s2_JOcUtyI6Azvs63kwjdM7-jEVBVeR2CMZsuIKidHcFQLRQRp5MHwezx9YAQELfkSH2GTPslPb_ibuX_0Bwg9jsbf5NdM2ZvRhQgrxrfvZAD45JSimcltFZcoYJFSM8-yCeV6UXkZKg_HkjqDKaRZ-fwOTsUW6C1VQD3PXO3m8qfDPrk9fA8jH3DpNfuiS9e0Mpu1VBlYvKgCmzedmwv54VQSEqH3-pwrazlmITQ8mtbXTy309qjFcdRvXEVJHC1yO9iptx3uBAS7ATw3pbGQjFvtRcxDHQapUBwFfgha_lKcyzE3q1gt5lZf8DGRLwwFRfXOdNtt-5j8Ms4GiLntm9aERYQy0MQFzM3p9OwaxU8AMqCgOL6ESHdOV-hyPKfE4nYdIMQLCyp8cvXi_RGoQDG4mgspYNBgBShpyrSqOulPOPJeslBoXRO4ZEajIjFyhLfTwGQ80nMWIrIPOn2hXtIl83hMTQqBESk-Rrb5egDjXHJeUYsbDYuCUChr6INRuszZCbogecCXNgJyPb7F68zjIpwMIs585gvbhtDKr1yhtfvyc9sNHUWmvOTcO6phvX9LNKL_Iz62tpRakg-LilWtWpzfy0bS0QnxWYHH9b3HJdusahQRMakFLPOW7uupke3BcQHoQBGk6m4Labq-SKlkhonuPgE0qBjHADmJW8gNRlQCJlriQEa6SveRwOCK87cBOCg61Iz-FVZ48sqZORwViTeM9r4Q-ag==.eyJlbmRwb2ludF9zbHVnIjoib3BlbmFpL2dwdC02LjEtc29sLTIwMjYwOTI5fG9wZW5haSJ9",
+                "format": "openai-responses-v1",
+                "id": "rs_08c8a626056b8f91016aed098222b887d1be7f6887472b6452",
+                "index": 0,
+                "type": "reasoning.encrypted"
+              }
+            ],
+            "refusal": null,
+            "role": "assistant"
+          },
+          "native_finish_reason": "completed"
+        }
+      ],
+      "created": 1793919360,
+      "id": "gen-1793919360-mTncyOgEBVjyEwxtZrYT",
+      "model": "openai/gpt-6.1-sol",
+      "object": "chat.completion",
+      "provider": "OpenAI",
+      "service_tier": "default",
+      "system_fingerprint": null,
+      "usage": {
+        "completion_tokens": 458,
+        "completion_tokens_details": {
+          "audio_tokens": 0,
+          "image_tokens": 0,
+          "reasoning_tokens": 263
+        },
+        "cost": 0.00551,
+        "cost_details": {
+          "upstream_inference_completions_cost": 0.00458,
+          "upstream_inference_cost": 0.00551,
+          "upstream_inference_prompt_cost": 0.00093
+        },
+        "is_byok": false,
+        "prompt_tokens": 465,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "video_tokens": 0
+        },
+        "total_tokens": 923
+      }
+    },
+    "served_model": "openai/gpt-6.1-sol",
+    "served_provider": "OpenAI"
+  },
+  "note": "",
+  "parse_status": "ok",
+  "predictions": [
+    {
+      "cond_id": "OG-mackenzie-01",
+      "value": 292.0
+    },
+    {
+      "cond_id": "OG-mackenzie-02",
+      "value": 378.0
+    },
+    {
+      "cond_id": "OG-mackenzie-03",
+      "value": 414.0
+    },
+    {
+      "cond_id": "OG-mackenzie-04",
+      "value": 476.0
+    },
+    {
+      "cond_id": "OG-mackenzie-05",
+      "value": 506.0
+    },
+    {
+      "cond_id": "OG-mackenzie-06",
+      "value": 576.0
+    },
+    {
+      "cond_id": "OG-mackenzie-07",
+      "value": 662.0
+    },
+    {
+      "cond_id": "OG-mackenzie-08",
+      "value": 745.0
+    },
+    {
+      "cond_id": "OG-mackenzie-09",
+      "value": 733.0
+    },
+    {
+      "cond_id": "OG-mackenzie-10",
+      "value": 789.0
+    },
+    {
+      "cond_id": "OG-mackenzie-11",
+      "value": 830.0
+    },
+    {
+      "cond_id": "OG-mackenzie-12",
+      "value": 899.0
+    }
+  ],
+  "provider": "openrouter",
+  "raw_text": "{\"predictions\":[{\"cond_id\":\"OG-mackenzie-01\",\"time_ms\":292},{\"cond_id\":\"OG-mackenzie-02\",\"time_ms\":378},{\"cond_id\":\"OG-mackenzie-03\",\"time_ms\":414},{\"cond_id\":\"OG-mackenzie-04\",\"time_ms\":476},{\"cond_id\":\"OG-mackenzie-05\",\"time_ms\":506},{\"cond_id\":\"OG-mackenzie-06\",\"time_ms\":576},{\"cond_id\":\"OG-mackenzie-07\",\"time_ms\":662},{\"cond_id\":\"OG-mackenzie-08\",\"time_ms\":745},{\"cond_id\":\"OG-mackenzie-09\",\"time_ms\":733},{\"cond_id\":\"OG-mackenzie-10\",\"time_ms\":789},{\"cond_id\":\"OG-mackenzie-11\",\"time_ms\":830},{\"cond_id\":\"OG-mackenzie-12\",\"time_ms\":899}]}",
+  "spec": {
+    "anchor_cond_ids": [],
+    "attempt": 1,
+    "cell_id": "307d2438b4b0",
+    "dataset": "mackenzie",
+    "image_hashes": [],
+    "image_paths": [],
+    "model": "openai/gpt-6.1-sol",
+    "n_anchors": 0,
+    "prompt": "You are estimating human pointing performance in a controlled experiment.\nDevice: stylus on a digitising tablet, serial point-select task.\nInstruction: tap alternately between the two targets as quickly and accurately as possible.\n\nPredict the mean time in milliseconds to complete one selection for each of the following conditions.\n- id OG-mackenzie-01\n  Target-centre distance: 12.0608 pixels\n  Target width: 8 pixels\n- id OG-mackenzie-02\n  Target-centre distance: 89.0285 pixels\n  Target width: 32 pixels\n- id OG-mackenzie-03\n  Target-centre distance: 55.6448 pixels\n  Target width: 16 pixels\n- id OG-mackenzie-04\n  Target-centre distance: 321.799 pixels\n  Target width: 64 pixels\n- id OG-mackenzie-05\n  Target-centre distance: 47.5752 pixels\n  Target width: 8 pixels\n- id OG-mackenzie-06\n  Target-centre distance: 280.032 pixels\n  Target width: 32 pixels\n- id OG-mackenzie-07\n  Target-centre distance: 219.274 pixels\n  Target width: 16 pixels\n- id OG-mackenzie-08\n  Target-centre distance: 1333.85 pixels\n  Target width: 64 pixels\n- id OG-mackenzie-09\n  Target-centre distance: 157.121 pixels\n  Target width: 8 pixels\n- id OG-mackenzie-10\n  Target-centre distance: 832.285 pixels\n  Target width: 32 pixels\n- id OG-mackenzie-11\n  Target-centre distance: 508.34 pixels\n  Target width: 16 pixels\n- id OG-mackenzie-12\n  Target-centre distance: 2852.42 pixels\n  Target width: 64 pixels\n\nRespond with JSON only. No prose, no code fences.\n{\"predictions\":[{\"cond_id\":\"<id>\",\"time_ms\":<number>}, ...]} with exactly 12 entries, one per condition id given above.",
+    "prompt_version": "offgrid-v1",
+    "protocol_version": 4,
+    "repeat": 1,
+    "representation": "offgrid",
+    "run_id": "91cf1ebcaaa8",
+    "scored_cond_ids": [
+      "OG-mackenzie-01",
+      "OG-mackenzie-02",
+      "OG-mackenzie-03",
+      "OG-mackenzie-04",
+      "OG-mackenzie-05",
+      "OG-mackenzie-06",
+      "OG-mackenzie-07",
+      "OG-mackenzie-08",
+      "OG-mackenzie-09",
+      "OG-mackenzie-10",
+      "OG-mackenzie-11",
+      "OG-mackenzie-12"
+    ],
+    "split_seed": 518,
+    "task": "time",
+    "time_var": "mackenzie_mt"
+  },
+  "time_base_provenance": "",
+  "timestamp_utc": "2026-11-05T22:56:12.575352+00:00",
+  "usage": {
+    "completion_tokens": 458,
+    "latency_ms": 11787.729916046374,
+    "prompt_tokens": 465
+  }
+}

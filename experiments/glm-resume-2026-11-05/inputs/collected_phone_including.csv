@@ -1,0 +1,7 @@
+dataset,device,posture,cond_id,distance,width,target_height_mm,geom_units,distance_px,width_px,id_shannon,nominal_id,time_ms,err_rate,n,n_attempts,time_var,source,id_fitts
+collected_phone_including,phone,one_hand_thumb: 7 sessions; two_hands_index: 1 sessions,A32W12,32,12,24,mm,,,1.874469117916141,,470.778333333383,0.0666666666666666,8,120,recorded_pointing_task_interval,collected_including,2.415037499278844
+collected_phone_including,phone,one_hand_thumb: 7 sessions; two_hands_index: 1 sessions,A32W4,32,4,24,mm,,,3.169925001442312,,568.3150000000993,0.3083333333333333,8,120,recorded_pointing_task_interval,collected_including,4.0
+collected_phone_including,phone,one_hand_thumb: 7 sessions; two_hands_index: 1 sessions,A32W8,32,8,24,mm,,,2.321928094887362,,458.4141666665678,0.1666666666666666,8,120,recorded_pointing_task_interval,collected_including,3.0
+collected_phone_including,phone,one_hand_thumb: 7 sessions; two_hands_index: 1 sessions,A48W12,48,12,24,mm,,,2.321928094887362,,459.1008333332837,0.0583333333333333,8,120,recorded_pointing_task_interval,collected_including,3.0
+collected_phone_including,phone,one_hand_thumb: 7 sessions; two_hands_index: 1 sessions,A48W4,48,4,24,mm,,,3.700439718141092,,546.3108333331843,0.3333333333333333,8,120,recorded_pointing_task_interval,collected_including,4.584962500721156
+collected_phone_including,phone,one_hand_thumb: 7 sessions; two_hands_index: 1 sessions,A48W8,48,8,24,mm,,,2.807354922057604,,663.2600000001488,0.175,8,120,recorded_pointing_task_interval,collected_including,3.584962500721156

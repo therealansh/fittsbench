@@ -1,0 +1,305 @@
+{
+  "geometry": [
+    {
+      "cond_id": "OG-pdd-01",
+      "distance": 3.3324772977867707,
+      "distance_px": 12.03088783769174,
+      "geom_units": "mm",
+      "id_shannon": 2.326259162152899,
+      "nominal_id": NaN,
+      "width": 0.83,
+      "width_px": 2.9964605946201037
+    },
+    {
+      "cond_id": "OG-pdd-02",
+      "distance": 21.793600821564898,
+      "distance_px": 78.67911575505968,
+      "geom_units": "mm",
+      "id_shannon": 2.919213752293833,
+      "nominal_id": NaN,
+      "width": 3.32,
+      "width_px": 11.985842378480417
+    },
+    {
+      "cond_id": "OG-pdd-03",
+      "distance": 186.96151274910164,
+      "distance_px": 674.9672357388521,
+      "geom_units": "mm",
+      "id_shannon": 3.162823768810701,
+      "nominal_id": NaN,
+      "width": 23.5,
+      "width_px": 84.83954695611138
+    },
+    {
+      "cond_id": "OG-pdd-04",
+      "distance": 61.25441716658345,
+      "distance_px": 221.14029793504645,
+      "geom_units": "mm",
+      "id_shannon": 3.591769642529674,
+      "nominal_id": NaN,
+      "width": 5.54,
+      "width_px": 20.00047192071732
+    },
+    {
+      "cond_id": "OG-pdd-05",
+      "distance": 24.047479950202852,
+      "distance_px": 86.8160555068673,
+      "geom_units": "mm",
+      "id_shannon": 4.20364831533468,
+      "nominal_id": NaN,
+      "width": 1.38,
+      "width_px": 4.982067012741859
+    },
+    {
+      "cond_id": "OG-pdd-06",
+      "distance": 2980.258055550868,
+      "distance_px": 10759.308223201577,
+      "geom_units": "mm",
+      "id_shannon": 4.714598547264634,
+      "nominal_id": NaN,
+      "width": 118.0,
+      "width_px": 426.00283152430393
+    },
+    {
+      "cond_id": "OG-pdd-07",
+      "distance": 476.8867070709835,
+      "distance_px": 1721.6532841401718,
+      "geom_units": "mm",
+      "id_shannon": 5.121916897938953,
+      "nominal_id": NaN,
+      "width": 14.1,
+      "width_px": 50.90372817366682
+    },
+    {
+      "cond_id": "OG-pdd-08",
+      "distance": 3239.041069749263,
+      "distance_px": 11693.564975734716,
+      "geom_units": "mm",
+      "id_shannon": 5.550862771657926,
+      "nominal_id": NaN,
+      "width": 70.6,
+      "width_px": 254.8796602170835
+    },
+    {
+      "cond_id": "OG-pdd-09",
+      "distance": 67.69150852834838,
+      "distance_px": 244.37944324769472,
+      "geom_units": "mm",
+      "id_shannon": 6.36730176659362,
+      "nominal_id": NaN,
+      "width": 0.83,
+      "width_px": 2.9964605946201037
+    },
+    {
+      "cond_id": "OG-pdd-10",
+      "distance": 355.3663152735555,
+      "distance_px": 1282.9411570753657,
+      "geom_units": "mm",
+      "id_shannon": 6.755395652339358,
+      "nominal_id": NaN,
+      "width": 3.32,
+      "width_px": 11.985842378480417
+    },
+    {
+      "cond_id": "OG-pdd-11",
+      "distance": 3069.405182319993,
+      "distance_px": 11081.146599692282,
+      "geom_units": "mm",
+      "id_shannon": 7.040158039093971,
+      "nominal_id": NaN,
+      "width": 23.5,
+      "width_px": 84.83954695611138
+    },
+    {
+      "cond_id": "OG-pdd-12",
+      "distance": 1004.2516076818354,
+      "distance_px": 3625.542613858443,
+      "geom_units": "mm",
+      "id_shannon": 7.50995590078618,
+      "nominal_id": NaN,
+      "width": 5.54,
+      "width_px": 20.00047192071732
+    }
+  ],
+  "model_id": "openai/gpt-6.1-sol",
+  "model_params": {
+    "budget_charge": 0.004514,
+    "request": {
+      "max_tokens": 8192,
+      "messages": [
+        {
+          "content": "You are estimating human pointing performance in a controlled experiment.\nDevice: mouse, constant gain 4.36, cursor constrained to horizontal movement.\nInstruction: click the targets as fast as possible while maintaining an error rate below 5%.\n\nPredict the mean time in milliseconds to complete one selection for each of the following conditions.\n- id OG-pdd-01\n  Target-centre distance: 3.33248 mm\n  Target width: 0.83 mm\n- id OG-pdd-02\n  Target-centre distance: 21.7936 mm\n  Target width: 3.32 mm\n- id OG-pdd-03\n  Target-centre distance: 186.962 mm\n  Target width: 23.5 mm\n- id OG-pdd-04\n  Target-centre distance: 61.2544 mm\n  Target width: 5.54 mm\n- id OG-pdd-05\n  Target-centre distance: 24.0475 mm\n  Target width: 1.38 mm\n- id OG-pdd-06\n  Target-centre distance: 2980.26 mm\n  Target width: 118 mm\n- id OG-pdd-07\n  Target-centre distance: 476.887 mm\n  Target width: 14.1 mm\n- id OG-pdd-08\n  Target-centre distance: 3239.04 mm\n  Target width: 70.6 mm\n- id OG-pdd-09\n  Target-centre distance: 67.6915 mm\n  Target width: 0.83 mm\n- id OG-pdd-10\n  Target-centre distance: 355.366 mm\n  Target width: 3.32 mm\n- id OG-pdd-11\n  Target-centre distance: 3069.41 mm\n  Target width: 23.5 mm\n- id OG-pdd-12\n  Target-centre distance: 1004.25 mm\n  Target width: 5.54 mm\n\nRespond with JSON only. No prose, no code fences.\n{\"predictions\":[{\"cond_id\":\"<id>\",\"time_ms\":<number>}, ...]} with exactly 12 entries, one per condition id given above.",
+          "role": "user"
+        }
+      ],
+      "model": "openai/gpt-6.1-sol",
+      "provider": {
+        "allow_fallbacks": false,
+        "max_price": {
+          "completion": 10.0,
+          "prompt": 2.0
+        },
+        "only": [
+          "openai"
+        ]
+      },
+      "reasoning": {
+        "effort": "low",
+        "exclude": true
+      },
+      "response_format": {
+        "type": "json_object"
+      }
+    },
+    "response": {
+      "choices": [
+        {
+          "finish_reason": "stop",
+          "index": 0,
+          "logprobs": null,
+          "message": {
+            "content": "{\"predictions\":[{\"cond_id\":\"OG-pdd-01\",\"time_ms\":511},{\"cond_id\":\"OG-pdd-02\",\"time_ms\":605},{\"cond_id\":\"OG-pdd-03\",\"time_ms\":659},{\"cond_id\":\"OG-pdd-04\",\"time_ms\":713},{\"cond_id\":\"OG-pdd-05\",\"time_ms\":804},{\"cond_id\":\"OG-pdd-06\",\"time_ms\":1179},{\"cond_id\":\"OG-pdd-07\",\"time_ms\":991},{\"cond_id\":\"OG-pdd-08\",\"time_ms\":1334},{\"cond_id\":\"OG-pdd-09\",\"time_ms\":1143},{\"cond_id\":\"OG-pdd-10\",\"time_ms\":1233},{\"cond_id\":\"OG-pdd-11\",\"time_ms\":1548},{\"cond_id\":\"OG-pdd-12\",\"time_ms\":1414}]}",
+            "reasoning_details": [
+              {
+                "data": "gAAAAABq7QsXRgtczjXW1wevY6lSRmb7vmY2EKONOU8sI_GbzfZayc2-ueIIdAdy-kteZFFoZ2Vcfj7Gkz3XI_KKktNMq_2Rm0_GXQdv_ATUpx6JxlYM4MwkZD9YqfjgOoWHE7OoFArLBMRhVuFg2VqoYna_OTuZ8iqeQxvDQaFzQ7toVexES51WbVCmtnxsHkfZBc9lvL8AbvUtX-Xb1UJ3udjh0EBTvbrQzv8jw78DmrqUQsS-FdT7qV9TOJ9HAAbdpvWfRVjidmfrIsFBW-5JViMIFanbZDLfO-2ZJjVSCpvU9i7wYaOmHr-HPGuwf69bNKoGxw4e0ckseB4oNM69wbeTmlm1kMonUypzYVYt7yx_7VjcFBxmdrCCgCyuaGz8PeCf1zQ7LifcecriR_nYB48tdaD8v5BVXhFyCx5yvfyzz6xzdyfHX9pWI5YlcXBl91TdbDUhisfl-ZJKIaOd55G79SDpgqA9BWNNSM8idOGcYGY2BSiILzpw9QrwXccuWsvnh3yJHAg0ULq5MB8_HiwlhPTf5JtYum1vbM6xpo-NlDeJfHfciaDIJCHECUar9yDUqSuww4xDohJ-BVZTcFj1mZ1vhxenQw30zSZT7mBpEybrQ0_aDamEOKD5QD-ho6e72pF6zxhY_QSaqTYl6bwBFbW0dBVuBUV4KJLeVHBNawKlRrpTUZHIAqxV-HciF0iNi--gymCxOxyIZzEs919qz1cdzAUf9rNukIvripqBeETr1xBIHE1TR2f5pnie7Z2Ap-QNRcW_1LIJDaIjBsmJeUU-OBNuwpuJlvnKe1dCKx9ym9HZWSl6KPPyA2M2GC0qc3fUAkBMcvzNnY_Uv6CsFm-hBy9Z9CVqAJnEKyKaTOPJq8U0_3oge1K641MwI-3QM3t4qrpFntEEFr4b39UAAW5Fa6jjmRoB_0crgOI8USa9ePPovmMc350rhEGWyO3B6hkFlOY4ePAjABvZESSj8m5MpjyuhQ1CU6iAdNJnBC5weZJZFQGgtZPHHW84LnNuG1rx0oVT4R4m7qfpGYB2PoEgXYc-IjziKRX-Uul6hs6g5SncbYlkM9JGPym3hV0dAti0hPLD8mWdjnWZnoVswLBIy20PSTPQd6V2QuTZYZHQWD1Pn6xGFNyrCMYSfqo7kIraTuc-ZX9pf8cHScJye28NNpn6vDznXNHybhGZTF1uCQ6TE5fIZjgt_UCRTYkiAa1v03CFP8A_kCsQ84Yz0Faip_XZAbVGzxvhtN4KsmVY6HdyCGn9PP4YwerSOY1Mn0MkabW4NiMPKm1M_8yZUG6R-n0KydpN5QK2APKvRUVDkzsJKPPtYOW3D_W1EIugTyjnj_3hYCtwTATnCsl-jfGy6jfEk4mgiyO5a9SIR_Nfp31wozt-S-Q9aQeRq1HNBkodVriq60t10h1aJhTg0apLcTHXFBy45jo9QaAuV9qS24DDHs5ZyZDW-IQLU60QYPo1TbvYgnzSAqtsXakfuWuOLkgd4PBom0LQArXC-wCo4cg1Umxt9FfXCXhz_LXlK7hAcreuxEe-q7DpMCPnQxL2YHFpWezn-fbLJCNrLqW8dHJ41TkzYJ8svtGxwwt_cCRxv_BTaKfGE6IQn4aNb3CeubkSElZlODIk0uhZRmFOfjlT12a3iZ-cZH10dvUoC8cimWCECcV2OOThzEyKeK07MdNLzGwJhCQLxBv4ocod71OH6yVUVDGmIWY-0n6e6dXXbm55Wpuj_d53zVZ_bW8yeAFMkjejgjf0ghGXwHB2paQKNwxHzYz4aDl6k7dqAJJahe5-vRuLGtbqVkXOqDNUHUPlTDmt0qt9k6QC2GXJTozW5XtFyr4EhOoa_CZHhf7IcgJUnp5hTvfj4IdASPI9jxF-6F0p-yFQHOSeGyCy6UKD1-ZfLovGXGS9j17CA6fOfIzoDu9MRDGLSvR5rWCW5DRqYh36dctcmWzb8s-CZ3A0F6em5Evv7d7LLQCWc5AZvncGkhXZfF_LLYXMDM5SZumHi-B0sNvqsCf_lG4lWtOUKvaUwXNA45bIZHNS3a8DdhAhjcJn24KAayTbWMN6AewJHYdFURcURG7bnG9mQrMxph_9zo3YgCxCTvMgvaPWHA8DUmlTqY8YU_Z9E235jNi8-Z0ewcg9Jgtoh3vRjMofpysHmPiNzU2b5SlxJQBrMi1pUnXrvS37xU8C8KX6gUc0QXgoV1kp5jOysd5ytEZkeX8cwRvL0ewTiFECyOUdB6iqLw01IooPVuPqAO-GrnI2OEDFKRwoVQpxQT2KUsAqVE7u5L5fg-dNWzJyC0bFbTXwRyoQi4ryTLPWPdnhyny-Ll8jBiJHb-uhEvj2Bc_v_ugskc_WkoZzFLUg_1R1Syaij-SlH76hpuZ7WsfoOoei2GO-k-fCEfNMrnx5mxowkfZHrbApIy0d8RNdaefhtoexGqcQ9abdAKhSNRS3CIrpob91UebhfIH3guwf009iTRnDGGr1AqgBne78spaZJEDFD-1eKatzxbxryjsMwamo3aXqCQ8TBc8N746_wmA4Xc0yKTtY0dDOsZfQZeWfLOd_LH4l6m_5sbnZzUsET8BGk4YYv8UWfsHaA3GabENrQ-DObDwTTzgTxe6oBdmiMRLUfLabdG9Ap7J_aLL1nZPxUqN1wLCVy4V6DSr0ok5wokgeEJzYjmVz3c2NVw5hyyQoWbPznYzAe-kvqrWkuoBYAwJ6R4mLgSzBOZ_AiGar7HhRz7HAmlTXS_i-0ncAJGq-00G3OF427JK0AZH5mmBTlhp_G__-eryMFIfFiLpTxFyaUUL-Zianxhju51RymKik1eSHLYsfW1fBG12gv8SLLEVz62sol5UrCk4bQSrB5B-6c176Wa_aoM5ABLMtY0jax2BlcGTFM2SksLxPbxQTl12Gph5QAs9LosxSSNdc6WAa_pcVHWJaF9vzIfU_92dwl-5GfT0CFsl8TiXEq8ZgT8QCnsl6An0ZHi4x4WO5_y8PLJAztAlONEUPYqqpZSRHfuGVJgQtIQgFxp9AQ8KUPNQ_83ZVARLPPtyvJfP_vxcX5OoeGwHVsozNbPH2JjfKA9efVMvcl1G4p42BZHM1jzCCVid4nQvXALgjZV1_hilKoS_8Id8ohmZa8vLuWDTPVPo4G4aYa84r0zBsN30hDajK9x5_OJVnAiaOQhpo8HkzQXOIQQKrRw7UcMCW.eyJlbmRwb2ludF9zbHVnIjoib3BlbmFpL2dwdC02LjEtc29sLTIwMjYwOTI5fG9wZW5haSJ9",
+                "format": "openai-responses-v1",
+                "id": "rs_0294f0564d4f4716016aed0b1316a887d1a1551dfc64e383ea",
+                "index": 0,
+                "type": "reasoning.encrypted"
+              }
+            ],
+            "refusal": null,
+            "role": "assistant"
+          },
+          "native_finish_reason": "completed"
+        }
+      ],
+      "created": 1793919761,
+      "id": "gen-1793919761-qZ9DCAQRFnAt0l4HsWHw",
+      "model": "openai/gpt-6.1-sol",
+      "object": "chat.completion",
+      "provider": "OpenAI",
+      "service_tier": "default",
+      "system_fingerprint": null,
+      "usage": {
+        "completion_tokens": 355,
+        "completion_tokens_details": {
+          "audio_tokens": 0,
+          "image_tokens": 0,
+          "reasoning_tokens": 166
+        },
+        "cost": 0.004514,
+        "cost_details": {
+          "upstream_inference_completions_cost": 0.00355,
+          "upstream_inference_cost": 0.004514,
+          "upstream_inference_prompt_cost": 0.000964
+        },
+        "is_byok": false,
+        "prompt_tokens": 482,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "video_tokens": 0
+        },
+        "total_tokens": 837
+      }
+    },
+    "served_model": "openai/gpt-6.1-sol",
+    "served_provider": "OpenAI"
+  },
+  "note": "",
+  "parse_status": "ok",
+  "predictions": [
+    {
+      "cond_id": "OG-pdd-01",
+      "value": 511.0
+    },
+    {
+      "cond_id": "OG-pdd-02",
+      "value": 605.0
+    },
+    {
+      "cond_id": "OG-pdd-03",
+      "value": 659.0
+    },
+    {
+      "cond_id": "OG-pdd-04",
+      "value": 713.0
+    },
+    {
+      "cond_id": "OG-pdd-05",
+      "value": 804.0
+    },
+    {
+      "cond_id": "OG-pdd-06",
+      "value": 1179.0
+    },
+    {
+      "cond_id": "OG-pdd-07",
+      "value": 991.0
+    },
+    {
+      "cond_id": "OG-pdd-08",
+      "value": 1334.0
+    },
+    {
+      "cond_id": "OG-pdd-09",
+      "value": 1143.0
+    },
+    {
+      "cond_id": "OG-pdd-10",
+      "value": 1233.0
+    },
+    {
+      "cond_id": "OG-pdd-11",
+      "value": 1548.0
+    },
+    {
+      "cond_id": "OG-pdd-12",
+      "value": 1414.0
+    }
+  ],
+  "provider": "openrouter",
+  "raw_text": "{\"predictions\":[{\"cond_id\":\"OG-pdd-01\",\"time_ms\":511},{\"cond_id\":\"OG-pdd-02\",\"time_ms\":605},{\"cond_id\":\"OG-pdd-03\",\"time_ms\":659},{\"cond_id\":\"OG-pdd-04\",\"time_ms\":713},{\"cond_id\":\"OG-pdd-05\",\"time_ms\":804},{\"cond_id\":\"OG-pdd-06\",\"time_ms\":1179},{\"cond_id\":\"OG-pdd-07\",\"time_ms\":991},{\"cond_id\":\"OG-pdd-08\",\"time_ms\":1334},{\"cond_id\":\"OG-pdd-09\",\"time_ms\":1143},{\"cond_id\":\"OG-pdd-10\",\"time_ms\":1233},{\"cond_id\":\"OG-pdd-11\",\"time_ms\":1548},{\"cond_id\":\"OG-pdd-12\",\"time_ms\":1414}]}",
+  "spec": {
+    "anchor_cond_ids": [],
+    "attempt": 1,
+    "cell_id": "74cfe8b4d8a0",
+    "dataset": "pdd",
+    "image_hashes": [],
+    "image_paths": [],
+    "model": "openai/gpt-6.1-sol",
+    "n_anchors": 0,
+    "prompt": "You are estimating human pointing performance in a controlled experiment.\nDevice: mouse, constant gain 4.36, cursor constrained to horizontal movement.\nInstruction: click the targets as fast as possible while maintaining an error rate below 5%.\n\nPredict the mean time in milliseconds to complete one selection for each of the following conditions.\n- id OG-pdd-01\n  Target-centre distance: 3.33248 mm\n  Target width: 0.83 mm\n- id OG-pdd-02\n  Target-centre distance: 21.7936 mm\n  Target width: 3.32 mm\n- id OG-pdd-03\n  Target-centre distance: 186.962 mm\n  Target width: 23.5 mm\n- id OG-pdd-04\n  Target-centre distance: 61.2544 mm\n  Target width: 5.54 mm\n- id OG-pdd-05\n  Target-centre distance: 24.0475 mm\n  Target width: 1.38 mm\n- id OG-pdd-06\n  Target-centre distance: 2980.26 mm\n  Target width: 118 mm\n- id OG-pdd-07\n  Target-centre distance: 476.887 mm\n  Target width: 14.1 mm\n- id OG-pdd-08\n  Target-centre distance: 3239.04 mm\n  Target width: 70.6 mm\n- id OG-pdd-09\n  Target-centre distance: 67.6915 mm\n  Target width: 0.83 mm\n- id OG-pdd-10\n  Target-centre distance: 355.366 mm\n  Target width: 3.32 mm\n- id OG-pdd-11\n  Target-centre distance: 3069.41 mm\n  Target width: 23.5 mm\n- id OG-pdd-12\n  Target-centre distance: 1004.25 mm\n  Target width: 5.54 mm\n\nRespond with JSON only. No prose, no code fences.\n{\"predictions\":[{\"cond_id\":\"<id>\",\"time_ms\":<number>}, ...]} with exactly 12 entries, one per condition id given above.",
+    "prompt_version": "offgrid-v1",
+    "protocol_version": 4,
+    "repeat": 2,
+    "representation": "offgrid",
+    "run_id": "4fe6cd6d7ae1",
+    "scored_cond_ids": [
+      "OG-pdd-01",
+      "OG-pdd-02",
+      "OG-pdd-03",
+      "OG-pdd-04",
+      "OG-pdd-05",
+      "OG-pdd-06",
+      "OG-pdd-07",
+      "OG-pdd-08",
+      "OG-pdd-09",
+      "OG-pdd-10",
+      "OG-pdd-11",
+      "OG-pdd-12"
+    ],
+    "split_seed": 518,
+    "task": "time",
+    "time_var": "pdd_click_to_click"
+  },
+  "time_base_provenance": "inherited: PD-Dataset.pickle carries processed-data indices with no timestamp column, so 2 ms per index comes from Mueller et al. (2017), where 1,000 Hz acquisition is downsampled to 500 Hz. Not re-measured.",
+  "timestamp_utc": "2026-11-05T23:02:48.643295+00:00",
+  "usage": {
+    "completion_tokens": 355,
+    "latency_ms": 6736.845916020684,
+    "prompt_tokens": 482
+  }
+}

@@ -1,0 +1,17 @@
+dataset,cond_id,distance,width,geom_units,distance_px,width_px,id_fitts,id_shannon,nominal_id,time_ms,time_var,err_rate,n,source
+mackenzie,A8W8,8.0,8.0,experimental_units,64.0,64.0,1.0,1.0,1.0,254.0,mackenzie_mt,0.0,,mackenzie1992_gi_table1
+mackenzie,A8W4,8.0,4.0,experimental_units,64.0,32.0,2.0,1.584962500721156,2.0,353.0,mackenzie_mt,0.019,,mackenzie1992_gi_table1
+mackenzie,A16W8,16.0,8.0,experimental_units,128.0,64.0,2.0,1.584962500721156,2.0,344.0,mackenzie_mt,0.008,,mackenzie1992_gi_table1
+mackenzie,A8W2,8.0,2.0,experimental_units,64.0,16.0,3.0,2.321928094887362,3.0,481.0,mackenzie_mt,0.017,,mackenzie1992_gi_table1
+mackenzie,A16W4,16.0,4.0,experimental_units,128.0,32.0,3.0,2.321928094887362,3.0,472.0,mackenzie_mt,0.021,,mackenzie1992_gi_table1
+mackenzie,A32W8,32.0,8.0,experimental_units,256.0,64.0,3.0,2.321928094887362,3.0,501.0,mackenzie_mt,0.006,,mackenzie1992_gi_table1
+mackenzie,A8W1,8.0,1.0,experimental_units,64.0,8.0,4.0,3.169925001442312,4.0,649.0,mackenzie_mt,0.08800000000000001,,mackenzie1992_gi_table1
+mackenzie,A16W2,16.0,2.0,experimental_units,128.0,16.0,4.0,3.169925001442312,4.0,603.0,mackenzie_mt,0.021,,mackenzie1992_gi_table1
+mackenzie,A32W4,32.0,4.0,experimental_units,256.0,32.0,4.0,3.169925001442312,4.0,605.0,mackenzie_mt,0.027000000000000003,,mackenzie1992_gi_table1
+mackenzie,A64W8,64.0,8.0,experimental_units,512.0,64.0,4.0,3.169925001442312,4.0,694.0,mackenzie_mt,0.025,,mackenzie1992_gi_table1
+mackenzie,A16W1,16.0,1.0,experimental_units,128.0,8.0,5.0,4.087462841250339,5.0,778.0,mackenzie_mt,0.07,,mackenzie1992_gi_table1
+mackenzie,A32W2,32.0,2.0,experimental_units,256.0,16.0,5.0,4.087462841250339,5.0,763.0,mackenzie_mt,0.034,,mackenzie1992_gi_table1
+mackenzie,A64W4,64.0,4.0,experimental_units,512.0,32.0,5.0,4.087462841250339,5.0,804.0,mackenzie_mt,0.023,,mackenzie1992_gi_table1
+mackenzie,A32W1,32.0,1.0,experimental_units,256.0,8.0,6.0,5.044394119358453,6.0,921.0,mackenzie_mt,0.085,,mackenzie1992_gi_table1
+mackenzie,A64W2,64.0,2.0,experimental_units,512.0,16.0,6.0,5.044394119358453,6.0,963.0,mackenzie_mt,0.033,,mackenzie1992_gi_table1
+mackenzie,A64W1,64.0,1.0,experimental_units,512.0,8.0,7.0,6.022367813028454,7.0,1137.0,mackenzie_mt,0.099,,mackenzie1992_gi_table1

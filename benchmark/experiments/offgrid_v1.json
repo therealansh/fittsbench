@@ -1,0 +1,11 @@
+{
+  "name": "off-grid parametric stress test",
+  "version": 1,
+  "seed": 518,
+  "n_per_dataset": 12,
+  "datasets": [
+    "mackenzie",
+    "pdd"
+  ],
+  "truth": "dataset-specific Shannon Fitts fit proxy; not human ground truth"
+}

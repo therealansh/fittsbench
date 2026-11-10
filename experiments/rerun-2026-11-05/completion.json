@@ -1,0 +1,14 @@
+{
+  "finished_at": "2026-11-05T23:08:49.113077+00:00",
+  "analysis_exit_code": 0,
+  "successful_cells_by_model": {
+    "anthropic/claude-opus-5.5": 150,
+    "google/gemini-4-argon": 150,
+    "openai/gpt-6.1-sol": 165,
+    "nvidia/nemotron-3-ultra-550b-a55b:free": 10,
+    "deepseek/deepseek-v4.1-flash": 1
+  },
+  "message": "Run finished: 476 successful cells. Results saved; deferred models remain paused.",
+  "notification_exit_code": 0,
+  "notification_error": ""
+}

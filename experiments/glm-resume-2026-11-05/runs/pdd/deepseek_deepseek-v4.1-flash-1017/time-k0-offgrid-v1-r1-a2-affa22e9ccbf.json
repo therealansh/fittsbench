@@ -1,0 +1,346 @@
+{
+  "geometry": [
+    {
+      "cond_id": "OG-pdd-01",
+      "distance": 3.3324772977867707,
+      "distance_px": 12.03088783769174,
+      "geom_units": "mm",
+      "id_shannon": 2.326259162152899,
+      "nominal_id": NaN,
+      "width": 0.83,
+      "width_px": 2.9964605946201037
+    },
+    {
+      "cond_id": "OG-pdd-02",
+      "distance": 21.793600821564898,
+      "distance_px": 78.67911575505968,
+      "geom_units": "mm",
+      "id_shannon": 2.919213752293833,
+      "nominal_id": NaN,
+      "width": 3.32,
+      "width_px": 11.985842378480417
+    },
+    {
+      "cond_id": "OG-pdd-03",
+      "distance": 186.96151274910164,
+      "distance_px": 674.9672357388521,
+      "geom_units": "mm",
+      "id_shannon": 3.162823768810701,
+      "nominal_id": NaN,
+      "width": 23.5,
+      "width_px": 84.83954695611138
+    },
+    {
+      "cond_id": "OG-pdd-04",
+      "distance": 61.25441716658345,
+      "distance_px": 221.14029793504645,
+      "geom_units": "mm",
+      "id_shannon": 3.591769642529674,
+      "nominal_id": NaN,
+      "width": 5.54,
+      "width_px": 20.00047192071732
+    },
+    {
+      "cond_id": "OG-pdd-05",
+      "distance": 24.047479950202852,
+      "distance_px": 86.8160555068673,
+      "geom_units": "mm",
+      "id_shannon": 4.20364831533468,
+      "nominal_id": NaN,
+      "width": 1.38,
+      "width_px": 4.982067012741859
+    },
+    {
+      "cond_id": "OG-pdd-06",
+      "distance": 2980.258055550868,
+      "distance_px": 10759.308223201577,
+      "geom_units": "mm",
+      "id_shannon": 4.714598547264634,
+      "nominal_id": NaN,
+      "width": 118.0,
+      "width_px": 426.00283152430393
+    },
+    {
+      "cond_id": "OG-pdd-07",
+      "distance": 476.8867070709835,
+      "distance_px": 1721.6532841401718,
+      "geom_units": "mm",
+      "id_shannon": 5.121916897938953,
+      "nominal_id": NaN,
+      "width": 14.1,
+      "width_px": 50.90372817366682
+    },
+    {
+      "cond_id": "OG-pdd-08",
+      "distance": 3239.041069749263,
+      "distance_px": 11693.564975734716,
+      "geom_units": "mm",
+      "id_shannon": 5.550862771657926,
+      "nominal_id": NaN,
+      "width": 70.6,
+      "width_px": 254.8796602170835
+    },
+    {
+      "cond_id": "OG-pdd-09",
+      "distance": 67.69150852834838,
+      "distance_px": 244.37944324769472,
+      "geom_units": "mm",
+      "id_shannon": 6.36730176659362,
+      "nominal_id": NaN,
+      "width": 0.83,
+      "width_px": 2.9964605946201037
+    },
+    {
+      "cond_id": "OG-pdd-10",
+      "distance": 355.3663152735555,
+      "distance_px": 1282.9411570753657,
+      "geom_units": "mm",
+      "id_shannon": 6.755395652339358,
+      "nominal_id": NaN,
+      "width": 3.32,
+      "width_px": 11.985842378480417
+    },
+    {
+      "cond_id": "OG-pdd-11",
+      "distance": 3069.405182319993,
+      "distance_px": 11081.146599692282,
+      "geom_units": "mm",
+      "id_shannon": 7.040158039093971,
+      "nominal_id": NaN,
+      "width": 23.5,
+      "width_px": 84.83954695611138
+    },
+    {
+      "cond_id": "OG-pdd-12",
+      "distance": 1004.2516076818354,
+      "distance_px": 3625.542613858443,
+      "geom_units": "mm",
+      "id_shannon": 7.50995590078618,
+      "nominal_id": NaN,
+      "width": 5.54,
+      "width_px": 20.00047192071732
+    }
+  ],
+  "model_id": "deepseek/deepseek-v4.1-flash-1017",
+  "model_params": {
+    "budget_charge": 0.0004194,
+    "request": {
+      "max_tokens": 8192,
+      "messages": [
+        {
+          "content": "You are estimating human pointing performance in a controlled experiment.\nDevice: mouse, constant gain 4.36, cursor constrained to horizontal movement.\nInstruction: click the targets as fast as possible while maintaining an error rate below 5%.\n\nPredict the mean time in milliseconds to complete one selection for each of the following conditions.\n- id OG-pdd-01\n  Target-centre distance: 3.33248 mm\n  Target width: 0.83 mm\n- id OG-pdd-02\n  Target-centre distance: 21.7936 mm\n  Target width: 3.32 mm\n- id OG-pdd-03\n  Target-centre distance: 186.962 mm\n  Target width: 23.5 mm\n- id OG-pdd-04\n  Target-centre distance: 61.2544 mm\n  Target width: 5.54 mm\n- id OG-pdd-05\n  Target-centre distance: 24.0475 mm\n  Target width: 1.38 mm\n- id OG-pdd-06\n  Target-centre distance: 2980.26 mm\n  Target width: 118 mm\n- id OG-pdd-07\n  Target-centre distance: 476.887 mm\n  Target width: 14.1 mm\n- id OG-pdd-08\n  Target-centre distance: 3239.04 mm\n  Target width: 70.6 mm\n- id OG-pdd-09\n  Target-centre distance: 67.6915 mm\n  Target width: 0.83 mm\n- id OG-pdd-10\n  Target-centre distance: 355.366 mm\n  Target width: 3.32 mm\n- id OG-pdd-11\n  Target-centre distance: 3069.41 mm\n  Target width: 23.5 mm\n- id OG-pdd-12\n  Target-centre distance: 1004.25 mm\n  Target width: 5.54 mm\n\nRespond with JSON only. No prose, no code fences.\n{\"predictions\":[{\"cond_id\":\"<id>\",\"time_ms\":<number>}, ...]} with exactly 12 entries, one per condition id given above.",
+          "role": "user"
+        }
+      ],
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "provider": {
+        "allow_fallbacks": false,
+        "data_collection": "deny",
+        "max_price": {
+          "completion": 1.2,
+          "prompt": 0.3
+        },
+        "only": [
+          "fireworks"
+        ],
+        "require_parameters": true
+      },
+      "reasoning": {
+        "effort": "none",
+        "exclude": true
+      },
+      "response_format": {
+        "json_schema": {
+          "name": "pointing_predictions",
+          "schema": {
+            "additionalProperties": false,
+            "properties": {
+              "predictions": {
+                "items": {
+                  "additionalProperties": false,
+                  "properties": {
+                    "cond_id": {
+                      "enum": [
+                        "OG-pdd-01",
+                        "OG-pdd-02",
+                        "OG-pdd-03",
+                        "OG-pdd-04",
+                        "OG-pdd-05",
+                        "OG-pdd-06",
+                        "OG-pdd-07",
+                        "OG-pdd-08",
+                        "OG-pdd-09",
+                        "OG-pdd-10",
+                        "OG-pdd-11",
+                        "OG-pdd-12"
+                      ],
+                      "type": "string"
+                    },
+                    "time_ms": {
+                      "type": "number"
+                    }
+                  },
+                  "required": [
+                    "cond_id",
+                    "time_ms"
+                  ],
+                  "type": "object"
+                },
+                "maxItems": 12,
+                "minItems": 12,
+                "type": "array"
+              }
+            },
+            "required": [
+              "predictions"
+            ],
+            "type": "object"
+          },
+          "strict": true
+        },
+        "type": "json_schema"
+      }
+    },
+    "response": {
+      "choices": [
+        {
+          "finish_reason": "stop",
+          "index": 0,
+          "logprobs": null,
+          "message": {
+            "content": "{\"predictions\":[{\"cond_id\":\"OG-pdd-01\",\"time_ms\":420},{\"cond_id\":\"OG-pdd-02\",\"time_ms\":480},{\"cond_id\":\"OG-pdd-03\",\"time_ms\":780},{\"cond_id\":\"OG-pdd-04\",\"time_ms\":560},{\"cond_id\":\"OG-pdd-05\",\"time_ms\":560},{\"cond_id\":\"OG-pdd-06\",\"time_ms\":1180},{\"cond_id\":\"OG-pdd-07\",\"time_ms\":900},{\"cond_id\":\"OG-pdd-08\",\"time_ms\":1220},{\"cond_id\":\"OG-pdd-09\",\"time_ms\":760},{\"cond_id\":\"OG-pdd-10\",\"time_ms\":920},{\"cond_id\":\"OG-pdd-11\",\"time_ms\":1230},{\"cond_id\":\"OG-pdd-12\",\"time_ms\":1080}]}",
+            "refusal": null,
+            "role": "assistant"
+          },
+          "native_finish_reason": "stop"
+        }
+      ],
+      "created": 1793922797,
+      "id": "gen-1793922797-qutKAVnrmT58s4IjTBr4",
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "object": "chat.completion",
+      "provider": "Fireworks",
+      "service_tier": null,
+      "system_fingerprint": null,
+      "usage": {
+        "completion_tokens": 179,
+        "completion_tokens_details": {
+          "audio_tokens": 0,
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+        },
+        "cost": 0.0004194,
+        "cost_details": {
+          "upstream_inference_completions_cost": 0.0002148,
+          "upstream_inference_cost": 0.0004194,
+          "upstream_inference_prompt_cost": 0.0002046
+        },
+        "is_byok": false,
+        "prompt_tokens": 682,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "video_tokens": 0
+        },
+        "total_tokens": 861
+      }
+    },
+    "served_model": "deepseek/deepseek-v4.1-flash-1017",
+    "served_provider": "Fireworks"
+  },
+  "note": "",
+  "parse_status": "ok",
+  "predictions": [
+    {
+      "cond_id": "OG-pdd-01",
+      "value": 420.0
+    },
+    {
+      "cond_id": "OG-pdd-02",
+      "value": 480.0
+    },
+    {
+      "cond_id": "OG-pdd-03",
+      "value": 780.0
+    },
+    {
+      "cond_id": "OG-pdd-04",
+      "value": 560.0
+    },
+    {
+      "cond_id": "OG-pdd-05",
+      "value": 560.0
+    },
+    {
+      "cond_id": "OG-pdd-06",
+      "value": 1180.0
+    },
+    {
+      "cond_id": "OG-pdd-07",
+      "value": 900.0
+    },
+    {
+      "cond_id": "OG-pdd-08",
+      "value": 1220.0
+    },
+    {
+      "cond_id": "OG-pdd-09",
+      "value": 760.0
+    },
+    {
+      "cond_id": "OG-pdd-10",
+      "value": 920.0
+    },
+    {
+      "cond_id": "OG-pdd-11",
+      "value": 1230.0
+    },
+    {
+      "cond_id": "OG-pdd-12",
+      "value": 1080.0
+    }
+  ],
+  "provider": "openrouter",
+  "raw_text": "{\"predictions\":[{\"cond_id\":\"OG-pdd-01\",\"time_ms\":420},{\"cond_id\":\"OG-pdd-02\",\"time_ms\":480},{\"cond_id\":\"OG-pdd-03\",\"time_ms\":780},{\"cond_id\":\"OG-pdd-04\",\"time_ms\":560},{\"cond_id\":\"OG-pdd-05\",\"time_ms\":560},{\"cond_id\":\"OG-pdd-06\",\"time_ms\":1180},{\"cond_id\":\"OG-pdd-07\",\"time_ms\":900},{\"cond_id\":\"OG-pdd-08\",\"time_ms\":1220},{\"cond_id\":\"OG-pdd-09\",\"time_ms\":760},{\"cond_id\":\"OG-pdd-10\",\"time_ms\":920},{\"cond_id\":\"OG-pdd-11\",\"time_ms\":1230},{\"cond_id\":\"OG-pdd-12\",\"time_ms\":1080}]}",
+  "spec": {
+    "anchor_cond_ids": [],
+    "attempt": 2,
+    "cell_id": "2c2c8bb0393b",
+    "dataset": "pdd",
+    "image_hashes": [],
+    "image_paths": [],
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "n_anchors": 0,
+    "prompt": "You are estimating human pointing performance in a controlled experiment.\nDevice: mouse, constant gain 4.36, cursor constrained to horizontal movement.\nInstruction: click the targets as fast as possible while maintaining an error rate below 5%.\n\nPredict the mean time in milliseconds to complete one selection for each of the following conditions.\n- id OG-pdd-01\n  Target-centre distance: 3.33248 mm\n  Target width: 0.83 mm\n- id OG-pdd-02\n  Target-centre distance: 21.7936 mm\n  Target width: 3.32 mm\n- id OG-pdd-03\n  Target-centre distance: 186.962 mm\n  Target width: 23.5 mm\n- id OG-pdd-04\n  Target-centre distance: 61.2544 mm\n  Target width: 5.54 mm\n- id OG-pdd-05\n  Target-centre distance: 24.0475 mm\n  Target width: 1.38 mm\n- id OG-pdd-06\n  Target-centre distance: 2980.26 mm\n  Target width: 118 mm\n- id OG-pdd-07\n  Target-centre distance: 476.887 mm\n  Target width: 14.1 mm\n- id OG-pdd-08\n  Target-centre distance: 3239.04 mm\n  Target width: 70.6 mm\n- id OG-pdd-09\n  Target-centre distance: 67.6915 mm\n  Target width: 0.83 mm\n- id OG-pdd-10\n  Target-centre distance: 355.366 mm\n  Target width: 3.32 mm\n- id OG-pdd-11\n  Target-centre distance: 3069.41 mm\n  Target width: 23.5 mm\n- id OG-pdd-12\n  Target-centre distance: 1004.25 mm\n  Target width: 5.54 mm\n\nRespond with JSON only. No prose, no code fences.\n{\"predictions\":[{\"cond_id\":\"<id>\",\"time_ms\":<number>}, ...]} with exactly 12 entries, one per condition id given above.",
+    "prompt_version": "offgrid-v1",
+    "protocol_version": 4,
+    "repeat": 1,
+    "representation": "offgrid",
+    "run_id": "affa22e9ccbf",
+    "scored_cond_ids": [
+      "OG-pdd-01",
+      "OG-pdd-02",
+      "OG-pdd-03",
+      "OG-pdd-04",
+      "OG-pdd-05",
+      "OG-pdd-06",
+      "OG-pdd-07",
+      "OG-pdd-08",
+      "OG-pdd-09",
+      "OG-pdd-10",
+      "OG-pdd-11",
+      "OG-pdd-12"
+    ],
+    "split_seed": 518,
+    "task": "time",
+    "time_var": "pdd_click_to_click"
+  },
+  "time_base_provenance": "inherited: PD-Dataset.pickle carries processed-data indices with no timestamp column, so 2 ms per index comes from Mueller et al. (2017), where 1,000 Hz acquisition is downsampled to 500 Hz. Not re-measured.",
+  "timestamp_utc": "2026-11-05T23:53:18.780098+00:00",
+  "usage": {
+    "completion_tokens": 179,
+    "latency_ms": 1566.9568749144673,
+    "prompt_tokens": 682
+  }
+}

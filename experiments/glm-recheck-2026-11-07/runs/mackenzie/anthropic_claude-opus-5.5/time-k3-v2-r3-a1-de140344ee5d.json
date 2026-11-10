@@ -1,0 +1,354 @@
+{
+  "geometry": [
+    {
+      "cond_id": "A8W8",
+      "distance": 8.0,
+      "distance_px": 64.0,
+      "geom_units": "experimental_units",
+      "id_shannon": 1.0,
+      "nominal_id": 1.0,
+      "width": 8.0,
+      "width_px": 64.0
+    },
+    {
+      "cond_id": "A8W4",
+      "distance": 8.0,
+      "distance_px": 64.0,
+      "geom_units": "experimental_units",
+      "id_shannon": 1.584962500721156,
+      "nominal_id": 2.0,
+      "width": 4.0,
+      "width_px": 32.0
+    },
+    {
+      "cond_id": "A16W8",
+      "distance": 16.0,
+      "distance_px": 128.0,
+      "geom_units": "experimental_units",
+      "id_shannon": 1.584962500721156,
+      "nominal_id": 2.0,
+      "width": 8.0,
+      "width_px": 64.0
+    },
+    {
+      "cond_id": "A8W2",
+      "distance": 8.0,
+      "distance_px": 64.0,
+      "geom_units": "experimental_units",
+      "id_shannon": 2.321928094887362,
+      "nominal_id": 3.0,
+      "width": 2.0,
+      "width_px": 16.0
+    },
+    {
+      "cond_id": "A16W4",
+      "distance": 16.0,
+      "distance_px": 128.0,
+      "geom_units": "experimental_units",
+      "id_shannon": 2.321928094887362,
+      "nominal_id": 3.0,
+      "width": 4.0,
+      "width_px": 32.0
+    },
+    {
+      "cond_id": "A32W8",
+      "distance": 32.0,
+      "distance_px": 256.0,
+      "geom_units": "experimental_units",
+      "id_shannon": 2.321928094887362,
+      "nominal_id": 3.0,
+      "width": 8.0,
+      "width_px": 64.0
+    },
+    {
+      "cond_id": "A8W1",
+      "distance": 8.0,
+      "distance_px": 64.0,
+      "geom_units": "experimental_units",
+      "id_shannon": 3.169925001442312,
+      "nominal_id": 4.0,
+      "width": 1.0,
+      "width_px": 8.0
+    },
+    {
+      "cond_id": "A16W2",
+      "distance": 16.0,
+      "distance_px": 128.0,
+      "geom_units": "experimental_units",
+      "id_shannon": 3.169925001442312,
+      "nominal_id": 4.0,
+      "width": 2.0,
+      "width_px": 16.0
+    },
+    {
+      "cond_id": "A32W4",
+      "distance": 32.0,
+      "distance_px": 256.0,
+      "geom_units": "experimental_units",
+      "id_shannon": 3.169925001442312,
+      "nominal_id": 4.0,
+      "width": 4.0,
+      "width_px": 32.0
+    },
+    {
+      "cond_id": "A64W8",
+      "distance": 64.0,
+      "distance_px": 512.0,
+      "geom_units": "experimental_units",
+      "id_shannon": 3.169925001442312,
+      "nominal_id": 4.0,
+      "width": 8.0,
+      "width_px": 64.0
+    },
+    {
+      "cond_id": "A16W1",
+      "distance": 16.0,
+      "distance_px": 128.0,
+      "geom_units": "experimental_units",
+      "id_shannon": 4.087462841250339,
+      "nominal_id": 5.0,
+      "width": 1.0,
+      "width_px": 8.0
+    },
+    {
+      "cond_id": "A32W2",
+      "distance": 32.0,
+      "distance_px": 256.0,
+      "geom_units": "experimental_units",
+      "id_shannon": 4.087462841250339,
+      "nominal_id": 5.0,
+      "width": 2.0,
+      "width_px": 16.0
+    },
+    {
+      "cond_id": "A64W4",
+      "distance": 64.0,
+      "distance_px": 512.0,
+      "geom_units": "experimental_units",
+      "id_shannon": 4.087462841250339,
+      "nominal_id": 5.0,
+      "width": 4.0,
+      "width_px": 32.0
+    },
+    {
+      "cond_id": "A32W1",
+      "distance": 32.0,
+      "distance_px": 256.0,
+      "geom_units": "experimental_units",
+      "id_shannon": 5.044394119358453,
+      "nominal_id": 6.0,
+      "width": 1.0,
+      "width_px": 8.0
+    },
+    {
+      "cond_id": "A64W2",
+      "distance": 64.0,
+      "distance_px": 512.0,
+      "geom_units": "experimental_units",
+      "id_shannon": 5.044394119358453,
+      "nominal_id": 6.0,
+      "width": 2.0,
+      "width_px": 16.0
+    },
+    {
+      "cond_id": "A64W1",
+      "distance": 64.0,
+      "distance_px": 512.0,
+      "geom_units": "experimental_units",
+      "id_shannon": 6.022367813028454,
+      "nominal_id": 7.0,
+      "width": 1.0,
+      "width_px": 8.0
+    }
+  ],
+  "model_id": "anthropic/claude-opus-5.5",
+  "model_params": {
+    "budget_charge": 0.020312,
+    "request": {
+      "max_tokens": 8192,
+      "messages": [
+        {
+          "content": "- id A8W4\n  Target-centre distance: 64 pixels\n  Target width: 32 pixels\n- id A16W8\n  Target-centre distance: 128 pixels\n  Target width: 64 pixels\n- id A8W2\n  Target-centre distance: 64 pixels\n  Target width: 16 pixels\n- id A16W4\n  Target-centre distance: 128 pixels\n  Target width: 32 pixels\n- id A32W8\n  Target-centre distance: 256 pixels\n  Target width: 64 pixels\n- id A8W1\n  Target-centre distance: 64 pixels\n  Target width: 8 pixels\n- id A32W4\n  Target-centre distance: 256 pixels\n  Target width: 32 pixels\n- id A64W8\n  Target-centre distance: 512 pixels\n  Target width: 64 pixels\n- id A16W1\n  Target-centre distance: 128 pixels\n  Target width: 8 pixels\n- id A32W2\n  Target-centre distance: 256 pixels\n  Target width: 16 pixels\n- id A64W4\n  Target-centre distance: 512 pixels\n  Target width: 32 pixels\n- id A32W1\n  Target-centre distance: 256 pixels\n  Target width: 8 pixels\n- id A64W2\n  Target-centre distance: 512 pixels\n  Target width: 16 pixels\n\nThe conditions above come from a controlled pointing experiment.\nDevice: stylus on a digitising tablet, serial point-select task.\nInstruction: tap alternately between the two targets as quickly and accurately as possible.\n\nMeasured results from the same experiment, for calibration:\n- id A8W8\n  Target-centre distance: 64 pixels\n  Target width: 64 pixels\n  measured: 254 ms\n- id A16W2\n  Target-centre distance: 128 pixels\n  Target width: 16 pixels\n  measured: 603 ms\n- id A64W1\n  Target-centre distance: 512 pixels\n  Target width: 8 pixels\n  measured: 1137 ms\n\nFor every condition listed, give your best estimate of the mean time in milliseconds to complete one selection.\nAnswer with JSON and nothing else, without code fences.\n{\"predictions\":[{\"cond_id\":\"<id>\",\"time_ms\":<number>}, ...]} with exactly 13 entries, one per condition id given above.",
+          "role": "user"
+        }
+      ],
+      "model": "anthropic/claude-opus-5.5",
+      "provider": {
+        "allow_fallbacks": false,
+        "max_price": {
+          "completion": 20.0,
+          "prompt": 4.0
+        },
+        "only": [
+          "anthropic"
+        ]
+      },
+      "reasoning": {
+        "effort": "low",
+        "exclude": true
+      },
+      "response_format": {
+        "type": "json_object"
+      }
+    },
+    "response": {
+      "choices": [
+        {
+          "finish_reason": "stop",
+          "index": 0,
+          "logprobs": null,
+          "message": {
+            "content": "{\"predictions\":[{\"cond_id\":\"A8W4\",\"time_ms\":345},{\"cond_id\":\"A16W8\",\"time_ms\":348},{\"cond_id\":\"A8W2\",\"time_ms\":472},{\"cond_id\":\"A16W4\",\"time_ms\":475},{\"cond_id\":\"A32W8\",\"time_ms\":480},{\"cond_id\":\"A8W1\",\"time_ms\":618},{\"cond_id\":\"A32W4\",\"time_ms\":627},{\"cond_id\":\"A64W8\",\"time_ms\":632},{\"cond_id\":\"A16W1\",\"time_ms\":782},{\"cond_id\":\"A32W2\",\"time_ms\":786},{\"cond_id\":\"A64W4\",\"time_ms\":792},{\"cond_id\":\"A32W1\",\"time_ms\":952},{\"cond_id\":\"A64W2\",\"time_ms\":960}]}",
+            "reasoning_details": [
+              {
+                "format": "anthropic-claude-v1",
+                "index": 0,
+                "signature": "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.eyJlbmRwb2ludF9zbHVnIjoiYW50aHJvcGljL2NsYXVkZS1vcHVzLTUuNS0yMDI2MDkyMXxhbnRocm9waWMifQ",
+                "text": "I'm checking Fitts' law with the Shannon index, log2(A/W+1), against the three measured times. The first two points give a slope near 161 and an intercept near 93, and the third point comes out at about 1061 against a measured 1137.\n\nI'm fitting a line to all three points by least squares, which gives a slope near 176 and an intercept near 65. Then I'm working out predicted times for a grid of amplitude-to-width ratios, mostly grouping them by their index of difficulty.\n\n",
+                "type": "reasoning.text"
+              }
+            ],
+            "refusal": null,
+            "role": "assistant"
+          },
+          "native_finish_reason": "end_turn"
+        }
+      ],
+      "created": 1793920064,
+      "id": "gen-1793920064-qTXG9aOJ7JKjZFvRpRHO",
+      "model": "anthropic/claude-opus-5.5",
+      "object": "chat.completion",
+      "provider": "Anthropic",
+      "service_tier": "default",
+      "system_fingerprint": null,
+      "usage": {
+        "completion_tokens": 858,
+        "completion_tokens_details": {
+          "audio_tokens": 0,
+          "image_tokens": 0,
+          "reasoning_tokens": 587
+        },
+        "cost": 0.020312,
+        "cost_details": {
+          "upstream_inference_completions_cost": 0.01716,
+          "upstream_inference_cost": 0.020312,
+          "upstream_inference_prompt_cost": 0.003152
+        },
+        "is_byok": false,
+        "prompt_tokens": 788,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "video_tokens": 0
+        },
+        "total_tokens": 1646
+      }
+    },
+    "served_model": "anthropic/claude-opus-5.5",
+    "served_provider": "Anthropic"
+  },
+  "note": "",
+  "parse_status": "ok",
+  "predictions": [
+    {
+      "cond_id": "A8W4",
+      "value": 345.0
+    },
+    {
+      "cond_id": "A16W8",
+      "value": 348.0
+    },
+    {
+      "cond_id": "A8W2",
+      "value": 472.0
+    },
+    {
+      "cond_id": "A16W4",
+      "value": 475.0
+    },
+    {
+      "cond_id": "A32W8",
+      "value": 480.0
+    },
+    {
+      "cond_id": "A8W1",
+      "value": 618.0
+    },
+    {
+      "cond_id": "A32W4",
+      "value": 627.0
+    },
+    {
+      "cond_id": "A64W8",
+      "value": 632.0
+    },
+    {
+      "cond_id": "A16W1",
+      "value": 782.0
+    },
+    {
+      "cond_id": "A32W2",
+      "value": 786.0
+    },
+    {
+      "cond_id": "A64W4",
+      "value": 792.0
+    },
+    {
+      "cond_id": "A32W1",
+      "value": 952.0
+    },
+    {
+      "cond_id": "A64W2",
+      "value": 960.0
+    }
+  ],
+  "provider": "openrouter",
+  "raw_text": "{\"predictions\":[{\"cond_id\":\"A8W4\",\"time_ms\":345},{\"cond_id\":\"A16W8\",\"time_ms\":348},{\"cond_id\":\"A8W2\",\"time_ms\":472},{\"cond_id\":\"A16W4\",\"time_ms\":475},{\"cond_id\":\"A32W8\",\"time_ms\":480},{\"cond_id\":\"A8W1\",\"time_ms\":618},{\"cond_id\":\"A32W4\",\"time_ms\":627},{\"cond_id\":\"A64W8\",\"time_ms\":632},{\"cond_id\":\"A16W1\",\"time_ms\":782},{\"cond_id\":\"A32W2\",\"time_ms\":786},{\"cond_id\":\"A64W4\",\"time_ms\":792},{\"cond_id\":\"A32W1\",\"time_ms\":952},{\"cond_id\":\"A64W2\",\"time_ms\":960}]}",
+  "spec": {
+    "anchor_cond_ids": [
+      "A16W2",
+      "A64W1",
+      "A8W8"
+    ],
+    "attempt": 1,
+    "cell_id": "200769d47f72",
+    "dataset": "mackenzie",
+    "image_hashes": [],
+    "image_paths": [],
+    "model": "anthropic/claude-opus-5.5",
+    "n_anchors": 3,
+    "prompt": "- id A8W4\n  Target-centre distance: 64 pixels\n  Target width: 32 pixels\n- id A16W8\n  Target-centre distance: 128 pixels\n  Target width: 64 pixels\n- id A8W2\n  Target-centre distance: 64 pixels\n  Target width: 16 pixels\n- id A16W4\n  Target-centre distance: 128 pixels\n  Target width: 32 pixels\n- id A32W8\n  Target-centre distance: 256 pixels\n  Target width: 64 pixels\n- id A8W1\n  Target-centre distance: 64 pixels\n  Target width: 8 pixels\n- id A32W4\n  Target-centre distance: 256 pixels\n  Target width: 32 pixels\n- id A64W8\n  Target-centre distance: 512 pixels\n  Target width: 64 pixels\n- id A16W1\n  Target-centre distance: 128 pixels\n  Target width: 8 pixels\n- id A32W2\n  Target-centre distance: 256 pixels\n  Target width: 16 pixels\n- id A64W4\n  Target-centre distance: 512 pixels\n  Target width: 32 pixels\n- id A32W1\n  Target-centre distance: 256 pixels\n  Target width: 8 pixels\n- id A64W2\n  Target-centre distance: 512 pixels\n  Target width: 16 pixels\n\nThe conditions above come from a controlled pointing experiment.\nDevice: stylus on a digitising tablet, serial point-select task.\nInstruction: tap alternately between the two targets as quickly and accurately as possible.\n\nMeasured results from the same experiment, for calibration:\n- id A8W8\n  Target-centre distance: 64 pixels\n  Target width: 64 pixels\n  measured: 254 ms\n- id A16W2\n  Target-centre distance: 128 pixels\n  Target width: 16 pixels\n  measured: 603 ms\n- id A64W1\n  Target-centre distance: 512 pixels\n  Target width: 8 pixels\n  measured: 1137 ms\n\nFor every condition listed, give your best estimate of the mean time in milliseconds to complete one selection.\nAnswer with JSON and nothing else, without code fences.\n{\"predictions\":[{\"cond_id\":\"<id>\",\"time_ms\":<number>}, ...]} with exactly 13 entries, one per condition id given above.",
+    "prompt_version": "v2",
+    "protocol_version": 4,
+    "repeat": 3,
+    "representation": "text",
+    "run_id": "de140344ee5d",
+    "scored_cond_ids": [
+      "A8W4",
+      "A16W8",
+      "A8W2",
+      "A16W4",
+      "A32W8",
+      "A8W1",
+      "A32W4",
+      "A64W8",
+      "A16W1",
+      "A32W2",
+      "A64W4",
+      "A32W1",
+      "A64W2"
+    ],
+    "split_seed": 518,
+    "task": "time",
+    "time_var": "mackenzie_mt"
+  },
+  "time_base_provenance": "",
+  "timestamp_utc": "2026-11-05T23:07:52.440140+00:00",
+  "usage": {
+    "completion_tokens": 858,
+    "latency_ms": 7623.232290963642,
+    "prompt_tokens": 788
+  }
+}

@@ -1,0 +1,12 @@
+\begin{tabular}{lllllllllllllllllllllll}
+\hline
+protocol\_version & dataset & model & task & n\_anchors & prompt\_version & representation & n\_conditions & n\_repeats & primary\_mae & ci\_lo & ci\_hi & rmse\_mean\_over\_repeats & spearman & repeat\_maes & repeat\_sd & implied\_a & implied\_b & recalibrated\_mae & run\_ids & truth\_source & human\_ground\_truth & interpretation \\
+\hline
+4 & mackenzie & anthropic/claude-opus-5.5 & time & 0 & offgrid-v1 & offgrid & 12 & 3 & 89.546 & 86.732 & 93.127 & 91.228 & 1.000 & 119.69;121.28;27.67 & 53.593 & 202.525 & 160.115 & 0.771 & 4d1ac0308406;58647351c557;a77e30fc067a & fit\_proxy:mackenzie & False & parametric stress test only \\
+4 & mackenzie & google/gemini-4-argon & time & 0 & offgrid-v1 & offgrid & 12 & 3 & 119.446 & 90.215 & 148.500 & 130.333 & 1.000 & 138.22;96.89;123.22 & 20.924 & 102.299 & 132.801 & 3.728 & 16f7823e7e2d;668378a0b103;f1d75d709a03 & fit\_proxy:mackenzie & False & parametric stress test only \\
+4 & mackenzie & openai/gpt-6.1-sol & time & 0 & offgrid-v1 & offgrid & 12 & 3 & 138.224 & 102.155 & 174.214 & 152.402 & 1.000 & 79.06;196.64;138.97 & 58.795 & 116.778 & 123.316 & 0.158 & 4476e5993f40;477b967385b2;91cf1ebcaaa8 & fit\_proxy:mackenzie & False & parametric stress test only \\
+4 & pdd & anthropic/claude-opus-5.5 & time & 0 & offgrid-v1 & offgrid & 12 & 3 & 285.969 & 206.890 & 373.750 & 346.835 & 0.965 & 67.43;272.32;518.15 & 225.672 & 48.130 & 258.490 & 64.584 & c61597d06d76;c9dd147d94d7;d911d46be74d & fit\_proxy:pdd & False & parametric stress test only \\
+4 & pdd & google/gemini-4-argon & time & 0 & offgrid-v1 & offgrid & 12 & 3 & 142.869 & 100.884 & 187.319 & 168.442 & 0.881 & 191.37;74.55;162.68 & 60.880 & 200.661 & 150.537 & 88.471 & 4adf25752fa5;b9a05525749b;ffae7e016c8b & fit\_proxy:pdd & False & parametric stress test only \\
+4 & pdd & openai/gpt-6.1-sol & time & 0 & offgrid-v1 & offgrid & 12 & 3 & 141.414 & 109.764 & 174.164 & 153.747 & 0.916 & 155.25;108.83;160.16 & 28.325 & 59.687 & 186.174 & 106.970 & 4fe6cd6d7ae1;c2e86a74336f;ec46f32a6cf4 & fit\_proxy:pdd & False & parametric stress test only \\
+\hline
+\end{tabular}

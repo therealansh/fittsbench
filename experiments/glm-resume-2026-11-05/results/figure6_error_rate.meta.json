@@ -1,0 +1,13 @@
+{
+  "figure": "figure6_error_rate",
+  "git_sha": "800595bc91da82043de6a07d24bc56aa23591183",
+  "runs": [
+    "40cbdb7e1e39",
+    "6e23e3bce560",
+    "85b80b2abad5",
+    "9e2117f51cc6",
+    "c4c51f314955",
+    "e1d556a9818d"
+  ],
+  "sources": "data/README.md"
+}

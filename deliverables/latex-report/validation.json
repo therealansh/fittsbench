@@ -1,0 +1,13 @@
+{
+  "pages": 11,
+  "tables": 5,
+  "figures": 3,
+  "references": 13,
+  "all_pages_visually_reviewed": true,
+  "unresolved_references": false,
+  "overfull_or_underfull_boxes": false,
+  "source_package_compiles_independently": true,
+  "package_pdf_text_matches": true,
+  "new_experiment_api_calls": 0,
+  "sha256": "a0b5badd027890e71e90a57d7f0946c4dd4a495f20ddb3a8def9638fb06e0a56"
+}

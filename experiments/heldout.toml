@@ -1,0 +1,19 @@
+# This protocol is for the optional collected-session extension only.
+input_globs = ["heldout-*.json", "data/heldout/*.json"]
+
+[analysis]
+timing = "all_recorded_attempts"
+# Audit flags only: no trials or sessions are removed by these thresholds.
+long_interval_ms = 5000
+high_miss_fraction = 0.20
+# Fixed, nested anchors; the first three span low, middle and high Shannon ID.
+# Never select anchors using observed timings or model errors.
+anchor_order = ["A48W8", "A32W12", "A48W4", "A32W4", "A48W12"]
+anchor_counts = [0, 1, 3, 5]
+
+[llm]
+# Add exact model IDs before importing real responses. No API calls are made.
+models = []
+repeats = 3
+prompt_versions = ["a", "b"]
+parameters = {}

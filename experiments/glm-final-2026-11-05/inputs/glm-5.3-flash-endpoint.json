@@ -1,0 +1,197 @@
+{
+  "endpoint": {
+    "context_length": 1048576,
+    "latency_last_30m": null,
+    "max_completion_tokens": 131072,
+    "max_prompt_tokens": null,
+    "model_id": "z-ai/glm-5.3-flash",
+    "model_name": "Z.ai: GLM 5.3 Flash",
+    "name": "Z.AI | z-ai/glm-5.3-flash-20260826",
+    "native_tools": {},
+    "pricing": {
+      "completion": "0.0000005",
+      "discount": 0,
+      "input_cache_read": "0.00000003",
+      "prompt": "0.00000015"
+    },
+    "provider_name": "Z.AI",
+    "quantization": "fp8",
+    "service_tier": null,
+    "status": 0,
+    "supported_parameters": [
+      "reasoning",
+      "include_reasoning",
+      "max_tokens",
+      "temperature",
+      "top_p",
+      "tools",
+      "tool_choice",
+      "top_k",
+      "response_format",
+      "reasoning_effort"
+    ],
+    "supports_diarization": false,
+    "supports_image_reference": false,
+    "supports_implicit_caching": true,
+    "supports_multiple_audio_references": false,
+    "supports_tool_choice": {
+      "auto": true,
+      "function": false,
+      "none": false,
+      "required": false
+    },
+    "supports_voice_cloning": false,
+    "tag": "z-ai/fp8",
+    "throughput_last_30m": null,
+    "uptime_last_1d": 100,
+    "uptime_last_30m": 100,
+    "uptime_last_5m": 100
+  },
+  "model": {
+    "architecture": {
+      "input_modalities": [
+        "text",
+        "image",
+        "video"
+      ],
+      "instruct_type": null,
+      "modality": "text+image+video->text",
+      "output_modalities": [
+        "text"
+      ],
+      "tokenizer": "Other"
+    },
+    "benchmarks": {
+      "artificial_analysis": {
+        "agentic_index": 50.9,
+        "coding_index": 71.5,
+        "intelligence_index": 27.8
+      },
+      "design_arena": [
+        {
+          "arena": "models",
+          "category": "3d",
+          "elo": 1314,
+          "rank": 18,
+          "win_rate": 56.1
+        },
+        {
+          "arena": "models",
+          "category": "asciiart",
+          "elo": 1275,
+          "rank": 9,
+          "win_rate": 55.1
+        },
+        {
+          "arena": "models",
+          "category": "codecategories",
+          "elo": 1279,
+          "rank": 25,
+          "win_rate": 49.2
+        },
+        {
+          "arena": "models",
+          "category": "dataviz",
+          "elo": 1260,
+          "rank": 33,
+          "win_rate": 50.3
+        },
+        {
+          "arena": "models",
+          "category": "gamedev",
+          "elo": 1276,
+          "rank": 23,
+          "win_rate": 46.9
+        },
+        {
+          "arena": "models",
+          "category": "svg",
+          "elo": 1275,
+          "rank": 14,
+          "win_rate": 54.5
+        },
+        {
+          "arena": "models",
+          "category": "uicomponent",
+          "elo": 1304,
+          "rank": 16,
+          "win_rate": 52.6
+        },
+        {
+          "arena": "models",
+          "category": "website",
+          "elo": 1270,
+          "rank": 29,
+          "win_rate": 48.4
+        }
+      ]
+    },
+    "canonical_slug": "z-ai/glm-5.3-flash-20260826",
+    "context_length": 1048576,
+    "created": 1787752741,
+    "default_parameters": {
+      "temperature": 1,
+      "top_p": 0.95
+    },
+    "description": "GLM-5.3-Flash is a native multimodal model from Z.ai. It is suited for efficient coding and long-horizon agent tasks. Its hybrid sparse and linear attention architecture maintains accurate long-context behavior while...",
+    "endpoints": [
+      "/api/v1/chat/completions",
+      "/api/v1/completions",
+      "/api/v1/messages",
+      "/api/v1/responses"
+    ],
+    "expiration_date": null,
+    "hugging_face_id": "zai-org/GLM-5.3-Flash",
+    "id": "z-ai/glm-5.3-flash",
+    "knowledge_cutoff": null,
+    "links": {
+      "details": "/api/v1/models/z-ai/glm-5.3-flash-20260826/endpoints"
+    },
+    "name": "Z.ai: GLM 5.3 Flash",
+    "per_request_limits": null,
+    "pricing": {
+      "completion": "0.0000005",
+      "input_cache_read": "0.00000003",
+      "prompt": "0.00000015"
+    },
+    "reasoning": {
+      "default_effort": "max",
+      "default_enabled": true,
+      "mandatory": true,
+      "supported_efforts": [
+        "max",
+        "high",
+        "low"
+      ]
+    },
+    "supported_parameters": [
+      "frequency_penalty",
+      "include_reasoning",
+      "logit_bias",
+      "logprobs",
+      "max_tokens",
+      "min_p",
+      "parallel_tool_calls",
+      "presence_penalty",
+      "reasoning",
+      "reasoning_effort",
+      "repetition_penalty",
+      "response_format",
+      "seed",
+      "stop",
+      "structured_outputs",
+      "temperature",
+      "tool_choice",
+      "tools",
+      "top_k",
+      "top_logprobs",
+      "top_p"
+    ],
+    "supported_voices": null,
+    "top_provider": {
+      "context_length": 1048575,
+      "is_moderated": false,
+      "max_completion_tokens": 943717
+    }
+  }
+}

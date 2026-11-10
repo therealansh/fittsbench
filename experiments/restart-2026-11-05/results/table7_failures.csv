@@ -1,0 +1,7 @@
+model,n_runs,n_failed,failure_rate
+anthropic/claude-opus-5.5,150,0,0.0
+deepseek/deepseek-v4.1-flash-1017,150,0,0.0
+google/gemini-4-argon,150,0,0.0
+moonshotai/kimi-k3.1-pro,150,0,0.0
+openai/gpt-6.1-sol,165,0,0.0
+z-ai/glm-5.3-flash,3,1,0.3333333333333333

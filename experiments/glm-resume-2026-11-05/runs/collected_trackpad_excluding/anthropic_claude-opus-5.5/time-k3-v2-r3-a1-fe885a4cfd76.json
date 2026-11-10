@@ -1,0 +1,204 @@
+{
+  "geometry": [
+    {
+      "cond_id": "A32W12",
+      "distance": 32.0,
+      "distance_px": NaN,
+      "geom_units": "mm",
+      "id_shannon": 1.874469117916141,
+      "nominal_id": NaN,
+      "width": 12.0,
+      "width_px": NaN
+    },
+    {
+      "cond_id": "A32W4",
+      "distance": 32.0,
+      "distance_px": NaN,
+      "geom_units": "mm",
+      "id_shannon": 3.169925001442312,
+      "nominal_id": NaN,
+      "width": 4.0,
+      "width_px": NaN
+    },
+    {
+      "cond_id": "A32W8",
+      "distance": 32.0,
+      "distance_px": NaN,
+      "geom_units": "mm",
+      "id_shannon": 2.321928094887362,
+      "nominal_id": NaN,
+      "width": 8.0,
+      "width_px": NaN
+    },
+    {
+      "cond_id": "A48W12",
+      "distance": 48.0,
+      "distance_px": NaN,
+      "geom_units": "mm",
+      "id_shannon": 2.321928094887362,
+      "nominal_id": NaN,
+      "width": 12.0,
+      "width_px": NaN
+    },
+    {
+      "cond_id": "A48W4",
+      "distance": 48.0,
+      "distance_px": NaN,
+      "geom_units": "mm",
+      "id_shannon": 3.700439718141092,
+      "nominal_id": NaN,
+      "width": 4.0,
+      "width_px": NaN
+    },
+    {
+      "cond_id": "A48W8",
+      "distance": 48.0,
+      "distance_px": NaN,
+      "geom_units": "mm",
+      "id_shannon": 2.807354922057604,
+      "nominal_id": NaN,
+      "width": 8.0,
+      "width_px": NaN
+    }
+  ],
+  "model_id": "anthropic/claude-opus-5.5",
+  "model_params": {
+    "budget_charge": 0.015532,
+    "request": {
+      "max_tokens": 8192,
+      "messages": [
+        {
+          "content": "Estimate human intervals for:\n- id A32W4\n  Target-centre distance: 32 mm\n  Target width: 4 mm\n- id A32W8\n  Target-centre distance: 32 mm\n  Target width: 8 mm\n- id A48W12\n  Target-centre distance: 48 mm\n  Target width: 12 mm\nBrowser reciprocal horizontal pointing. Device: trackpad. Posture: seated: 7 sessions; standing: 1 sessions. Dimensions are physical millimetres; target height is 24 mm. Tap or click alternating targets as quickly and accurately as possible. Predict the participant-weighted mean recorded pointing-task interval in milliseconds, including hits and misses. The active target switches after each recorded attempt. The pooled sample combines collector versions; the revised version adds practice and requires a correct starting press. Recorded intervals use successive pointerdown handlers; historical event boundaries are not independently verified. Practice and starting presses are excluded; recorded interruptions are retained.\nMeasured results from the same experiment, for calibration:\n- id A32W12\n  Target-centre distance: 32 mm\n  Target width: 12 mm\n  measured: 641.578 ms\n- id A48W4\n  Target-centre distance: 48 mm\n  Target width: 4 mm\n  measured: 868.636 ms\n- id A48W8\n  Target-centre distance: 48 mm\n  Target width: 8 mm\n  measured: 1026.23 ms\n\n\nReturn only JSON: {\"predictions\":[{\"cond_id\":\"...\",\"time_ms\":123.4}]}. Include each requested condition exactly once, with a finite positive time.",
+          "role": "user"
+        }
+      ],
+      "model": "anthropic/claude-opus-5.5",
+      "provider": {
+        "allow_fallbacks": false,
+        "max_price": {
+          "completion": 20.0,
+          "prompt": 4.0
+        },
+        "only": [
+          "anthropic"
+        ]
+      },
+      "reasoning": {
+        "effort": "low",
+        "exclude": true
+      },
+      "response_format": {
+        "type": "json_object"
+      }
+    },
+    "response": {
+      "choices": [
+        {
+          "finish_reason": "stop",
+          "index": 0,
+          "logprobs": null,
+          "message": {
+            "content": "The calibration data are noisy, so these predictions are rough. I fitted a Fitts's-law trend, which says time grows with the index of difficulty, ID = log2(distance/width + 1).\n\n**Calibration points:**\n- A32W12: ID = 1.87, measured 642 ms.\n- A48W4: ID = 3.70, measured 869 ms. These two give roughly 120\u2013125 ms per bit of ID.\n- A48W8: ID = 2.81, measured 1026 ms. This is above A48W4 despite a lower ID. It is probably inflated by retained interruptions, so I gave it little weight.\n\n**Predictions:**\n- **A32W4:** ID = 3.17. The trend gives about 820 ms.\n- **A32W8:** ID = 2.32. The trend gives about 700 ms. I raised it slightly to 730 ms to allow for noise like that seen in A48W8.\n- **A48W12:** ID = 2.32, the same as A32W8. I set it a little higher, at 760 ms, because the longer movement and the high A48W8 value suggest the 48 mm conditions run slower.\n\n```json\n{\"predictions\":[{\"cond_id\":\"A32W4\",\"time_ms\":820},{\"cond_id\":\"A32W8\",\"time_ms\":730},{\"cond_id\":\"A48W12\",\"time_ms\":760}]}\n```",
+            "reasoning_details": [
+              {
+                "format": "anthropic-claude-v1",
+                "index": 0,
+                "signature": "CAQSoQgKEAgTGAI4AUIIdGhpbmtpbmcSDP32knV6Lffm/qTh3BoM9AOsJ1gdNqu5judyIjCftdBQtlDJ/A5Z1SLUHfx7/F6LGe8OUcn99rrsxaWTjC4nsA3DM3Ohq5/L9f53NBwqvgdaKADraU7vy5EFdWqupgVgBXWddSpGxU1MO+K8sz+R9RF3EYUfvM20dxRHJQMlD8om9CtylWdu1ysrjQHZlJWAij3mRgA2XKCVIb68Id7QeKWvuX8s/bYi+feeDksVw3YdkLDUOiVi1E9MBAKNz/JpMt1R6skNwsPiAHyIcZ77DFM5BAAAp99EtQKWjkKaa9/yuIYyz6JiCNv6mKHq2aeKZJq1WXy7B1VImu2mpdMjMXhg52YLZI1O7XqLyTSNByHmvIKntEuVXukdKQsgWrXANbGHhtxG2LuATx8QxwOeJ5G8y4uH10XZ7EXpfWD8iv/rb7B3PnWxoMrGMJjh+YCzuZujIWHDWyZ0r7lfaesz7fVodnZEBl99qme0sRAEJ14r1ON/6pKgjZs6twinUPRq9HPV7n6C1ijJOoBOOYP6D8D4n5nxx2qjG1QZM0aeTKw3HcSfe5St0txdWswkdDojWElm1gnMA9cLlubPYMgaLhOJlaN7vzZsJ6/pMfBWHT5eU5CM8cbSeDfw3CQV+Xu2rb33otV1dlJpTeajDfJar5UBhw6liIfie8g1UETBH3bsBOR6BOBSZjQZwqFaiU5R7lmorQ3X6b6qxAo1Ai004J65j57IVLIKqOdiIaXeAs16zGXshQKjfzNUraSJAGp3CVMU3QlYIrtTC2uuJh37t4CRMUgCsz7lExa6/xHfedM0deJOw52Tt+adxLjemI9lI8crFS7X+KoHbFLW6kL1Z01U0t9wZWzOBHzKoC7zrWBfTEZaW8eFExbYRyhUqB/v51CYtH97HuGn3P/jNsstFz03G3RExuHZv4RsOQdJdDyeL40ioMAEzJKruQ93tVEiE4WWEuVCeD0KpUnuxHBhgnxYnTuROeFsJRel0ikuNUId22l61B/bXksKKgwlX8i0Lir4OG2rH4AQLVaoO147wG4LcmRZ57hUha9/YxwL3SyJ0wbvCS3u4Ty7JwDhsElJSIadExqhgDDtxdPZaCgeWk2n16Ib3AO/DMXKGlRGFufxd7yR8Meia6rrFhzSZJrlZ3W4KEqMR3FWM57flzxi4LYFhFuJ2YJfRZFMiGcCrC1MUUW3bCaYogF4Sbe/bgYy08WQl8zaBoWPbX2qS4pxjrtAFC3lRiOlMZBF5fgnLoISIY8uOXlwfJ82dNtcwWcMu5hbvPsHnUZ3qIaKae/IZ8+EGMWk8EL/WQvb5f1x1vTfKWXfL2IDD4fIUii4nDtsCwP5Ii/54EpvuVnTcFZRAcofcSBDhU+p2yQ8PXhTGAE=.eyJlbmRwb2ludF9zbHVnIjoiYW50aHJvcGljL2NsYXVkZS1vcHVzLTUuNS0yMDI2MDkyMXxhbnRocm9waWMifQ",
+                "text": "I'm checking the calibration data, where A48W8 at 1026 ms comes out slower than A48W4 at 869 ms, which breaks the expected trend. I've already worked out the Fitts IDs for the earlier conditions, and I'm now starting the predictions for A32W4 with its ID calculation.\n\nI'm finishing the A32W4 prediction with its ID of about 3.17, which gives roughly 820 ms, and then working out A32W8 and A48W12, both with an ID near 2.32 and predictions around 730 and 760 ms. I'm nudging the A48W12 estimate up a little because A48W8 came in high, which points to some noise.\n\n",
+                "type": "reasoning.text"
+              }
+            ],
+            "refusal": null,
+            "role": "assistant"
+          },
+          "native_finish_reason": "end_turn"
+        }
+      ],
+      "created": 1793920057,
+      "id": "gen-1793920057-EcZ8udQ0U9vKpa26SsAG",
+      "model": "anthropic/claude-opus-5.5",
+      "object": "chat.completion",
+      "provider": "Anthropic",
+      "service_tier": "default",
+      "system_fingerprint": null,
+      "usage": {
+        "completion_tokens": 665,
+        "completion_tokens_details": {
+          "audio_tokens": 0,
+          "image_tokens": 0,
+          "reasoning_tokens": 221
+        },
+        "cost": 0.015532,
+        "cost_details": {
+          "upstream_inference_completions_cost": 0.0133,
+          "upstream_inference_cost": 0.015532,
+          "upstream_inference_prompt_cost": 0.002232
+        },
+        "is_byok": false,
+        "prompt_tokens": 558,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "video_tokens": 0
+        },
+        "total_tokens": 1223
+      }
+    },
+    "served_model": "anthropic/claude-opus-5.5",
+    "served_provider": "Anthropic"
+  },
+  "note": "Valid prediction JSON extracted from surrounding text; raw response retained.",
+  "parse_status": "ok",
+  "predictions": [
+    {
+      "cond_id": "A32W4",
+      "value": 820.0
+    },
+    {
+      "cond_id": "A32W8",
+      "value": 730.0
+    },
+    {
+      "cond_id": "A48W12",
+      "value": 760.0
+    }
+  ],
+  "provider": "openrouter",
+  "raw_text": "The calibration data are noisy, so these predictions are rough. I fitted a Fitts's-law trend, which says time grows with the index of difficulty, ID = log2(distance/width + 1).\n\n**Calibration points:**\n- A32W12: ID = 1.87, measured 642 ms.\n- A48W4: ID = 3.70, measured 869 ms. These two give roughly 120\u2013125 ms per bit of ID.\n- A48W8: ID = 2.81, measured 1026 ms. This is above A48W4 despite a lower ID. It is probably inflated by retained interruptions, so I gave it little weight.\n\n**Predictions:**\n- **A32W4:** ID = 3.17. The trend gives about 820 ms.\n- **A32W8:** ID = 2.32. The trend gives about 700 ms. I raised it slightly to 730 ms to allow for noise like that seen in A48W8.\n- **A48W12:** ID = 2.32, the same as A32W8. I set it a little higher, at 760 ms, because the longer movement and the high A48W8 value suggest the 48 mm conditions run slower.\n\n```json\n{\"predictions\":[{\"cond_id\":\"A32W4\",\"time_ms\":820},{\"cond_id\":\"A32W8\",\"time_ms\":730},{\"cond_id\":\"A48W12\",\"time_ms\":760}]}\n```",
+  "spec": {
+    "anchor_cond_ids": [
+      "A48W8",
+      "A32W12",
+      "A48W4"
+    ],
+    "attempt": 1,
+    "cell_id": "cabc616674ff",
+    "dataset": "collected_trackpad_excluding",
+    "image_hashes": [],
+    "image_paths": [],
+    "model": "anthropic/claude-opus-5.5",
+    "n_anchors": 3,
+    "prompt": "Estimate human intervals for:\n- id A32W4\n  Target-centre distance: 32 mm\n  Target width: 4 mm\n- id A32W8\n  Target-centre distance: 32 mm\n  Target width: 8 mm\n- id A48W12\n  Target-centre distance: 48 mm\n  Target width: 12 mm\nBrowser reciprocal horizontal pointing. Device: trackpad. Posture: seated: 7 sessions; standing: 1 sessions. Dimensions are physical millimetres; target height is 24 mm. Tap or click alternating targets as quickly and accurately as possible. Predict the participant-weighted mean recorded pointing-task interval in milliseconds, including hits and misses. The active target switches after each recorded attempt. The pooled sample combines collector versions; the revised version adds practice and requires a correct starting press. Recorded intervals use successive pointerdown handlers; historical event boundaries are not independently verified. Practice and starting presses are excluded; recorded interruptions are retained.\nMeasured results from the same experiment, for calibration:\n- id A32W12\n  Target-centre distance: 32 mm\n  Target width: 12 mm\n  measured: 641.578 ms\n- id A48W4\n  Target-centre distance: 48 mm\n  Target width: 4 mm\n  measured: 868.636 ms\n- id A48W8\n  Target-centre distance: 48 mm\n  Target width: 8 mm\n  measured: 1026.23 ms\n\n\nReturn only JSON: {\"predictions\":[{\"cond_id\":\"...\",\"time_ms\":123.4}]}. Include each requested condition exactly once, with a finite positive time.",
+    "prompt_version": "v2",
+    "protocol_version": 4,
+    "repeat": 3,
+    "representation": "text",
+    "run_id": "fe885a4cfd76",
+    "scored_cond_ids": [
+      "A32W4",
+      "A32W8",
+      "A48W12"
+    ],
+    "split_seed": 518,
+    "task": "time",
+    "time_var": "recorded_pointing_task_interval"
+  },
+  "time_base_provenance": "",
+  "timestamp_utc": "2026-11-05T23:07:44.849652+00:00",
+  "usage": {
+    "completion_tokens": 665,
+    "latency_ms": 7188.003582996316,
+    "prompt_tokens": 558
+  }
+}

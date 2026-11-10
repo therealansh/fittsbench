@@ -1,0 +1,346 @@
+{
+  "geometry": [
+    {
+      "cond_id": "A8W8",
+      "distance": 8.0,
+      "distance_px": 64.0,
+      "geom_units": "experimental_units",
+      "id_shannon": 1.0,
+      "nominal_id": 1.0,
+      "width": 8.0,
+      "width_px": 64.0
+    },
+    {
+      "cond_id": "A8W4",
+      "distance": 8.0,
+      "distance_px": 64.0,
+      "geom_units": "experimental_units",
+      "id_shannon": 1.584962500721156,
+      "nominal_id": 2.0,
+      "width": 4.0,
+      "width_px": 32.0
+    },
+    {
+      "cond_id": "A16W8",
+      "distance": 16.0,
+      "distance_px": 128.0,
+      "geom_units": "experimental_units",
+      "id_shannon": 1.584962500721156,
+      "nominal_id": 2.0,
+      "width": 8.0,
+      "width_px": 64.0
+    },
+    {
+      "cond_id": "A8W2",
+      "distance": 8.0,
+      "distance_px": 64.0,
+      "geom_units": "experimental_units",
+      "id_shannon": 2.321928094887362,
+      "nominal_id": 3.0,
+      "width": 2.0,
+      "width_px": 16.0
+    },
+    {
+      "cond_id": "A16W4",
+      "distance": 16.0,
+      "distance_px": 128.0,
+      "geom_units": "experimental_units",
+      "id_shannon": 2.321928094887362,
+      "nominal_id": 3.0,
+      "width": 4.0,
+      "width_px": 32.0
+    },
+    {
+      "cond_id": "A32W8",
+      "distance": 32.0,
+      "distance_px": 256.0,
+      "geom_units": "experimental_units",
+      "id_shannon": 2.321928094887362,
+      "nominal_id": 3.0,
+      "width": 8.0,
+      "width_px": 64.0
+    },
+    {
+      "cond_id": "A8W1",
+      "distance": 8.0,
+      "distance_px": 64.0,
+      "geom_units": "experimental_units",
+      "id_shannon": 3.169925001442312,
+      "nominal_id": 4.0,
+      "width": 1.0,
+      "width_px": 8.0
+    },
+    {
+      "cond_id": "A16W2",
+      "distance": 16.0,
+      "distance_px": 128.0,
+      "geom_units": "experimental_units",
+      "id_shannon": 3.169925001442312,
+      "nominal_id": 4.0,
+      "width": 2.0,
+      "width_px": 16.0
+    },
+    {
+      "cond_id": "A32W4",
+      "distance": 32.0,
+      "distance_px": 256.0,
+      "geom_units": "experimental_units",
+      "id_shannon": 3.169925001442312,
+      "nominal_id": 4.0,
+      "width": 4.0,
+      "width_px": 32.0
+    },
+    {
+      "cond_id": "A64W8",
+      "distance": 64.0,
+      "distance_px": 512.0,
+      "geom_units": "experimental_units",
+      "id_shannon": 3.169925001442312,
+      "nominal_id": 4.0,
+      "width": 8.0,
+      "width_px": 64.0
+    },
+    {
+      "cond_id": "A16W1",
+      "distance": 16.0,
+      "distance_px": 128.0,
+      "geom_units": "experimental_units",
+      "id_shannon": 4.087462841250339,
+      "nominal_id": 5.0,
+      "width": 1.0,
+      "width_px": 8.0
+    },
+    {
+      "cond_id": "A32W2",
+      "distance": 32.0,
+      "distance_px": 256.0,
+      "geom_units": "experimental_units",
+      "id_shannon": 4.087462841250339,
+      "nominal_id": 5.0,
+      "width": 2.0,
+      "width_px": 16.0
+    },
+    {
+      "cond_id": "A64W4",
+      "distance": 64.0,
+      "distance_px": 512.0,
+      "geom_units": "experimental_units",
+      "id_shannon": 4.087462841250339,
+      "nominal_id": 5.0,
+      "width": 4.0,
+      "width_px": 32.0
+    },
+    {
+      "cond_id": "A32W1",
+      "distance": 32.0,
+      "distance_px": 256.0,
+      "geom_units": "experimental_units",
+      "id_shannon": 5.044394119358453,
+      "nominal_id": 6.0,
+      "width": 1.0,
+      "width_px": 8.0
+    },
+    {
+      "cond_id": "A64W2",
+      "distance": 64.0,
+      "distance_px": 512.0,
+      "geom_units": "experimental_units",
+      "id_shannon": 5.044394119358453,
+      "nominal_id": 6.0,
+      "width": 2.0,
+      "width_px": 16.0
+    },
+    {
+      "cond_id": "A64W1",
+      "distance": 64.0,
+      "distance_px": 512.0,
+      "geom_units": "experimental_units",
+      "id_shannon": 6.022367813028454,
+      "nominal_id": 7.0,
+      "width": 1.0,
+      "width_px": 8.0
+    }
+  ],
+  "model_id": "openai/gpt-6.1-sol",
+  "model_params": {
+    "budget_charge": 0.006886,
+    "request": {
+      "max_tokens": 8192,
+      "messages": [
+        {
+          "content": "- id A8W4\n  Target-centre distance: 64 pixels\n  Target width: 32 pixels\n- id A8W2\n  Target-centre distance: 64 pixels\n  Target width: 16 pixels\n- id A32W8\n  Target-centre distance: 256 pixels\n  Target width: 64 pixels\n- id A8W1\n  Target-centre distance: 64 pixels\n  Target width: 8 pixels\n- id A32W4\n  Target-centre distance: 256 pixels\n  Target width: 32 pixels\n- id A64W8\n  Target-centre distance: 512 pixels\n  Target width: 64 pixels\n- id A16W1\n  Target-centre distance: 128 pixels\n  Target width: 8 pixels\n- id A32W2\n  Target-centre distance: 256 pixels\n  Target width: 16 pixels\n- id A64W4\n  Target-centre distance: 512 pixels\n  Target width: 32 pixels\n- id A32W1\n  Target-centre distance: 256 pixels\n  Target width: 8 pixels\n- id A64W2\n  Target-centre distance: 512 pixels\n  Target width: 16 pixels\n\nThe conditions above come from a controlled pointing experiment.\nDevice: stylus on a digitising tablet, serial point-select task.\nInstruction: tap alternately between the two targets as quickly and accurately as possible.\n\nMeasured results from the same experiment, for calibration:\n- id A8W8\n  Target-centre distance: 64 pixels\n  Target width: 64 pixels\n  measured: 254 ms\n- id A16W8\n  Target-centre distance: 128 pixels\n  Target width: 64 pixels\n  measured: 344 ms\n- id A16W4\n  Target-centre distance: 128 pixels\n  Target width: 32 pixels\n  measured: 472 ms\n- id A16W2\n  Target-centre distance: 128 pixels\n  Target width: 16 pixels\n  measured: 603 ms\n- id A64W1\n  Target-centre distance: 512 pixels\n  Target width: 8 pixels\n  measured: 1137 ms\n\nFor every condition listed, give your best estimate of the mean time in milliseconds to complete one selection.\nAnswer with JSON and nothing else, without code fences.\n{\"predictions\":[{\"cond_id\":\"<id>\",\"time_ms\":<number>}, ...]} with exactly 11 entries, one per condition id given above.",
+          "role": "user"
+        }
+      ],
+      "model": "openai/gpt-6.1-sol",
+      "provider": {
+        "allow_fallbacks": false,
+        "max_price": {
+          "completion": 10.0,
+          "prompt": 2.0
+        },
+        "only": [
+          "openai"
+        ]
+      },
+      "reasoning": {
+        "effort": "low",
+        "exclude": true
+      },
+      "response_format": {
+        "type": "json_object"
+      }
+    },
+    "response": {
+      "choices": [
+        {
+          "finish_reason": "stop",
+          "index": 0,
+          "logprobs": null,
+          "message": {
+            "content": "{\"predictions\":[{\"cond_id\":\"A8W4\",\"time_ms\":344},{\"cond_id\":\"A8W2\",\"time_ms\":474},{\"cond_id\":\"A32W8\",\"time_ms\":474},{\"cond_id\":\"A8W1\",\"time_ms\":624},{\"cond_id\":\"A32W4\",\"time_ms\":624},{\"cond_id\":\"A64W8\",\"time_ms\":624},{\"cond_id\":\"A16W1\",\"time_ms\":786},{\"cond_id\":\"A32W2\",\"time_ms\":786},{\"cond_id\":\"A64W4\",\"time_ms\":786},{\"cond_id\":\"A32W1\",\"time_ms\":955},{\"cond_id\":\"A64W2\",\"time_ms\":955}]}",
+            "reasoning_details": [
+              {
+                "data": "gAAAAABq7QsSmOMCwnk5ZQyX3AEyA_595Oi_DXQanpUO6dTO7reKlW7fLEgjoLRYay65I9R9CeCQoimfyrjtXEAhuvJUVz0b4QCHfjst-5uRGNzkgRrsqlm-nq3H4cn94SI90fd7t-7_HTcsacxYs9Mbf7U_OXpcJT8AfvST0bs7kKBfbwI7CuwjCX0uiQ4w82EcVchKGdfDQxN14fMYsuqGQRWu9GNO-ohe31VA7kjkWu9DnM37bYuYLGzZ_giSK9GNjp0IpEYtWEdHEKhG6DveK02yyeJLb8lYddPmAlICSL-D6NI9CuxrnB5yoYJ2yDfqpOXD1oJOz60xXUotn3wTNnLwoWnoswK8RXurOX4M_9TalCUGt4pqBYmBhETKpk7rJZl0dBwbgLJw9jhR_7HKnWg3nHjhhnyfGaO1kPn3zKiWFiGHvHg6AB3WMIAF9vpJ6JoXQq42f9pZXw3YluQqFbP4Jkk2GOWbreX-U4HCEMW0o6dOr-Wcyj6rIXIHU5LrFeNkJMW-CnYwRs2smRvYOTw-SG5GLr-860ZMtxekLN069SUslbIKmQP48i8O-iFtQomQ6glTnQobUfvfGgm_-iCcwn2pbXZbB9-f0TtEtvGHZKb3pgAtfG_KP_C6cNhwyN-q8CAm7v44xXPuTTTSaHS92uwaxKL07UNaDWcTMTAFiMSv9eOhFcvrRf3_46VfCOYgp3eSXixq8kK6udaxItXHDDz383SvqldYsnE9ze616CQRVbDQwTRIBMK6vSSEK5-QT3Ok-MX1Oy-duHVqPm9NpYT1RDC-h7-N5j5KyROnLJrVAsN-3HdFLf2DZzKEM6MtVlxUWfnk-3ifixDApuIjPjzBTiU7ulC8Lam4Vlkpm3vAvihJBafKqNR5BO4xomYteC-8FAmU0uChJkhF0yb68a3DY6qWpEipocclGk52Idw_YxuJ7HZ1_i5ISFKhYqi3GDME1qq5N5gKKmpqi78dp_vqY_KJF0wMnYvh8tuz_4zKN_nI4y1s_2scXUi_tlofZyFSO6nNhZ6erOHiEZ1L_3qM_k9ScxociOxC3XYRmcwlLxb4R3zbBrEgAUwn71cnztTMby8WjV9873-KCDOEc3rR4X9dfoq5UV5GMAC6eFIDnKvlxWoToYpEcHGsZU5VQEt3EPX5PMox5e8mfn5XqbeBKnNF4jDsDwDGQK5DAM6Cao94tBJ5pPqNwywVBscpmA5KR2mEqWs0prVbWg0slJQyD-Et1unZKHHBlT9v6_Jc9QKTL2GczUrZMlww1mS0MrUmDcVGiKf4oCtCI9VirHXk9_mqZnayWb0HTgCYZbp23bNSw9zXVvtDyGADOqP6Ng22WyrwitUmNhAfI5UMqqE14v8UmsknWI37LFqIsnyHhjmArPHPRk39oqH3asu_9FYeTPeMdFi7Si6iof22HQ5XbSNz-ScYudmLkT1rzM_Dr6V4lJXPhdE-XAfx8dY0xNXyKVQuSCLu-m5LxtmM3r1Jpyfk1j57ifh4X4iIBTE5x3SnT844NA_b3rJPVKd-9ad1eQkSsfZrPaiMVBpq848jkw9EoiQY5C8V85NRAVbOpu6p6Fo0KxwJH060T35fV9MkpfPUIDbkYvwkj0PFsNook9n7qHbcVqXtwLS9sFSl3rjmx04JJuSKRKKPs2e7TkbKm0npcoYsM-DoqzyCv6gKDyJawv8yyHqDq9AR3JB-Dtm7BdvV535KXfIs42YxaDsV53yE8IfaM7_TZ_9YR2ivYPKNtg2DFuqBt-hfSIE47S-QjsO9oFVa0FpD7jd6P0VaXne329j2y2a-a_XWP3pIZPom5vvom64zkEIO5_l6o0xWRtF4IvhayG9Ysikf21vsB6Mex_pzN_BSdi4jX6fropKrIpmtKE-uJs8i4BCHWa0GqfQF2zCLQjX25khNf0TBaqXU5hMFNtYrcsoR0h7kD0wHo6A-Ba0AqGG1UZuvB889kf7zv2ZvHi-sOQu4wlZmoMFZR_3ppTfsxP9WvyF9civo_pcMplCo4dB-R0DMTzRS8hki001_HuXUJ03iTByJ9I-f3B3iB9ofhtfSKqQ5suv2N4LzUVWpHlIL5e8OBc28aTgw2qsbLw7X-jxL0NPEJLrZgZ_IBGuc8gOAAB3CeNrzeSdgnsbG-m1O430pklC_G90xTXQp7Todwk_eEWOYgA7PZuB5pRN-fNsZNQzCFtO5oqM-ype0bKVUULHar6hh60pKD5jVJ7NKOFG-wa5bwuG_Y3j2iYfDVZwgAZzVFKCylBpAynnAwjQRThpsabA-fZSOkO4C27iHgcmLOnkIcaVlD053kWNxbZCTSxADHCD4HzYOPtUYMwF6UUFjj0E5xqcV_ryXYamlcMXnAkIv2OH3Q-rGZHTYbmhOfe8emPwM9eZrzZRZWuvxWngVAzcl5FDVReQto--prAQ6zYJdZM9_CmaN-a1owEr_WACuqsXZNMOlGBb2aENw3aWmp99XC2woqxo_mm5L3hfhAZRRf1fdQjgtvZp9yT9_1uV3cKziHgOH4aN7EXJUuEVYFXE8H1toE_nTsKd9dokfySjTLO2TjcJVUzgHAkAAPJvHw6OW8JJN3NoCz5Rh4bdBeJr02XolGC_rFFvR0_BgLguT5-yjc_MDYV5UhSRzhf-0eb57Avsqf9psN1MaBx7vlf73jvn1iwyE1XPv3nhPPDGQ9Odh2EDXmhZUzKTpKK5ReOADTTMhDGQKG_ntjfJdlYzDYf_V-6q2YmjJAHr7cuZCPFKJL7q54IP17eI_0_5AO46EGEEuqxRmdTOOaoE54WQc3QVhdTNZTi04Q-RbbMmmfZgvS2hCGdjITIoIz-WUHNoxY_z6IbQ0wF-4eS3K3Y-qIreEwLRU5ir8dfOMCxZbWn5Rs0DRvBWaZPMt3vGWO6Xm8dackffN7UkwUXXIe-slIo9X3rd5jA40PzNH66pf6mpKjswdYIFNWZAdUwJeLO6DI9hVufMaFgOq5ND-fSpOgYQJK9-t9BwJ74qNf_jRImdkHq5dKHy2c1nbQl14gBfHUfxuvXmZkzNp6cgcFIhvgOto29CSDYyI61nJZJoq2eQr1ZplmaMLT6ppUWHawo__olUUDNoFqYRgokFSlQyISWAwNkNOx0ROWFkAp942eRRHkdo7ms5DFz5e2zrIkpUPiOyWfrDItsIXvGqb5YoVWbYaDR6mV0okk7Dsh2NgIjFoQERaHBd9pnyWLiY1y75Cj_IQ9kRBaAGxoQO6XGym2LuRWLzq8F8XCyMIqbTfo3r4X2PdpCoqXZeZGhEdI9HHCdJlBP2sjppWrGbiuNOg6Rm5Ewt-eHp8ow2xfu4UekAtciJffbzDHUiITN6RT22ug9PK192dSU0uUg758PJOZdjKsaRM_-YMSy0Mys-IVMYUrylV9fojsOfYyCoNVKCP8JjcVsqsv6-Ct3LcFdTaDQL4jdLR507jMG7JbzORU8eDD82mbMLE7eGZiNtyvsKMFHFUp5pmlyQDaw7ZD_FeWX-i0keogYT_mpFjqkHx3FMDjBzt-BairN-X39-LEWWAN1uloLXxrafEYkrfzRDC77ShgfOi3-1s7A5Pq8m4IEyDMoXEdTgFIlJ_YY37a3VccuYAJrSfsqgpZwYatSYMS9okBs38yvQIhZfAA_gSxNqKOVaweHL8OS_vrd7sb0y7Yk-clfAezZiuIiSflkLrhlvfa0jvoEB4ZrZHxZKvpF-wzOKWLpJWJr0CSZMXSYGQujvHHhUuRdXVLovcHkQGUtxIWNGZ-JvQV4yvqljgoRsPNM9dlRkAOWCDVU3MOOwdWAIDTBwsLGyf46NVt_IvP9QYDCpXoeYEZYB0sfuI0LFl9Fq6pPPBFjJsaKzEpZ3JsjhIVaNhIBch8jyIQoL4Q0USnWwgiBWIAiNTzqF0PlH7R-WtUV3Oo6rDlF0HAFKYm4wxSHBIft10kq6PKrURBovnnNEvl_Mq4-OvOg9NwEZsd-swQ74qvbatZDoYcvACAaXfvNzemC6j7859rsNq0BHv30lxL5Z3_4lGrIqX3UVOCEmrGwN84jmZiYg1dCi0CGectJxV6XTUE1OuKgihl1hFk3eN6IMYgaGqJ22H6ThBvOSkGqchI5DHAlm2FByZ9mnj0ywff4hGHDPwR3Mxbd3D4gBn4-vAe18H1bt0lJwHTOk0oFiGnvfaUQ-LoNlT3PByfxVRpTEXes68nR3S5T-25n09KbkLCVFXQ5-GiSgdaFcsT1FWoHI2Jq2hU2RXxwIzvnaLYVvBPMY8eZxOYh74i3Kw7hEtxfaYqN2jnXghNpiCIoNpxRIDl1dXN5PELihIFDK-Z32dftbyZDs04k0Pnxt9UrjoKKnYHpvTbOFrEgamNV1UWLzO5gtmLPKgKsAY2B6QHMM0JUAxwPmT-KIEMgNAhwVKOjIg-M3Jx5OHtyBFtMSlx2IQ1ryDyyPn2DedhOIuJhvuwAqwYdC30wC5F6C7LRDXa8Il7y_pD_UOg-sPRWcsWLOosPbA9IcCRuFUQhCmDnSpgJv1EsFTzWZvWeHp4C_ajaHlu_spHNSPUAHwesWUnDJO0UKV1WAQse9jivJRwGRaw4q3mgy91a7fONBNBFIfunADPTecWlcrcqyFrI4zQd6Gv0__GObiNgj9AWYfVSaj3lmbDNV19AUf63-hsLdaog8r_GK2JqZXWrC5P3OF4m1rm0RO4qP5DMg22eP9VqYXqxouhycCoO5rZa0-2pj5cNQ54kALbxhkNgNJW4Jzo75k--5a2a9CFpQpXCEqLJS6kmRL6-Fvf98wdW2YoYQYXuKGcSOYU7caaVIboghhuA9ErUT9_tuj0gdc2CKbXVMEfiqX4CPQECdxQ-RogajMvad5jR-Rn8gpzDTQzUNOdHOYFBtXoCxGfUpJeGGgK8b1L6gKjP2bu_Ai18q-whwLyb3akS4jT12M4lyV3-hRec4T3oghijpgAinA-S2PF_58ao8wNxzN5s-8ehUNkcRCdlLygGRlrASEpBGgba034WEBlJYjyPKTSWrUlGQ5k3ddueI7r9FoYyqmVx8jEJlsythKo2nQZzMZBnIgfzRbJkIiK-cZvK36uN5JfLcMRq7fNXFOmnnqaom7S39jcPNzOTeemJJ0j_1KKS5gbo6a4c2FSOdqHLv7UEms8wivH3Dtk7o7TLb7sdKCd05nSKsGNTcoDPpHTA8KONP8MYrInpMbZqJOXwpDTZY9ZtJtmVUpqXEo8JmX1hNqIhK4sqS4UQzwLo7eNfTItZAUEUgk-6bnpE_6ViM0HUkPBqW5MQT6ZE7HBct9oGga9JJk8Xr6doQi3FPFtjWkYmnC6flSdNby7TfuR5E5rXGoxjyZj9kHH9tP4XNUd6OtTVBPxxn-mGkLzWy1Oxw-B5zZ2J_Sjq3srcLM5UTH_64feQGnlS_eA4DxqdNqCEMhVdCgr7v4xMEo_ojc46YWUQjuH_Uf7-tffAMECLVll2zRUVP12Grlkug281416LIWesnNXTeLvIzb5yQ5DX6SHS8mdOEApvsDRcXk34V_iKq1GWVkWrelMIA4bTE=.eyJlbmRwb2ludF9zbHVnIjoib3BlbmFpL2dwdC02LjEtc29sLTIwMjYwOTI5fG9wZW5haSJ9",
+                "format": "openai-responses-v1",
+                "id": "rs_02d3cd8a01340cf4016aed0b05becc87d18f47a1f7557a2080",
+                "index": 0,
+                "type": "reasoning.encrypted"
+              }
+            ],
+            "refusal": null,
+            "role": "assistant"
+          },
+          "native_finish_reason": "completed"
+        }
+      ],
+      "created": 1793919748,
+      "id": "gen-1793919748-1CgusL580kI3MXJcweDy",
+      "model": "openai/gpt-6.1-sol",
+      "object": "chat.completion",
+      "provider": "OpenAI",
+      "service_tier": "default",
+      "system_fingerprint": null,
+      "usage": {
+        "completion_tokens": 577,
+        "completion_tokens_details": {
+          "audio_tokens": 0,
+          "image_tokens": 0,
+          "reasoning_tokens": 419
+        },
+        "cost": 0.006886,
+        "cost_details": {
+          "upstream_inference_completions_cost": 0.00577,
+          "upstream_inference_cost": 0.006886,
+          "upstream_inference_prompt_cost": 0.001116
+        },
+        "is_byok": false,
+        "prompt_tokens": 558,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "video_tokens": 0
+        },
+        "total_tokens": 1135
+      }
+    },
+    "served_model": "openai/gpt-6.1-sol",
+    "served_provider": "OpenAI"
+  },
+  "note": "",
+  "parse_status": "ok",
+  "predictions": [
+    {
+      "cond_id": "A8W4",
+      "value": 344.0
+    },
+    {
+      "cond_id": "A8W2",
+      "value": 474.0
+    },
+    {
+      "cond_id": "A32W8",
+      "value": 474.0
+    },
+    {
+      "cond_id": "A8W1",
+      "value": 624.0
+    },
+    {
+      "cond_id": "A32W4",
+      "value": 624.0
+    },
+    {
+      "cond_id": "A64W8",
+      "value": 624.0
+    },
+    {
+      "cond_id": "A16W1",
+      "value": 786.0
+    },
+    {
+      "cond_id": "A32W2",
+      "value": 786.0
+    },
+    {
+      "cond_id": "A64W4",
+      "value": 786.0
+    },
+    {
+      "cond_id": "A32W1",
+      "value": 955.0
+    },
+    {
+      "cond_id": "A64W2",
+      "value": 955.0
+    }
+  ],
+  "provider": "openrouter",
+  "raw_text": "{\"predictions\":[{\"cond_id\":\"A8W4\",\"time_ms\":344},{\"cond_id\":\"A8W2\",\"time_ms\":474},{\"cond_id\":\"A32W8\",\"time_ms\":474},{\"cond_id\":\"A8W1\",\"time_ms\":624},{\"cond_id\":\"A32W4\",\"time_ms\":624},{\"cond_id\":\"A64W8\",\"time_ms\":624},{\"cond_id\":\"A16W1\",\"time_ms\":786},{\"cond_id\":\"A32W2\",\"time_ms\":786},{\"cond_id\":\"A64W4\",\"time_ms\":786},{\"cond_id\":\"A32W1\",\"time_ms\":955},{\"cond_id\":\"A64W2\",\"time_ms\":955}]}",
+  "spec": {
+    "anchor_cond_ids": [
+      "A16W2",
+      "A64W1",
+      "A8W8",
+      "A16W8",
+      "A16W4"
+    ],
+    "attempt": 1,
+    "cell_id": "3fc37e783253",
+    "dataset": "mackenzie",
+    "image_hashes": [],
+    "image_paths": [],
+    "model": "openai/gpt-6.1-sol",
+    "n_anchors": 5,
+    "prompt": "- id A8W4\n  Target-centre distance: 64 pixels\n  Target width: 32 pixels\n- id A8W2\n  Target-centre distance: 64 pixels\n  Target width: 16 pixels\n- id A32W8\n  Target-centre distance: 256 pixels\n  Target width: 64 pixels\n- id A8W1\n  Target-centre distance: 64 pixels\n  Target width: 8 pixels\n- id A32W4\n  Target-centre distance: 256 pixels\n  Target width: 32 pixels\n- id A64W8\n  Target-centre distance: 512 pixels\n  Target width: 64 pixels\n- id A16W1\n  Target-centre distance: 128 pixels\n  Target width: 8 pixels\n- id A32W2\n  Target-centre distance: 256 pixels\n  Target width: 16 pixels\n- id A64W4\n  Target-centre distance: 512 pixels\n  Target width: 32 pixels\n- id A32W1\n  Target-centre distance: 256 pixels\n  Target width: 8 pixels\n- id A64W2\n  Target-centre distance: 512 pixels\n  Target width: 16 pixels\n\nThe conditions above come from a controlled pointing experiment.\nDevice: stylus on a digitising tablet, serial point-select task.\nInstruction: tap alternately between the two targets as quickly and accurately as possible.\n\nMeasured results from the same experiment, for calibration:\n- id A8W8\n  Target-centre distance: 64 pixels\n  Target width: 64 pixels\n  measured: 254 ms\n- id A16W8\n  Target-centre distance: 128 pixels\n  Target width: 64 pixels\n  measured: 344 ms\n- id A16W4\n  Target-centre distance: 128 pixels\n  Target width: 32 pixels\n  measured: 472 ms\n- id A16W2\n  Target-centre distance: 128 pixels\n  Target width: 16 pixels\n  measured: 603 ms\n- id A64W1\n  Target-centre distance: 512 pixels\n  Target width: 8 pixels\n  measured: 1137 ms\n\nFor every condition listed, give your best estimate of the mean time in milliseconds to complete one selection.\nAnswer with JSON and nothing else, without code fences.\n{\"predictions\":[{\"cond_id\":\"<id>\",\"time_ms\":<number>}, ...]} with exactly 11 entries, one per condition id given above.",
+    "prompt_version": "v2",
+    "protocol_version": 4,
+    "repeat": 1,
+    "representation": "text",
+    "run_id": "41eff63b06ea",
+    "scored_cond_ids": [
+      "A8W4",
+      "A8W2",
+      "A32W8",
+      "A8W1",
+      "A32W4",
+      "A64W8",
+      "A16W1",
+      "A32W2",
+      "A64W4",
+      "A32W1",
+      "A64W2"
+    ],
+    "split_seed": 518,
+    "task": "time",
+    "time_var": "mackenzie_mt"
+  },
+  "time_base_provenance": "",
+  "timestamp_utc": "2026-11-05T23:02:43.158342+00:00",
+  "usage": {
+    "completion_tokens": 577,
+    "latency_ms": 14639.817957999185,
+    "prompt_tokens": 558
+  }
+}

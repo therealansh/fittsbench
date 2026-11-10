@@ -1,0 +1,180 @@
+protocol_version,dataset,model,task,n_anchors,prompt_version,representation,n_runs,served_models,served_providers,consistent
+4,collected_phone_excluding,anthropic/claude-opus-5.5,time,0,v1,text,3,anthropic/claude-opus-5.5,Anthropic,True
+4,collected_phone_excluding,anthropic/claude-opus-5.5,time,0,v2,text,3,anthropic/claude-opus-5.5,Anthropic,True
+4,collected_phone_excluding,anthropic/claude-opus-5.5,time,1,v1,text,3,anthropic/claude-opus-5.5,Anthropic,True
+4,collected_phone_excluding,anthropic/claude-opus-5.5,time,1,v2,text,3,anthropic/claude-opus-5.5,Anthropic,True
+4,collected_phone_excluding,anthropic/claude-opus-5.5,time,3,v1,text,3,anthropic/claude-opus-5.5,Anthropic,True
+4,collected_phone_excluding,anthropic/claude-opus-5.5,time,3,v2,text,3,anthropic/claude-opus-5.5,Anthropic,True
+4,collected_phone_excluding,anthropic/claude-opus-5.5,time,5,v1,text,3,anthropic/claude-opus-5.5,Anthropic,True
+4,collected_phone_excluding,anthropic/claude-opus-5.5,time,5,v2,text,3,anthropic/claude-opus-5.5,Anthropic,True
+4,collected_phone_excluding,deepseek/deepseek-v4.1-flash,time,0,v1,text,1,deepseek/deepseek-v4.1-flash,Fireworks,True
+4,collected_phone_excluding,google/gemini-4-argon,time,0,v1,text,3,google/gemini-4-argon,Google AI Studio,True
+4,collected_phone_excluding,google/gemini-4-argon,time,0,v2,text,3,google/gemini-4-argon,Google AI Studio,True
+4,collected_phone_excluding,google/gemini-4-argon,time,1,v1,text,3,google/gemini-4-argon,Google AI Studio,True
+4,collected_phone_excluding,google/gemini-4-argon,time,1,v2,text,3,google/gemini-4-argon,Google AI Studio,True
+4,collected_phone_excluding,google/gemini-4-argon,time,3,v1,text,3,google/gemini-4-argon,Google AI Studio,True
+4,collected_phone_excluding,google/gemini-4-argon,time,3,v2,text,3,google/gemini-4-argon,Google AI Studio,True
+4,collected_phone_excluding,google/gemini-4-argon,time,5,v1,text,3,google/gemini-4-argon,Google AI Studio,True
+4,collected_phone_excluding,google/gemini-4-argon,time,5,v2,text,3,google/gemini-4-argon,Google AI Studio,True
+4,collected_phone_excluding,google/gemma-4-31b-it:free,time,0,v1,text,1,,,True
+4,collected_phone_excluding,nvidia/nemotron-3-ultra-550b-a55b:free,time,0,v1,text,1,nvidia/nemotron-3-ultra-550b-a55b:free,Nvidia,True
+4,collected_phone_excluding,nvidia/nemotron-3-ultra-550b-a55b:free,time,0,v2,text,1,nvidia/nemotron-3-ultra-550b-a55b:free,Nvidia,True
+4,collected_phone_excluding,openai/gpt-6.1-sol,time,0,v1,text,3,openai/gpt-6.1-sol,OpenAI,True
+4,collected_phone_excluding,openai/gpt-6.1-sol,time,0,v2,text,3,openai/gpt-6.1-sol,OpenAI,True
+4,collected_phone_excluding,openai/gpt-6.1-sol,time,1,v1,text,3,openai/gpt-6.1-sol,OpenAI,True
+4,collected_phone_excluding,openai/gpt-6.1-sol,time,1,v2,text,3,openai/gpt-6.1-sol,OpenAI,True
+4,collected_phone_excluding,openai/gpt-6.1-sol,time,3,v1,text,3,openai/gpt-6.1-sol,OpenAI,True
+4,collected_phone_excluding,openai/gpt-6.1-sol,time,3,v2,text,3,openai/gpt-6.1-sol,OpenAI,True
+4,collected_phone_excluding,openai/gpt-6.1-sol,time,5,v1,text,3,openai/gpt-6.1-sol,OpenAI,True
+4,collected_phone_excluding,openai/gpt-6.1-sol,time,5,v2,text,3,openai/gpt-6.1-sol,OpenAI,True
+4,collected_phone_excluding,qwen/qwen3.8-flash,time,0,v1,text,1,,,True
+4,collected_phone_including,anthropic/claude-opus-5.5,time,0,v1,text,3,anthropic/claude-opus-5.5,Anthropic,True
+4,collected_phone_including,anthropic/claude-opus-5.5,time,0,v2,text,3,anthropic/claude-opus-5.5,Anthropic,True
+4,collected_phone_including,anthropic/claude-opus-5.5,time,1,v1,text,3,anthropic/claude-opus-5.5,Anthropic,True
+4,collected_phone_including,anthropic/claude-opus-5.5,time,1,v2,text,3,anthropic/claude-opus-5.5,Anthropic,True
+4,collected_phone_including,anthropic/claude-opus-5.5,time,3,v1,text,3,anthropic/claude-opus-5.5,Anthropic,True
+4,collected_phone_including,anthropic/claude-opus-5.5,time,3,v2,text,3,anthropic/claude-opus-5.5,Anthropic,True
+4,collected_phone_including,anthropic/claude-opus-5.5,time,5,v1,text,3,anthropic/claude-opus-5.5,Anthropic,True
+4,collected_phone_including,anthropic/claude-opus-5.5,time,5,v2,text,3,anthropic/claude-opus-5.5,Anthropic,True
+4,collected_phone_including,deepseek/deepseek-v4.1-flash,time,0,v1,text,1,deepseek/deepseek-v4.1-flash,Fireworks,True
+4,collected_phone_including,google/gemini-4-argon,time,0,v1,text,3,google/gemini-4-argon,Google AI Studio,True
+4,collected_phone_including,google/gemini-4-argon,time,0,v2,text,3,google/gemini-4-argon,Google AI Studio,True
+4,collected_phone_including,google/gemini-4-argon,time,1,v1,text,3,google/gemini-4-argon,Google AI Studio,True
+4,collected_phone_including,google/gemini-4-argon,time,1,v2,text,3,google/gemini-4-argon,Google AI Studio,True
+4,collected_phone_including,google/gemini-4-argon,time,3,v1,text,3,google/gemini-4-argon,Google AI Studio,True
+4,collected_phone_including,google/gemini-4-argon,time,3,v2,text,3,google/gemini-4-argon,Google AI Studio,True
+4,collected_phone_including,google/gemini-4-argon,time,5,v1,text,3,google/gemini-4-argon,Google AI Studio,True
+4,collected_phone_including,google/gemini-4-argon,time,5,v2,text,3,google/gemini-4-argon,Google AI Studio,True
+4,collected_phone_including,nvidia/nemotron-3-ultra-550b-a55b:free,time,0,v1,text,1,nvidia/nemotron-3-ultra-550b-a55b:free,Nvidia,True
+4,collected_phone_including,nvidia/nemotron-3-ultra-550b-a55b:free,time,0,v2,text,1,nvidia/nemotron-3-ultra-550b-a55b:free,Nvidia,True
+4,collected_phone_including,openai/gpt-6.1-sol,time,0,v1,text,3,openai/gpt-6.1-sol,OpenAI,True
+4,collected_phone_including,openai/gpt-6.1-sol,time,0,v2,text,3,openai/gpt-6.1-sol,OpenAI,True
+4,collected_phone_including,openai/gpt-6.1-sol,time,1,v1,text,3,openai/gpt-6.1-sol,OpenAI,True
+4,collected_phone_including,openai/gpt-6.1-sol,time,1,v2,text,3,openai/gpt-6.1-sol,OpenAI,True
+4,collected_phone_including,openai/gpt-6.1-sol,time,3,v1,text,3,openai/gpt-6.1-sol,OpenAI,True
+4,collected_phone_including,openai/gpt-6.1-sol,time,3,v2,text,3,openai/gpt-6.1-sol,OpenAI,True
+4,collected_phone_including,openai/gpt-6.1-sol,time,5,v1,text,3,openai/gpt-6.1-sol,OpenAI,True
+4,collected_phone_including,openai/gpt-6.1-sol,time,5,v2,text,3,openai/gpt-6.1-sol,OpenAI,True
+4,collected_trackpad_excluding,anthropic/claude-opus-5.5,time,0,v1,text,3,anthropic/claude-opus-5.5,Anthropic,True
+4,collected_trackpad_excluding,anthropic/claude-opus-5.5,time,0,v2,text,3,anthropic/claude-opus-5.5,Anthropic,True
+4,collected_trackpad_excluding,anthropic/claude-opus-5.5,time,1,v1,text,3,anthropic/claude-opus-5.5,Anthropic,True
+4,collected_trackpad_excluding,anthropic/claude-opus-5.5,time,1,v2,text,3,anthropic/claude-opus-5.5,Anthropic,True
+4,collected_trackpad_excluding,anthropic/claude-opus-5.5,time,3,v1,text,3,anthropic/claude-opus-5.5,Anthropic,True
+4,collected_trackpad_excluding,anthropic/claude-opus-5.5,time,3,v2,text,3,anthropic/claude-opus-5.5,Anthropic,True
+4,collected_trackpad_excluding,anthropic/claude-opus-5.5,time,5,v1,text,3,anthropic/claude-opus-5.5,Anthropic,True
+4,collected_trackpad_excluding,anthropic/claude-opus-5.5,time,5,v2,text,3,anthropic/claude-opus-5.5,Anthropic,True
+4,collected_trackpad_excluding,deepseek/deepseek-v4.1-flash,time,0,v1,text,1,deepseek/deepseek-v4.1-flash,Fireworks,True
+4,collected_trackpad_excluding,google/gemini-4-argon,time,0,v1,text,3,google/gemini-4-argon,Google AI Studio,True
+4,collected_trackpad_excluding,google/gemini-4-argon,time,0,v2,text,3,google/gemini-4-argon,Google AI Studio,True
+4,collected_trackpad_excluding,google/gemini-4-argon,time,1,v1,text,3,google/gemini-4-argon,Google AI Studio,True
+4,collected_trackpad_excluding,google/gemini-4-argon,time,1,v2,text,3,google/gemini-4-argon,Google AI Studio,True
+4,collected_trackpad_excluding,google/gemini-4-argon,time,3,v1,text,3,google/gemini-4-argon,Google AI Studio,True
+4,collected_trackpad_excluding,google/gemini-4-argon,time,3,v2,text,3,google/gemini-4-argon,Google AI Studio,True
+4,collected_trackpad_excluding,google/gemini-4-argon,time,5,v1,text,3,google/gemini-4-argon,Google AI Studio,True
+4,collected_trackpad_excluding,google/gemini-4-argon,time,5,v2,text,3,google/gemini-4-argon,Google AI Studio,True
+4,collected_trackpad_excluding,nvidia/nemotron-3-ultra-550b-a55b:free,time,0,v1,text,1,nvidia/nemotron-3-ultra-550b-a55b:free,Nvidia,True
+4,collected_trackpad_excluding,nvidia/nemotron-3-ultra-550b-a55b:free,time,0,v2,text,1,nvidia/nemotron-3-ultra-550b-a55b:free,Nvidia,True
+4,collected_trackpad_excluding,openai/gpt-6.1-sol,time,0,v1,text,3,openai/gpt-6.1-sol,OpenAI,True
+4,collected_trackpad_excluding,openai/gpt-6.1-sol,time,0,v2,text,3,openai/gpt-6.1-sol,OpenAI,True
+4,collected_trackpad_excluding,openai/gpt-6.1-sol,time,1,v1,text,3,openai/gpt-6.1-sol,OpenAI,True
+4,collected_trackpad_excluding,openai/gpt-6.1-sol,time,1,v2,text,3,openai/gpt-6.1-sol,OpenAI,True
+4,collected_trackpad_excluding,openai/gpt-6.1-sol,time,3,v1,text,3,openai/gpt-6.1-sol,OpenAI,True
+4,collected_trackpad_excluding,openai/gpt-6.1-sol,time,3,v2,text,3,openai/gpt-6.1-sol,OpenAI,True
+4,collected_trackpad_excluding,openai/gpt-6.1-sol,time,5,v1,text,3,openai/gpt-6.1-sol,OpenAI,True
+4,collected_trackpad_excluding,openai/gpt-6.1-sol,time,5,v2,text,3,openai/gpt-6.1-sol,OpenAI,True
+4,collected_trackpad_including,anthropic/claude-opus-5.5,time,0,v1,text,3,anthropic/claude-opus-5.5,Anthropic,True
+4,collected_trackpad_including,anthropic/claude-opus-5.5,time,0,v2,text,3,anthropic/claude-opus-5.5,Anthropic,True
+4,collected_trackpad_including,anthropic/claude-opus-5.5,time,1,v1,text,3,anthropic/claude-opus-5.5,Anthropic,True
+4,collected_trackpad_including,anthropic/claude-opus-5.5,time,1,v2,text,3,anthropic/claude-opus-5.5,Anthropic,True
+4,collected_trackpad_including,anthropic/claude-opus-5.5,time,3,v1,text,3,anthropic/claude-opus-5.5,Anthropic,True
+4,collected_trackpad_including,anthropic/claude-opus-5.5,time,3,v2,text,3,anthropic/claude-opus-5.5,Anthropic,True
+4,collected_trackpad_including,anthropic/claude-opus-5.5,time,5,v1,text,3,anthropic/claude-opus-5.5,Anthropic,True
+4,collected_trackpad_including,anthropic/claude-opus-5.5,time,5,v2,text,3,anthropic/claude-opus-5.5,Anthropic,True
+4,collected_trackpad_including,google/gemini-4-argon,time,0,v1,text,3,google/gemini-4-argon,Google AI Studio,True
+4,collected_trackpad_including,google/gemini-4-argon,time,0,v2,text,3,google/gemini-4-argon,Google AI Studio,True
+4,collected_trackpad_including,google/gemini-4-argon,time,1,v1,text,3,google/gemini-4-argon,Google AI Studio,True
+4,collected_trackpad_including,google/gemini-4-argon,time,1,v2,text,3,google/gemini-4-argon,Google AI Studio,True
+4,collected_trackpad_including,google/gemini-4-argon,time,3,v1,text,3,google/gemini-4-argon,Google AI Studio,True
+4,collected_trackpad_including,google/gemini-4-argon,time,3,v2,text,3,google/gemini-4-argon,Google AI Studio,True
+4,collected_trackpad_including,google/gemini-4-argon,time,5,v1,text,3,google/gemini-4-argon,Google AI Studio,True
+4,collected_trackpad_including,google/gemini-4-argon,time,5,v2,text,3,google/gemini-4-argon,Google AI Studio,True
+4,collected_trackpad_including,nvidia/nemotron-3-ultra-550b-a55b:free,time,0,v1,text,1,nvidia/nemotron-3-ultra-550b-a55b:free,Nvidia,True
+4,collected_trackpad_including,nvidia/nemotron-3-ultra-550b-a55b:free,time,0,v2,text,1,nvidia/nemotron-3-ultra-550b-a55b:free,Nvidia,True
+4,collected_trackpad_including,openai/gpt-6.1-sol,time,0,v1,text,3,openai/gpt-6.1-sol,OpenAI,True
+4,collected_trackpad_including,openai/gpt-6.1-sol,time,0,v2,text,3,openai/gpt-6.1-sol,OpenAI,True
+4,collected_trackpad_including,openai/gpt-6.1-sol,time,1,v1,text,3,openai/gpt-6.1-sol,OpenAI,True
+4,collected_trackpad_including,openai/gpt-6.1-sol,time,1,v2,text,3,openai/gpt-6.1-sol,OpenAI,True
+4,collected_trackpad_including,openai/gpt-6.1-sol,time,3,v1,text,3,openai/gpt-6.1-sol,OpenAI,True
+4,collected_trackpad_including,openai/gpt-6.1-sol,time,3,v2,text,3,openai/gpt-6.1-sol,OpenAI,True
+4,collected_trackpad_including,openai/gpt-6.1-sol,time,5,v1,text,3,openai/gpt-6.1-sol,OpenAI,True
+4,collected_trackpad_including,openai/gpt-6.1-sol,time,5,v2,text,3,openai/gpt-6.1-sol,OpenAI,True
+4,mackenzie,anthropic/claude-opus-5.5,time,0,offgrid-v1,offgrid,3,anthropic/claude-opus-5.5,Anthropic,True
+4,mackenzie,anthropic/claude-opus-5.5,time,0,v1,text,3,anthropic/claude-opus-5.5,Anthropic,True
+4,mackenzie,anthropic/claude-opus-5.5,time,0,v2,text,3,anthropic/claude-opus-5.5,Anthropic,True
+4,mackenzie,anthropic/claude-opus-5.5,time,1,v1,text,3,anthropic/claude-opus-5.5,Anthropic,True
+4,mackenzie,anthropic/claude-opus-5.5,time,1,v2,text,3,anthropic/claude-opus-5.5,Anthropic,True
+4,mackenzie,anthropic/claude-opus-5.5,time,3,v1,text,3,anthropic/claude-opus-5.5,Anthropic,True
+4,mackenzie,anthropic/claude-opus-5.5,time,3,v2,text,3,anthropic/claude-opus-5.5,Anthropic,True
+4,mackenzie,anthropic/claude-opus-5.5,time,5,v1,text,3,anthropic/claude-opus-5.5,Anthropic,True
+4,mackenzie,anthropic/claude-opus-5.5,time,5,v2,text,3,anthropic/claude-opus-5.5,Anthropic,True
+4,mackenzie,deepseek/deepseek-v4.1-flash,time,0,offgrid-v1,offgrid,1,deepseek/deepseek-v4.1-flash,Fireworks,True
+4,mackenzie,google/gemini-4-argon,time,0,offgrid-v1,offgrid,3,google/gemini-4-argon,Google AI Studio,True
+4,mackenzie,google/gemini-4-argon,time,0,v1,text,3,google/gemini-4-argon,Google AI Studio,True
+4,mackenzie,google/gemini-4-argon,time,0,v2,text,3,google/gemini-4-argon,Google AI Studio,True
+4,mackenzie,google/gemini-4-argon,time,1,v1,text,3,google/gemini-4-argon,Google AI Studio,True
+4,mackenzie,google/gemini-4-argon,time,1,v2,text,3,google/gemini-4-argon,Google AI Studio,True
+4,mackenzie,google/gemini-4-argon,time,3,v1,text,3,google/gemini-4-argon,Google AI Studio,True
+4,mackenzie,google/gemini-4-argon,time,3,v2,text,3,google/gemini-4-argon,Google AI Studio,True
+4,mackenzie,google/gemini-4-argon,time,5,v1,text,3,google/gemini-4-argon,Google AI Studio,True
+4,mackenzie,google/gemini-4-argon,time,5,v2,text,3,google/gemini-4-argon,Google AI Studio,True
+4,mackenzie,google/gemma-4-31b-it:free,time,0,offgrid-v1,offgrid,1,,,True
+4,mackenzie,nvidia/nemotron-3-ultra-550b-a55b:free,time,0,offgrid-v1,offgrid,1,nvidia/nemotron-3-ultra-550b-a55b:free,Nvidia,True
+4,mackenzie,nvidia/nemotron-3-ultra-550b-a55b:free,time,0,v1,text,1,nvidia/nemotron-3-ultra-550b-a55b:free,Nvidia,True
+4,mackenzie,nvidia/nemotron-3-ultra-550b-a55b:free,time,0,v2,text,1,nvidia/nemotron-3-ultra-550b-a55b:free,Nvidia,True
+4,mackenzie,openai/gpt-6.1-sol,error,0,v1,text,3,openai/gpt-6.1-sol,OpenAI,True
+4,mackenzie,openai/gpt-6.1-sol,error,0,v2,text,3,openai/gpt-6.1-sol,OpenAI,True
+4,mackenzie,openai/gpt-6.1-sol,time,0,offgrid-v1,offgrid,3,openai/gpt-6.1-sol,OpenAI,True
+4,mackenzie,openai/gpt-6.1-sol,time,0,v1,text,3,openai/gpt-6.1-sol,OpenAI,True
+4,mackenzie,openai/gpt-6.1-sol,time,0,v2,text,3,openai/gpt-6.1-sol,OpenAI,True
+4,mackenzie,openai/gpt-6.1-sol,time,1,v1,text,3,openai/gpt-6.1-sol,OpenAI,True
+4,mackenzie,openai/gpt-6.1-sol,time,1,v2,text,3,openai/gpt-6.1-sol,OpenAI,True
+4,mackenzie,openai/gpt-6.1-sol,time,3,v1,text,3,openai/gpt-6.1-sol,OpenAI,True
+4,mackenzie,openai/gpt-6.1-sol,time,3,v2,text,3,openai/gpt-6.1-sol,OpenAI,True
+4,mackenzie,openai/gpt-6.1-sol,time,5,v1,text,3,openai/gpt-6.1-sol,OpenAI,True
+4,mackenzie,openai/gpt-6.1-sol,time,5,v2,text,3,openai/gpt-6.1-sol,OpenAI,True
+4,mackenzie,qwen/qwen3.8-flash,time,0,offgrid-v1,offgrid,1,,,True
+4,pdd,anthropic/claude-opus-5.5,time,0,offgrid-v1,offgrid,3,anthropic/claude-opus-5.5,Anthropic,True
+4,pdd,anthropic/claude-opus-5.5,time,0,v1,text,3,anthropic/claude-opus-5.5,Anthropic,True
+4,pdd,anthropic/claude-opus-5.5,time,0,v2,text,3,anthropic/claude-opus-5.5,Anthropic,True
+4,pdd,anthropic/claude-opus-5.5,time,1,v1,text,3,anthropic/claude-opus-5.5,Anthropic,True
+4,pdd,anthropic/claude-opus-5.5,time,1,v2,text,3,anthropic/claude-opus-5.5,Anthropic,True
+4,pdd,anthropic/claude-opus-5.5,time,3,v1,text,3,anthropic/claude-opus-5.5,Anthropic,True
+4,pdd,anthropic/claude-opus-5.5,time,3,v2,text,3,anthropic/claude-opus-5.5,Anthropic,True
+4,pdd,anthropic/claude-opus-5.5,time,5,v1,text,3,anthropic/claude-opus-5.5,Anthropic,True
+4,pdd,anthropic/claude-opus-5.5,time,5,v2,text,3,anthropic/claude-opus-5.5,Anthropic,True
+4,pdd,deepseek/deepseek-v4.1-flash,time,0,offgrid-v1,offgrid,1,deepseek/deepseek-v4.1-flash,Fireworks,True
+4,pdd,google/gemini-4-argon,time,0,offgrid-v1,offgrid,3,google/gemini-4-argon,Google AI Studio,True
+4,pdd,google/gemini-4-argon,time,0,v1,text,3,google/gemini-4-argon,Google AI Studio,True
+4,pdd,google/gemini-4-argon,time,0,v2,text,3,google/gemini-4-argon,Google AI Studio,True
+4,pdd,google/gemini-4-argon,time,1,v1,text,3,google/gemini-4-argon,Google AI Studio,True
+4,pdd,google/gemini-4-argon,time,1,v2,text,3,google/gemini-4-argon,Google AI Studio,True
+4,pdd,google/gemini-4-argon,time,3,v1,text,3,google/gemini-4-argon,Google AI Studio,True
+4,pdd,google/gemini-4-argon,time,3,v2,text,3,google/gemini-4-argon,Google AI Studio,True
+4,pdd,google/gemini-4-argon,time,5,v1,text,3,google/gemini-4-argon,Google AI Studio,True
+4,pdd,google/gemini-4-argon,time,5,v2,text,3,google/gemini-4-argon,Google AI Studio,True
+4,pdd,google/gemma-4-31b-it:free,time,0,offgrid-v1,offgrid,1,,,True
+4,pdd,nvidia/nemotron-3-ultra-550b-a55b:free,time,0,offgrid-v1,offgrid,1,nvidia/nemotron-3-ultra-550b-a55b:free,Nvidia,True
+4,pdd,nvidia/nemotron-3-ultra-550b-a55b:free,time,0,v1,text,1,nvidia/nemotron-3-ultra-550b-a55b:free,Nvidia,True
+4,pdd,openai/gpt-6.1-sol,time,0,offgrid-v1,offgrid,3,openai/gpt-6.1-sol,OpenAI,True
+4,pdd,openai/gpt-6.1-sol,time,0,rq3-v1,natural_language,3,openai/gpt-6.1-sol,OpenAI,True
+4,pdd,openai/gpt-6.1-sol,time,0,rq3-v1,rendered_interface,3,openai/gpt-6.1-sol,OpenAI,True
+4,pdd,openai/gpt-6.1-sol,time,0,rq3-v1,structured,3,openai/gpt-6.1-sol,OpenAI,True
+4,pdd,openai/gpt-6.1-sol,time,0,v1,text,3,openai/gpt-6.1-sol,OpenAI,True
+4,pdd,openai/gpt-6.1-sol,time,0,v2,text,3,openai/gpt-6.1-sol,OpenAI,True
+4,pdd,openai/gpt-6.1-sol,time,1,v1,text,3,openai/gpt-6.1-sol,OpenAI,True
+4,pdd,openai/gpt-6.1-sol,time,1,v2,text,3,openai/gpt-6.1-sol,OpenAI,True
+4,pdd,openai/gpt-6.1-sol,time,3,v1,text,3,openai/gpt-6.1-sol,OpenAI,True
+4,pdd,openai/gpt-6.1-sol,time,3,v2,text,3,openai/gpt-6.1-sol,OpenAI,True
+4,pdd,openai/gpt-6.1-sol,time,5,v1,text,3,openai/gpt-6.1-sol,OpenAI,True
+4,pdd,openai/gpt-6.1-sol,time,5,v2,text,3,openai/gpt-6.1-sol,OpenAI,True
+4,pdd,qwen/qwen3.8-flash,time,0,offgrid-v1,offgrid,1,,,True

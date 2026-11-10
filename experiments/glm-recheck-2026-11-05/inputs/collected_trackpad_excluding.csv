@@ -1,0 +1,7 @@
+dataset,device,posture,cond_id,distance,width,target_height_mm,geom_units,distance_px,width_px,id_shannon,nominal_id,time_ms,err_rate,n,n_attempts,time_var,source,id_fitts
+collected_trackpad_excluding,trackpad,seated: 7 sessions; standing: 1 sessions,A32W12,32,12,24,mm,,,1.874469117916141,,641.5783333301545,0.0,8,120,recorded_pointing_task_interval,collected_excluding,2.415037499278844
+collected_trackpad_excluding,trackpad,seated: 7 sessions; standing: 1 sessions,A32W4,32,4,24,mm,,,3.169925001442312,,965.7125,0.0166666666666666,8,120,recorded_pointing_task_interval,collected_excluding,4.0
+collected_trackpad_excluding,trackpad,seated: 7 sessions; standing: 1 sessions,A32W8,32,8,24,mm,,,2.321928094887362,,737.8858333349228,0.0083333333333333,8,120,recorded_pointing_task_interval,collected_excluding,3.0
+collected_trackpad_excluding,trackpad,seated: 7 sessions; standing: 1 sessions,A48W12,48,12,24,mm,,,2.321928094887362,,801.1141666680575,0.0083333333333333,8,120,recorded_pointing_task_interval,collected_excluding,3.0
+collected_trackpad_excluding,trackpad,seated: 7 sessions; standing: 1 sessions,A48W4,48,4,24,mm,,,3.700439718141092,,868.6358333339294,0.0416666666666666,8,120,recorded_pointing_task_interval,collected_excluding,4.584962500721156
+collected_trackpad_excluding,trackpad,seated: 7 sessions; standing: 1 sessions,A48W8,48,8,24,mm,,,2.807354922057604,,1026.2266666650771,0.0166666666666666,8,120,recorded_pointing_task_interval,collected_excluding,3.584962500721156

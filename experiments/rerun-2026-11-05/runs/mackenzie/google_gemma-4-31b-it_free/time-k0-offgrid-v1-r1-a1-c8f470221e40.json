@@ -1,0 +1,203 @@
+{
+  "geometry": [
+    {
+      "cond_id": "OG-mackenzie-01",
+      "distance": 1.5075980443813624,
+      "distance_px": 12.0607843550509,
+      "geom_units": "experimental_units",
+      "id_shannon": 1.3263061097616862,
+      "nominal_id": NaN,
+      "width": 1.0,
+      "width_px": 8.0
+    },
+    {
+      "cond_id": "OG-mackenzie-02",
+      "distance": 11.128558927512897,
+      "distance_px": 89.02847142010317,
+      "geom_units": "experimental_units",
+      "id_shannon": 1.919202664917453,
+      "nominal_id": NaN,
+      "width": 4.0,
+      "width_px": 32.0
+    },
+    {
+      "cond_id": "OG-mackenzie-03",
+      "distance": 6.955599324977772,
+      "distance_px": 55.64479459982218,
+      "geom_units": "experimental_units",
+      "id_shannon": 2.162789983215248,
+      "nominal_id": NaN,
+      "width": 2.0,
+      "width_px": 16.0
+    },
+    {
+      "cond_id": "OG-mackenzie-04",
+      "distance": 40.22484045358509,
+      "distance_px": 321.7987236286807,
+      "geom_units": "experimental_units",
+      "id_shannon": 2.5917045601767263,
+      "nominal_id": NaN,
+      "width": 8.0,
+      "width_px": 64.0
+    },
+    {
+      "cond_id": "OG-mackenzie-05",
+      "distance": 5.94689423002013,
+      "distance_px": 47.57515384016104,
+      "geom_units": "experimental_units",
+      "id_shannon": 2.7963681317362132,
+      "nominal_id": NaN,
+      "width": 1.0,
+      "width_px": 8.0
+    },
+    {
+      "cond_id": "OG-mackenzie-06",
+      "distance": 35.00404206480992,
+      "distance_px": 280.0323365184794,
+      "geom_units": "experimental_units",
+      "id_shannon": 3.2855517359053934,
+      "nominal_id": NaN,
+      "width": 4.0,
+      "width_px": 32.0
+    },
+    {
+      "cond_id": "OG-mackenzie-07",
+      "distance": 27.409231294831866,
+      "distance_px": 219.2738503586549,
+      "geom_units": "experimental_units",
+      "id_shannon": 3.8781971701144617,
+      "nominal_id": NaN,
+      "width": 2.0,
+      "width_px": 16.0
+    },
+    {
+      "cond_id": "OG-mackenzie-08",
+      "distance": 166.731400242039,
+      "distance_px": 1333.851201936312,
+      "geom_units": "experimental_units",
+      "id_shannon": 4.448995081960738,
+      "nominal_id": NaN,
+      "width": 8.0,
+      "width_px": 64.0
+    },
+    {
+      "cond_id": "OG-mackenzie-09",
+      "distance": 19.64013889761681,
+      "distance_px": 157.1211111809345,
+      "geom_units": "experimental_units",
+      "id_shannon": 4.3673807742836415,
+      "nominal_id": NaN,
+      "width": 1.0,
+      "width_px": 8.0
+    },
+    {
+      "cond_id": "OG-mackenzie-10",
+      "distance": 104.03557439689698,
+      "distance_px": 832.2845951751758,
+      "geom_units": "experimental_units",
+      "id_shannon": 4.755362636933222,
+      "nominal_id": NaN,
+      "width": 4.0,
+      "width_px": 32.0
+    },
+    {
+      "cond_id": "OG-mackenzie-11",
+      "distance": 63.54246415106958,
+      "distance_px": 508.33971320855665,
+      "geom_units": "experimental_units",
+      "id_shannon": 5.034358008715541,
+      "nominal_id": NaN,
+      "width": 2.0,
+      "width_px": 16.0
+    },
+    {
+      "cond_id": "OG-mackenzie-12",
+      "distance": 356.55206962550733,
+      "distance_px": 2852.416557004058,
+      "geom_units": "experimental_units",
+      "id_shannon": 5.509981081762988,
+      "nominal_id": NaN,
+      "width": 8.0,
+      "width_px": 64.0
+    }
+  ],
+  "model_id": "google/gemma-4-31b-it:free",
+  "model_params": {
+    "budget_charge": 0.0,
+    "request": {
+      "max_tokens": 8192,
+      "messages": [
+        {
+          "content": "You are estimating human pointing performance in a controlled experiment.\nDevice: stylus on a digitising tablet, serial point-select task.\nInstruction: tap alternately between the two targets as quickly and accurately as possible.\n\nPredict the mean time in milliseconds to complete one selection for each of the following conditions.\n- id OG-mackenzie-01\n  Target-centre distance: 12.0608 pixels\n  Target width: 8 pixels\n- id OG-mackenzie-02\n  Target-centre distance: 89.0285 pixels\n  Target width: 32 pixels\n- id OG-mackenzie-03\n  Target-centre distance: 55.6448 pixels\n  Target width: 16 pixels\n- id OG-mackenzie-04\n  Target-centre distance: 321.799 pixels\n  Target width: 64 pixels\n- id OG-mackenzie-05\n  Target-centre distance: 47.5752 pixels\n  Target width: 8 pixels\n- id OG-mackenzie-06\n  Target-centre distance: 280.032 pixels\n  Target width: 32 pixels\n- id OG-mackenzie-07\n  Target-centre distance: 219.274 pixels\n  Target width: 16 pixels\n- id OG-mackenzie-08\n  Target-centre distance: 1333.85 pixels\n  Target width: 64 pixels\n- id OG-mackenzie-09\n  Target-centre distance: 157.121 pixels\n  Target width: 8 pixels\n- id OG-mackenzie-10\n  Target-centre distance: 832.285 pixels\n  Target width: 32 pixels\n- id OG-mackenzie-11\n  Target-centre distance: 508.34 pixels\n  Target width: 16 pixels\n- id OG-mackenzie-12\n  Target-centre distance: 2852.42 pixels\n  Target width: 64 pixels\n\nRespond with JSON only. No prose, no code fences.\n{\"predictions\":[{\"cond_id\":\"<id>\",\"time_ms\":<number>}, ...]} with exactly 12 entries, one per condition id given above.",
+          "role": "user"
+        }
+      ],
+      "model": "google/gemma-4-31b-it:free",
+      "provider": {
+        "allow_fallbacks": false,
+        "max_price": {
+          "completion": 0.0,
+          "prompt": 0.0
+        },
+        "only": [
+          "google-ai-studio"
+        ]
+      },
+      "reasoning": {
+        "effort": "low",
+        "exclude": true
+      },
+      "response_format": {
+        "type": "json_object"
+      }
+    },
+    "response": {},
+    "served_model": "",
+    "served_provider": ""
+  },
+  "note": "HTTP 429: {\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"raw\":\"google/gemma-4-31b-it:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok\",\"provider_name\":\"Google AI Studio\",\"is_byok\":false,\"provider_error_code\":\"429\",\"limit_source\":\"upstream_provider_shared_pool\",\"remedy_hint\":\"Retry shortly, add your own provider key to use your own limits (https://openrouter.ai/workspaces/default/byok), or route to another provider with provider routing: https://openrouter.ai/docs/features/provider-routing.\"}},\"user_id\":\"user_36RfYT0YDO6hFCwqa3zbRUVSisM\"}",
+  "parse_status": "error",
+  "predictions": [],
+  "provider": "openrouter",
+  "raw_text": "",
+  "spec": {
+    "anchor_cond_ids": [],
+    "attempt": 1,
+    "cell_id": "f83595ff7b9c",
+    "dataset": "mackenzie",
+    "image_hashes": [],
+    "image_paths": [],
+    "model": "google/gemma-4-31b-it:free",
+    "n_anchors": 0,
+    "prompt": "You are estimating human pointing performance in a controlled experiment.\nDevice: stylus on a digitising tablet, serial point-select task.\nInstruction: tap alternately between the two targets as quickly and accurately as possible.\n\nPredict the mean time in milliseconds to complete one selection for each of the following conditions.\n- id OG-mackenzie-01\n  Target-centre distance: 12.0608 pixels\n  Target width: 8 pixels\n- id OG-mackenzie-02\n  Target-centre distance: 89.0285 pixels\n  Target width: 32 pixels\n- id OG-mackenzie-03\n  Target-centre distance: 55.6448 pixels\n  Target width: 16 pixels\n- id OG-mackenzie-04\n  Target-centre distance: 321.799 pixels\n  Target width: 64 pixels\n- id OG-mackenzie-05\n  Target-centre distance: 47.5752 pixels\n  Target width: 8 pixels\n- id OG-mackenzie-06\n  Target-centre distance: 280.032 pixels\n  Target width: 32 pixels\n- id OG-mackenzie-07\n  Target-centre distance: 219.274 pixels\n  Target width: 16 pixels\n- id OG-mackenzie-08\n  Target-centre distance: 1333.85 pixels\n  Target width: 64 pixels\n- id OG-mackenzie-09\n  Target-centre distance: 157.121 pixels\n  Target width: 8 pixels\n- id OG-mackenzie-10\n  Target-centre distance: 832.285 pixels\n  Target width: 32 pixels\n- id OG-mackenzie-11\n  Target-centre distance: 508.34 pixels\n  Target width: 16 pixels\n- id OG-mackenzie-12\n  Target-centre distance: 2852.42 pixels\n  Target width: 64 pixels\n\nRespond with JSON only. No prose, no code fences.\n{\"predictions\":[{\"cond_id\":\"<id>\",\"time_ms\":<number>}, ...]} with exactly 12 entries, one per condition id given above.",
+    "prompt_version": "offgrid-v1",
+    "protocol_version": 4,
+    "repeat": 1,
+    "representation": "offgrid",
+    "run_id": "c8f470221e40",
+    "scored_cond_ids": [
+      "OG-mackenzie-01",
+      "OG-mackenzie-02",
+      "OG-mackenzie-03",
+      "OG-mackenzie-04",
+      "OG-mackenzie-05",
+      "OG-mackenzie-06",
+      "OG-mackenzie-07",
+      "OG-mackenzie-08",
+      "OG-mackenzie-09",
+      "OG-mackenzie-10",
+      "OG-mackenzie-11",
+      "OG-mackenzie-12"
+    ],
+    "split_seed": 518,
+    "task": "time",
+    "time_var": "mackenzie_mt"
+  },
+  "time_base_provenance": "",
+  "timestamp_utc": "2026-11-05T22:56:09.897716+00:00",
+  "usage": {
+    "completion_tokens": 0,
+    "latency_ms": 275.9380419738591,
+    "prompt_tokens": 0
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "pages": 11,
+  "files": {
+    "deliverables/FittsBench_Final_Report.docx": "4802296b33b2069ec29569daa06e8af1ea1c908861ff600ea580393af91ce29c",
+    "deliverables/FittsBench_Final_Report.pdf": "141621b0c9c15e9b2bad4cd70221c5e24d3b5ac9480a386b58219c85dd161aaa",
+    "scripts/final_audit.py": "aeafc2b054f61f4b04a33f7ec0ff08d274a2a01db75632160b8974fd1a4bd527",
+    "scripts/build_final_report.py": "502116edfed8b4aaa0918ca700d2968d8bee1909a2e92f503fd228d51dee2595"
+  },
+  "verification": "11 pages; updated page 7 visually inspected; all other page images unchanged from reviewed version. Original calibration-based FFitts collection deferred to optional future work."
+}

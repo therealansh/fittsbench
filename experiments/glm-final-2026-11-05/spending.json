@@ -1,0 +1,4507 @@
+{
+  "000b6d467210": {
+    "charge": 0.0004758,
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "status": "settled"
+  },
+  "005f216bf201": {
+    "charge": 0.004116,
+    "model": "openai/gpt-6.1-sol",
+    "status": "settled"
+  },
+  "00682a07f641": {
+    "charge": 0.0027804,
+    "model": "moonshotai/kimi-k3.1-pro",
+    "status": "settled"
+  },
+  "01107b0a0cdc": {
+    "charge": 0.000212,
+    "model": "z-ai/glm-5.3-flash",
+    "status": "settled"
+  },
+  "01778eb8edf3": {
+    "charge": 0.00018725,
+    "model": "z-ai/glm-5.3-flash",
+    "status": "settled"
+  },
+  "01816c0e757b": {
+    "charge": 0.003352,
+    "model": "moonshotai/kimi-k3.1-pro",
+    "status": "settled"
+  },
+  "0207d3656f72": {
+    "charge": 0.003294,
+    "model": "openai/gpt-6.1-sol",
+    "status": "settled"
+  },
+  "02ad53763829": {
+    "charge": 0.0002118,
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "status": "settled"
+  },
+  "03b0886546ec": {
+    "charge": 0.001768,
+    "model": "moonshotai/kimi-k3.1-pro",
+    "status": "settled"
+  },
+  "03d33e284179": {
+    "charge": 0.0004761,
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "status": "settled"
+  },
+  "0427cccf3001": {
+    "charge": 0.00695793,
+    "model": "deepseek/deepseek-v4.1-flash",
+    "status": "settled"
+  },
+  "04a2a4ef1c64": {
+    "charge": 0.00514,
+    "model": "openai/gpt-6.1-sol",
+    "status": "settled"
+  },
+  "051cce2ea71f": {
+    "charge": 0.00019905,
+    "model": "z-ai/glm-5.3-flash",
+    "status": "settled"
+  },
+  "0549594e3d84": {
+    "charge": 0.000402,
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "status": "settled"
+  },
+  "05c4547ee622": {
+    "charge": 0.014972,
+    "model": "anthropic/claude-opus-5.5",
+    "status": "settled"
+  },
+  "05f26fa7e70e": {
+    "charge": 0.0029592,
+    "model": "google/gemini-4-argon",
+    "status": "settled"
+  },
+  "0653fca95d77": {
+    "charge": 0.0004665,
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "status": "settled"
+  },
+  "0665e58d3992": {
+    "charge": 0.004402,
+    "model": "openai/gpt-6.1-sol",
+    "status": "settled"
+  },
+  "0671160e2379": {
+    "charge": 0.012736,
+    "model": "anthropic/claude-opus-5.5",
+    "status": "settled"
+  },
+  "06b8f1e3e63d": {
+    "charge": 0.0038772,
+    "model": "google/gemini-4-argon",
+    "status": "settled"
+  },
+  "070c37758697": {
+    "charge": 0.0076176,
+    "model": "google/gemini-4-argon",
+    "status": "settled"
+  },
+  "0727407b1ffd": {
+    "charge": 0.0002457,
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "status": "settled"
+  },
+  "07393c8afe1d": {
+    "charge": 0.0,
+    "model": "qwen/qwen3.8-flash",
+    "status": "settled"
+  },
+  "074fdf123a93": {
+    "charge": 0.0029241,
+    "model": "openai/gpt-6.1-sol",
+    "status": "settled"
+  },
+  "0777ae6c8e82": {
+    "charge": 0.0039024,
+    "model": "google/gemini-4-argon",
+    "status": "settled"
+  },
+  "07c92a37d314": {
+    "charge": 0.0009652,
+    "model": "moonshotai/kimi-k3.1-pro",
+    "status": "settled"
+  },
+  "0866af6b9cf5": {
+    "charge": 0.0002598,
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "status": "settled"
+  },
+  "090339cdd5a8": {
+    "charge": 0.0003359,
+    "model": "z-ai/glm-5.3-flash",
+    "status": "settled"
+  },
+  "090b0d84b28f": {
+    "charge": 0.0069093864,
+    "model": "deepseek/deepseek-v4.1-flash",
+    "status": "settled"
+  },
+  "091e73b33eaf": {
+    "charge": 0.003906,
+    "model": "google/gemini-4-argon",
+    "status": "settled"
+  },
+  "0925756b1e05": {
+    "charge": 0.00021,
+    "model": "z-ai/glm-5.3-flash",
+    "status": "settled"
+  },
+  "09368804c88a": {
+    "charge": 0.0004284,
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "status": "settled"
+  },
+  "0a719500c818": {
+    "charge": 0.0038808,
+    "model": "google/gemini-4-argon",
+    "status": "settled"
+  },
+  "0ab01f278724": {
+    "charge": 0.0023184,
+    "model": "google/gemini-4-argon",
+    "status": "settled"
+  },
+  "0acdc8633788": {
+    "charge": 0.014028,
+    "model": "anthropic/claude-opus-5.5",
+    "status": "settled"
+  },
+  "0b43562b4cef": {
+    "charge": 0.0004629,
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "status": "settled"
+  },
+  "0b58b3710f11": {
+    "charge": 0.0036396,
+    "model": "google/gemini-4-argon",
+    "status": "settled"
+  },
+  "0b786e4be72a": {
+    "charge": 0.0033156,
+    "model": "google/gemini-4-argon",
+    "status": "settled"
+  },
+  "0b9d6b65b406": {
+    "charge": 0.0029844,
+    "model": "google/gemini-4-argon",
+    "status": "settled"
+  },
+  "0bb432132235": {
+    "charge": 0.0045,
+    "model": "google/gemini-4-argon",
+    "status": "settled"
+  },
+  "0be80a392178": {
+    "charge": 0.0001614,
+    "model": "z-ai/glm-5.3-flash",
+    "status": "settled"
+  },
+  "0c2a2c3f7e15": {
+    "charge": 0.001162,
+    "model": "moonshotai/kimi-k3.1-pro",
+    "status": "settled"
+  },
+  "0c506569779b": {
+    "charge": 0.0002493,
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "status": "settled"
+  },
+  "0c96e75f8059": {
+    "charge": 0.00275,
+    "model": "openai/gpt-6.1-sol",
+    "status": "settled"
+  },
+  "0cccfe32a418": {
+    "charge": 0.0002022,
+    "model": "z-ai/glm-5.3-flash",
+    "status": "settled"
+  },
+  "0d53c7e3c9fa": {
+    "charge": 0.00022,
+    "model": "z-ai/glm-5.3-flash",
+    "status": "settled"
+  },
+  "0eb69f71b039": {
+    "charge": 0.001798,
+    "model": "moonshotai/kimi-k3.1-pro",
+    "status": "settled"
+  },
+  "0ec1dc354459": {
+    "charge": 0.0,
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": "settled"
+  },
+  "0ef628d58d0d": {
+    "charge": 0.0,
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": "settled"
+  },
+  "0f3e627a1df8": {
+    "charge": 0.007308,
+    "model": "anthropic/claude-opus-5.5",
+    "status": "settled"
+  },
+  "0f427d1bdc71": {
+    "charge": 0.000287,
+    "model": "z-ai/glm-5.3-flash",
+    "status": "settled"
+  },
+  "0fd703afb548": {
+    "charge": 0.0001832,
+    "model": "z-ai/glm-5.3-flash",
+    "status": "settled"
+  },
+  "0fdcb40280de": {
+    "charge": 0.0002029,
+    "model": "z-ai/glm-5.3-flash",
+    "status": "settled"
+  },
+  "11283e3d802f": {
+    "charge": 0.026124,
+    "model": "anthropic/claude-opus-5.5",
+    "status": "settled"
+  },
+  "1205fc51720a": {
+    "charge": 0.000166116,
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "status": "settled"
+  },
+  "127452e06cf8": {
+    "charge": 0.004172,
+    "model": "openai/gpt-6.1-sol",
+    "status": "settled"
+  },
+  "1284f50b1058": {
+    "charge": 0.001806,
+    "model": "moonshotai/kimi-k3.1-pro",
+    "status": "settled"
+  },
+  "12c0ebaea75a": {
+    "charge": 0.0062172,
+    "model": "google/gemini-4-argon",
+    "status": "settled"
+  },
+  "12cf8f2a5a50": {
+    "charge": 0.005258,
+    "model": "openai/gpt-6.1-sol",
+    "status": "settled"
+  },
+  "131df671c174": {
+    "charge": 0.000423,
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "status": "settled"
+  },
+  "1391116a6f5d": {
+    "charge": 0.0047916,
+    "model": "google/gemini-4-argon",
+    "status": "settled"
+  },
+  "13b9081204cb": {
+    "charge": 0.00116,
+    "model": "moonshotai/kimi-k3.1-pro",
+    "status": "settled"
+  },
+  "140355f0818d": {
+    "charge": 0.000245064,
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "status": "settled"
+  },
+  "143836f4dac2": {
+    "charge": 0.00020016,
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "status": "settled"
+  },
+  "14577227b84d": {
+    "charge": 0.0039024,
+    "model": "google/gemini-4-argon",
+    "status": "settled"
+  },
+  "146b88d5de71": {
+    "charge": 0.001708,
+    "model": "moonshotai/kimi-k3.1-pro",
+    "status": "settled"
+  },
+  "146de8e019e7": {
+    "charge": 0.00952,
+    "model": "anthropic/claude-opus-5.5",
+    "status": "settled"
+  },
+  "14bd7376ce6b": {
+    "charge": 0.004342,
+    "model": "openai/gpt-6.1-sol",
+    "status": "settled"
+  },
+  "14c8b963a241": {
+    "charge": 0.0047556,
+    "model": "google/gemini-4-argon",
+    "status": "settled"
+  },
+  "14ea0d807f96": {
+    "charge": 0.0036288,
+    "model": "google/gemini-4-argon",
+    "status": "settled"
+  },
+  "14f759c01d52": {
+    "charge": 0.0036432,
+    "model": "google/gemini-4-argon",
+    "status": "settled"
+  },
+  "150be8a30b99": {
+    "charge": 0.003312,
+    "model": "google/gemini-4-argon",
+    "status": "settled"
+  },
+  "15414f9b6113": {
+    "charge": 0.012556,
+    "model": "anthropic/claude-opus-5.5",
+    "status": "settled"
+  },
+  "15667cdebf44": {
+    "charge": 0.0,
+    "model": "qwen/qwen3.8-flash",
+    "status": "settled"
+  },
+  "1569f40a8856": {
+    "charge": 0.003352,
+    "model": "moonshotai/kimi-k3.1-pro",
+    "status": "settled"
+  },
+  "15dc44a9a739": {
+    "charge": 0.003812,
+    "model": "anthropic/claude-opus-5.5",
+    "status": "settled"
+  },
+  "15f7870c2d61": {
+    "charge": 0.0041436,
+    "model": "google/gemini-4-argon",
+    "status": "settled"
+  },
+  "16c2677f2fe9": {
+    "charge": 0.001696,
+    "model": "moonshotai/kimi-k3.1-pro",
+    "status": "settled"
+  },
+  "16e4ed235c19": {
+    "charge": 0.0001761,
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "status": "settled"
+  },
+  "16e90a742d0e": {
+    "charge": 0.000240132,
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "status": "settled"
+  },
+  "16f7823e7e2d": {
+    "charge": 0.0069516,
+    "model": "google/gemini-4-argon",
+    "status": "settled"
+  },
+  "177d06bfc9db": {
+    "charge": 0.009276,
+    "model": "anthropic/claude-opus-5.5",
+    "status": "settled"
+  },
+  "182f7c112d3b": {
+    "charge": 0.001808,
+    "model": "moonshotai/kimi-k3.1-pro",
+    "status": "settled"
+  },
+  "1834ac498790": {
+    "charge": 0.00358,
+    "model": "openai/gpt-6.1-sol",
+    "status": "settled"
+  },
+  "18ba586d7cbe": {
+    "charge": 0.0001957,
+    "model": "z-ai/glm-5.3-flash",
+    "status": "settled"
+  },
+  "194cdf9a3fc3": {
+    "charge": 0.0004032,
+    "model": "z-ai/glm-5.3-flash",
+    "status": "settled"
+  },
+  "1953402a480a": {
+    "charge": 0.009544,
+    "model": "anthropic/claude-opus-5.5",
+    "status": "settled"
+  },
+  "195a8c65e866": {
+    "charge": 0.0001767,
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "status": "settled"
+  },
+  "1a924c7852d4": {
+    "charge": 0.0002472,
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "status": "settled"
+  },
+  "1ab3cf24aad2": {
+    "charge": 0.003172,
+    "model": "openai/gpt-6.1-sol",
+    "status": "settled"
+  },
+  "1b399b9a377a": {
+    "charge": 0.003244,
+    "model": "openai/gpt-6.1-sol",
+    "status": "settled"
+  },
+  "1cecfb59babd": {
+    "charge": 0.00414,
+    "model": "google/gemini-4-argon",
+    "status": "settled"
+  },
+  "1d1c883da251": {
+    "charge": 0.0002487,
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "status": "settled"
+  },
+  "1d251d2f89df": {
+    "charge": 0.0023148,
+    "model": "google/gemini-4-argon",
+    "status": "settled"
+  },
+  "1d8ad11f003c": {
+    "charge": 0.003154,
+    "model": "openai/gpt-6.1-sol",
+    "status": "settled"
+  },
+  "1dd305e5ea37": {
+    "charge": 0.0012272,
+    "model": "moonshotai/kimi-k3.1-pro",
+    "status": "settled"
+  },
+  "1e13a37348db": {
+    "charge": 0.0036252,
+    "model": "google/gemini-4-argon",
+    "status": "settled"
+  },
+  "1e1733f25a7a": {
+    "charge": 0.018048,
+    "model": "anthropic/claude-opus-5.5",
+    "status": "settled"
+  },
+  "1e66590807d2": {
+    "charge": 0.0029592,
+    "model": "google/gemini-4-argon",
+    "status": "settled"
+  },
+  "1eadb28adfc3": {
+    "charge": 0.003258,
+    "model": "moonshotai/kimi-k3.1-pro",
+    "status": "settled"
+  },
+  "1eb392135148": {
+    "charge": 0.007362,
+    "model": "google/gemini-4-argon",
+    "status": "settled"
+  },
+  "1fdcf73a8f12": {
+    "charge": 0.0012472,
+    "model": "moonshotai/kimi-k3.1-pro",
+    "status": "settled"
+  },
+  "202fb9d289cc": {
+    "charge": 0.0,
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "status": "settled"
+  },
+  "208b60c85e72": {
+    "charge": 0.0045036,
+    "model": "google/gemini-4-argon",
+    "status": "settled"
+  },
+  "208b9079c11d": {
+    "charge": 0.00026335,
+    "model": "z-ai/glm-5.3-flash",
+    "status": "settled"
+  },
+  "215a6d5af876": {
+    "charge": 0.001806,
+    "model": "moonshotai/kimi-k3.1-pro",
+    "status": "settled"
+  },
+  "22075b5adefe": {
+    "charge": 0.00754,
+    "model": "anthropic/claude-opus-5.5",
+    "status": "settled"
+  },
+  "22111176452f": {
+    "charge": 0.00848,
+    "model": "anthropic/claude-opus-5.5",
+    "status": "settled"
+  },
+  "22deba21549b": {
+    "charge": 0.01678,
+    "model": "anthropic/claude-opus-5.5",
+    "status": "settled"
+  },
+  "22ea43a8ea13": {
+    "charge": 0.0002552,
+    "model": "z-ai/glm-5.3-flash",
+    "status": "settled"
+  },
+  "231266cd4f24": {
+    "charge": 0.000248004,
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "status": "settled"
+  },
+  "234d46c3798e": {
+    "charge": 0.003258,
+    "model": "moonshotai/kimi-k3.1-pro",
+    "status": "settled"
+  },
+  "237cda1a74b4": {
+    "charge": 0.002032,
+    "model": "moonshotai/kimi-k3.1-pro",
+    "status": "settled"
+  },
+  "2420cc175cf0": {
+    "charge": 0.0036396,
+    "model": "google/gemini-4-argon",
+    "status": "settled"
+  },
+  "24303516d60a": {
+    "charge": 0.001706,
+    "model": "moonshotai/kimi-k3.1-pro",
+    "status": "settled"
+  },
+  "247575a4e555": {
+    "charge": 0.0003073,
+    "model": "z-ai/glm-5.3-flash",
+    "status": "settled"
+  },
+  "24794ea4cd18": {
+    "charge": 0.0002124,
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "status": "settled"
+  },
+  "24d4de99bb6d": {
+    "charge": 0.0001935,
+    "model": "z-ai/glm-5.3-flash",
+    "status": "settled"
+  },
+  "255513800eee": {
+    "charge": 0.00027015,
+    "model": "z-ai/glm-5.3-flash",
+    "status": "settled"
+  },
+  "25c5c22001be": {
+    "charge": 0.0018,
+    "model": "moonshotai/kimi-k3.1-pro",
+    "status": "settled"
+  },
+  "25e0d5f830df": {
+    "charge": 0.00304,
+    "model": "openai/gpt-6.1-sol",
+    "status": "settled"
+  },
+  "25ee9965d4e5": {
+    "charge": 0.017432,
+    "model": "anthropic/claude-opus-5.5",
+    "status": "settled"
+  },
+  "2644bd23d79b": {
+    "charge": 0.0038808,
+    "model": "google/gemini-4-argon",
+    "status": "settled"
+  },
+  "268894477305": {
+    "charge": 0.002796,
+    "model": "moonshotai/kimi-k3.1-pro",
+    "status": "settled"
+  },
+  "271193084257": {
+    "charge": 0.0029628,
+    "model": "google/gemini-4-argon",
+    "status": "settled"
+  },
+  "272ec91188dd": {
+    "charge": 0.0023364,
+    "model": "google/gemini-4-argon",
+    "status": "settled"
+  },
+  "274bc2567227": {
+    "charge": 0.0038772,
+    "model": "google/gemini-4-argon",
+    "status": "settled"
+  },
+  "280211f06364": {
+    "charge": 0.003878,
+    "model": "openai/gpt-6.1-sol",
+    "status": "settled"
+  },
+  "286e8ec50c09": {
+    "charge": 0.003138,
+    "model": "moonshotai/kimi-k3.1-pro",
+    "status": "settled"
+  },
+  "291dfb581353": {
+    "charge": 0.000246,
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "status": "settled"
+  },
+  "29454082149f": {
+    "charge": 0.004236,
+    "model": "openai/gpt-6.1-sol",
+    "status": "settled"
+  },
+  "29d62ac872c9": {
+    "charge": 0.00021,
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "status": "settled"
+  },
+  "2a252c4fa580": {
+    "charge": 0.003322,
+    "model": "openai/gpt-6.1-sol",
+    "status": "settled"
+  },
+  "2a6d831009a2": {
+    "charge": 0.001166,
+    "model": "moonshotai/kimi-k3.1-pro",
+    "status": "settled"
+  },
+  "2aba2f713f24": {
+    "charge": 0.002672,
+    "model": "openai/gpt-6.1-sol",
+    "status": "settled"
+  },
+  "2b9f22d419aa": {
+    "charge": 0.0001776,
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "status": "settled"
+  },
+  "2badac5f6b11": {
+    "charge": 0.015588,
+    "model": "anthropic/claude-opus-5.5",
+    "status": "settled"
+  },
+  "2bc25f22b2e3": {
+    "charge": 0.003106,
+    "model": "openai/gpt-6.1-sol",
+    "status": "settled"
+  },
+  "2bd1776398a8": {
+    "charge": 0.0038772,
+    "model": "google/gemini-4-argon",
+    "status": "settled"
+  },
+  "2bf65cd948f2": {
+    "charge": 0.0001813,
+    "model": "z-ai/glm-5.3-flash",
+    "status": "settled"
+  },
+  "2c25a7e38010": {
+    "charge": 0.008964,
+    "model": "anthropic/claude-opus-5.5",
+    "status": "settled"
+  },
+  "2c2dd3dde1f7": {
+    "charge": 0.005752,
+    "model": "anthropic/claude-opus-5.5",
+    "status": "settled"
+  },
+  "2c5f67aba836": {
+    "charge": 0.0036432,
+    "model": "google/gemini-4-argon",
+    "status": "settled"
+  },
+  "2c73f4af4b8c": {
+    "charge": 0.0002205,
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "status": "settled"
+  },
+  "2c7887189a77": {
+    "charge": 0.0001393,
+    "model": "z-ai/glm-5.3-flash",
+    "status": "settled"
+  },
+  "2d118c7b3c07": {
+    "charge": 0.0018744,
+    "model": "moonshotai/kimi-k3.1-pro",
+    "status": "settled"
+  },
+  "2dcd0496d4b7": {
+    "charge": 0.0039024,
+    "model": "google/gemini-4-argon",
+    "status": "settled"
+  },
+  "2e7a5ce9e077": {
+    "charge": 0.0002222,
+    "model": "z-ai/glm-5.3-flash",
+    "status": "settled"
+  },
+  "2eb816a76e52": {
+    "charge": 0.0004626,
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "status": "settled"
+  },
+  "2ee922c64bd1": {
+    "charge": 0.0004626,
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "status": "settled"
+  },
+  "2f1a114a7f62": {
+    "charge": 0.000476,
+    "model": "z-ai/glm-5.3-flash",
+    "status": "settled"
+  },
+  "2f55fae8adbf": {
+    "charge": 0.0002598,
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "status": "settled"
+  },
+  "2f6a63fea1bd": {
+    "charge": 0.015604,
+    "model": "anthropic/claude-opus-5.5",
+    "status": "settled"
+  },
+  "2fc5c23b3351": {
+    "charge": 0.0002604,
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "status": "settled"
+  },
+  "3105a0cb8f9d": {
+    "charge": 0.0047772,
+    "model": "google/gemini-4-argon",
+    "status": "settled"
+  },
+  "319c7602d0a9": {
+    "charge": 0.001434,
+    "model": "moonshotai/kimi-k3.1-pro",
+    "status": "settled"
+  },
+  "31a4776ee2ab": {
+    "charge": 0.0012332,
+    "model": "moonshotai/kimi-k3.1-pro",
+    "status": "settled"
+  },
+  "31daf9ea2e26": {
+    "charge": 0.011036,
+    "model": "anthropic/claude-opus-5.5",
+    "status": "settled"
+  },
+  "31e639e2d760": {
+    "charge": 0.017628,
+    "model": "anthropic/claude-opus-5.5",
+    "status": "settled"
+  },
+  "320e3da518e1": {
+    "charge": 0.0023148,
+    "model": "google/gemini-4-argon",
+    "status": "settled"
+  },
+  "327ef34f8ebf": {
+    "charge": 0.0012352,
+    "model": "moonshotai/kimi-k3.1-pro",
+    "status": "settled"
+  },
+  "32d849342fd0": {
+    "charge": 0.003624,
+    "model": "openai/gpt-6.1-sol",
+    "status": "settled"
+  },
+  "32dae3ad5b86": {
+    "charge": 0.00738,
+    "model": "google/gemini-4-argon",
+    "status": "settled"
+  },
+  "33503de4adef": {
+    "charge": 0.0002109,
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "status": "settled"
+  },
+  "33940b89b29d": {
+    "charge": 0.000207096,
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "status": "settled"
+  },
+  "33951af8f1ac": {
+    "charge": 0.00344,
+    "model": "openai/gpt-6.1-sol",
+    "status": "settled"
+  },
+  "343f2ff5e170": {
+    "charge": 0.005464,
+    "model": "openai/gpt-6.1-sol",
+    "status": "settled"
+  },
+  "34fe587fadce": {
+    "charge": 0.00284,
+    "model": "openai/gpt-6.1-sol",
+    "status": "settled"
+  },
+  "3525bf6871a5": {
+    "charge": 0.003238,
+    "model": "openai/gpt-6.1-sol",
+    "status": "settled"
+  },
+  "357f8868fdec": {
+    "charge": 0.001422,
+    "model": "moonshotai/kimi-k3.1-pro",
+    "status": "settled"
+  },
+  "35c79228e5a2": {
+    "charge": 0.0036288,
+    "model": "google/gemini-4-argon",
+    "status": "settled"
+  },
+  "3610385943a8": {
+    "charge": 0.0012352,
+    "model": "moonshotai/kimi-k3.1-pro",
+    "status": "settled"
+  },
+  "37af395d2a04": {
+    "charge": 0.00318,
+    "model": "openai/gpt-6.1-sol",
+    "status": "settled"
+  },
+  "387246b49bfc": {
+    "charge": 0.012468,
+    "model": "anthropic/claude-opus-5.5",
+    "status": "settled"
+  },
+  "38df98de24f8": {
+    "charge": 0.006116,
+    "model": "openai/gpt-6.1-sol",
+    "status": "settled"
+  },
+  "393677439678": {
+    "charge": 0.0002931,
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "status": "settled"
+  },
+  "399d7f8cbc85": {
+    "charge": 0.017532,
+    "model": "anthropic/claude-opus-5.5",
+    "status": "settled"
+  },
+  "3aa8426603b0": {
+    "charge": 0.003272,
+    "model": "openai/gpt-6.1-sol",
+    "status": "settled"
+  },
+  "3ab542a9b0d1": {
+    "charge": 0.0023364,
+    "model": "google/gemini-4-argon",
+    "status": "settled"
+  },
+  "3b1261582ab7": {
+    "charge": 0.006834,
+    "model": "openai/gpt-6.1-sol",
+    "status": "settled"
+  },
+  "3b62b05d9295": {
+    "charge": 0.003906,
+    "model": "google/gemini-4-argon",
+    "status": "settled"
+  },
+  "3b8f9775533a": {
+    "charge": 0.003308,
+    "model": "openai/gpt-6.1-sol",
+    "status": "settled"
+  },
+  "3badcc5b6f23": {
+    "charge": 0.01626,
+    "model": "anthropic/claude-opus-5.5",
+    "status": "settled"
+  },
+  "3bd962b6282b": {
+    "charge": 0.0017132,
+    "model": "moonshotai/kimi-k3.1-pro",
+    "status": "settled"
+  },
+  "3c0b0d340c0c": {
+    "charge": 0.0003231,
+    "model": "z-ai/glm-5.3-flash",
+    "status": "settled"
+  },
+  "3c503c543045": {
+    "charge": 0.000241032,
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "status": "settled"
+  },
+  "3c5bbf994313": {
+    "charge": 0.002904,
+    "model": "openai/gpt-6.1-sol",
+    "status": "settled"
+  },
+  "3d38ecea4ff9": {
+    "charge": 0.00030775,
+    "model": "z-ai/glm-5.3-flash",
+    "status": "settled"
+  },
+  "3d3b5372dfb5": {
+    "charge": 0.0001758,
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "status": "settled"
+  },
+  "3d5896a20a6c": {
+    "charge": 0.00041802,
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "status": "settled"
+  },
+  "3dc04b1d0350": {
+    "charge": 0.001696,
+    "model": "moonshotai/kimi-k3.1-pro",
+    "status": "settled"
+  },
+  "3dc0534b2d72": {
+    "charge": 0.002796,
+    "model": "moonshotai/kimi-k3.1-pro",
+    "status": "settled"
+  },
+  "3dd471c961cb": {
+    "charge": 0.0001904,
+    "model": "z-ai/glm-5.3-flash",
+    "status": "settled"
+  },
+  "3e744027378e": {
+    "charge": 0.0023364,
+    "model": "google/gemini-4-argon",
+    "status": "settled"
+  },
+  "3e748aaf8cc6": {
+    "charge": 0.002066,
+    "model": "openai/gpt-6.1-sol",
+    "status": "settled"
+  },
+  "3ec02d7c1c45": {
+    "charge": 0.0036396,
+    "model": "google/gemini-4-argon",
+    "status": "settled"
+  },
+  "3f04ec17bc7b": {
+    "charge": 0.014432,
+    "model": "anthropic/claude-opus-5.5",
+    "status": "settled"
+  },
+  "3f5d075e4e44": {
+    "charge": 0.00374,
+    "model": "openai/gpt-6.1-sol",
+    "status": "settled"
+  },
+  "3fad016bcc65": {
+    "charge": 0.00294,
+    "model": "openai/gpt-6.1-sol",
+    "status": "settled"
+  },
+  "3fed73ff6947": {
+    "charge": 0.0001782,
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "status": "settled"
+  },
+  "40cbdb7e1e39": {
+    "charge": 0.003878,
+    "model": "openai/gpt-6.1-sol",
+    "status": "settled"
+  },
+  "41539771d58d": {
+    "charge": 0.002898,
+    "model": "moonshotai/kimi-k3.1-pro",
+    "status": "settled"
+  },
+  "41c64754b463": {
+    "charge": 0.00033385,
+    "model": "z-ai/glm-5.3-flash",
+    "status": "settled"
+  },
+  "41dfdba58033": {
+    "charge": 6.7656e-05,
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "status": "settled"
+  },
+  "41eff63b06ea": {
+    "charge": 0.006886,
+    "model": "openai/gpt-6.1-sol",
+    "status": "settled"
+  },
+  "42544d3f406f": {
+    "charge": 0.000162,
+    "model": "z-ai/glm-5.3-flash",
+    "status": "settled"
+  },
+  "4295e0dfd2aa": {
+    "charge": 0.00022,
+    "model": "z-ai/glm-5.3-flash",
+    "status": "settled"
+  },
+  "42a7bc8ce041": {
+    "charge": 0.004236,
+    "model": "openai/gpt-6.1-sol",
+    "status": "settled"
+  },
+  "42ad53fe3a05": {
+    "charge": 0.0001758,
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "status": "settled"
+  },
+  "42b23234a27b": {
+    "charge": 0.003256,
+    "model": "moonshotai/kimi-k3.1-pro",
+    "status": "settled"
+  },
+  "42bcb3a80544": {
+    "charge": 0.004696,
+    "model": "anthropic/claude-opus-5.5",
+    "status": "settled"
+  },
+  "42c26c6b4175": {
+    "charge": 0.0001764,
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "status": "settled"
+  },
+  "4324e70d6ab1": {
+    "charge": 0.00414,
+    "model": "google/gemini-4-argon",
+    "status": "settled"
+  },
+  "432dc82b9b53": {
+    "charge": 0.0028,
+    "model": "openai/gpt-6.1-sol",
+    "status": "settled"
+  },
+  "4332dbc1c328": {
+    "charge": 0.00698817,
+    "model": "deepseek/deepseek-v4.1-flash",
+    "status": "settled"
+  },
+  "438f156724a0": {
+    "charge": 0.00296,
+    "model": "openai/gpt-6.1-sol",
+    "status": "settled"
+  },
+  "4457bcf460bf": {
+    "charge": 0.0036252,
+    "model": "google/gemini-4-argon",
+    "status": "settled"
+  },
+  "4476e5993f40": {
+    "charge": 0.00505,
+    "model": "openai/gpt-6.1-sol",
+    "status": "settled"
+  },
+  "4479c819de09": {
+    "charge": 0.003354,
+    "model": "moonshotai/kimi-k3.1-pro",
+    "status": "settled"
+  },
+  "44a0e055216d": {
+    "charge": 0.003906,
+    "model": "google/gemini-4-argon",
+    "status": "settled"
+  },
+  "44ada8fe7af4": {
+    "charge": 0.0002787,
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "status": "settled"
+  },
+  "44ce79638521": {
+    "charge": 0.0004323,
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "status": "settled"
+  },
+  "44db227b09cb": {
+    "charge": 0.014484,
+    "model": "anthropic/claude-opus-5.5",
+    "status": "settled"
+  },
+  "47755da8f40e": {
+    "charge": 0.00276,
+    "model": "openai/gpt-6.1-sol",
+    "status": "settled"
+  },
+  "477b967385b2": {
+    "charge": 0.00536,
+    "model": "openai/gpt-6.1-sol",
+    "status": "settled"
+  },
+  "480ed64629aa": {
+    "charge": 0.0012352,
+    "model": "moonshotai/kimi-k3.1-pro",
+    "status": "settled"
+  },
+  "4828d288974c": {
+    "charge": 0.0023184,
+    "model": "google/gemini-4-argon",
+    "status": "settled"
+  },
+  "48a90977ac37": {
+    "charge": 0.01666,
+    "model": "anthropic/claude-opus-5.5",
+    "status": "settled"
+  },
+  "48c0b5532e0c": {
+    "charge": 0.003906,
+    "model": "google/gemini-4-argon",
+    "status": "settled"
+  },
+  "4941172b3911": {
+    "charge": 0.0002122,
+    "model": "z-ai/glm-5.3-flash",
+    "status": "settled"
+  },
+  "49c03c20f603": {
+    "charge": 0.01517355,
+    "model": "z-ai/glm-5.3-flash",
+    "status": "settled"
+  },
+  "49cc81bb998b": {
+    "charge": 0.003102,
+    "model": "openai/gpt-6.1-sol",
+    "status": "settled"
+  },
+  "4a1849667c02": {
+    "charge": 0.001432,
+    "model": "moonshotai/kimi-k3.1-pro",
+    "status": "settled"
+  },
+  "4a71eea8e514": {
+    "charge": 0.000179436,
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "status": "settled"
+  },
+  "4a7cb9b7d71d": {
+    "charge": 0.0001955,
+    "model": "z-ai/glm-5.3-flash",
+    "status": "settled"
+  },
+  "4adf25752fa5": {
+    "charge": 0.0068832,
+    "model": "google/gemini-4-argon",
+    "status": "settled"
+  },
+  "4b504cb8bdcf": {
+    "charge": 0.0023328,
+    "model": "google/gemini-4-argon",
+    "status": "settled"
+  },
+  "4b62aeaf3046": {
+    "charge": 0.00327,
+    "model": "openai/gpt-6.1-sol",
+    "status": "settled"
+  },
+  "4ba37eac6e29": {
+    "charge": 0.003392,
+    "model": "openai/gpt-6.1-sol",
+    "status": "settled"
+  },
+  "4bd409bf349e": {
+    "charge": 0.0002604,
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "status": "settled"
+  },
+  "4cdc62601ed2": {
+    "charge": 0.0023364,
+    "model": "google/gemini-4-argon",
+    "status": "settled"
+  },
+  "4d1130ca8518": {
+    "charge": 0.002818,
+    "model": "openai/gpt-6.1-sol",
+    "status": "settled"
+  },
+  "4d1ac0308406": {
+    "charge": 0.015624,
+    "model": "anthropic/claude-opus-5.5",
+    "status": "settled"
+  },
+  "4d2bdc564b29": {
+    "charge": 0.000179736,
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "status": "settled"
+  },
+  "4dbc5eb17994": {
+    "charge": 0.01138,
+    "model": "anthropic/claude-opus-5.5",
+    "status": "settled"
+  },
+  "4e7eeb2ea352": {
+    "charge": 0.0023508,
+    "model": "google/gemini-4-argon",
+    "status": "settled"
+  },
+  "4eb97c436e80": {
+    "charge": 0.0013452,
+    "model": "moonshotai/kimi-k3.1-pro",
+    "status": "settled"
+  },
+  "4ee56d4a8a28": {
+    "charge": 0.0001515,
+    "model": "z-ai/glm-5.3-flash",
+    "status": "settled"
+  },
+  "4eee7310dd15": {
+    "charge": 0.00021,
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "status": "settled"
+  },
+  "4ef7c0a75cd7": {
+    "charge": 0.0015,
+    "model": "moonshotai/kimi-k3.1-pro",
+    "status": "settled"
+  },
+  "4f7d6a077e2c": {
+    "charge": 0.0,
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": "settled"
+  },
+  "4f85697ef238": {
+    "charge": 0.0015912,
+    "model": "moonshotai/kimi-k3.1-pro",
+    "status": "settled"
+  },
+  "4fe6cd6d7ae1": {
+    "charge": 0.004514,
+    "model": "openai/gpt-6.1-sol",
+    "status": "settled"
+  },
+  "4fee8c5c0bb7": {
+    "charge": 0.0036396,
+    "model": "google/gemini-4-argon",
+    "status": "settled"
+  },
+  "500a973c9260": {
+    "charge": 0.00021475,
+    "model": "z-ai/glm-5.3-flash",
+    "status": "settled"
+  },
+  "500e08d8c925": {
+    "charge": 0.017816,
+    "model": "anthropic/claude-opus-5.5",
+    "status": "settled"
+  },
+  "505287498243": {
+    "charge": 0.001984,
+    "model": "moonshotai/kimi-k3.1-pro",
+    "status": "settled"
+  },
+  "5076c9870e92": {
+    "charge": 0.00291,
+    "model": "openai/gpt-6.1-sol",
+    "status": "settled"
+  },
+  "508930944a14": {
+    "charge": 0.0085,
+    "model": "anthropic/claude-opus-5.5",
+    "status": "settled"
+  },
+  "50c00b24f570": {
+    "charge": 0.015336,
+    "model": "anthropic/claude-opus-5.5",
+    "status": "settled"
+  },
+  "50c9b81f0feb": {
+    "charge": 0.00026505,
+    "model": "z-ai/glm-5.3-flash",
+    "status": "settled"
+  },
+  "5118bd118820": {
+    "charge": 0.0029592,
+    "model": "google/gemini-4-argon",
+    "status": "settled"
+  },
+  "514e0987e0f6": {
+    "charge": 0.0007052,
+    "model": "moonshotai/kimi-k3.1-pro",
+    "status": "settled"
+  },
+  "5154a3492069": {
+    "charge": 0.0001761,
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "status": "settled"
+  },
+  "515a324fd02e": {
+    "charge": 0.010452,
+    "model": "anthropic/claude-opus-5.5",
+    "status": "settled"
+  },
+  "51d1f1c0f9cf": {
+    "charge": 0.014044,
+    "model": "anthropic/claude-opus-5.5",
+    "status": "settled"
+  },
+  "5249f60b4919": {
+    "charge": 0.007668,
+    "model": "google/gemini-4-argon",
+    "status": "settled"
+  },
+  "524e681dcd4e": {
+    "charge": 0.0047592,
+    "model": "google/gemini-4-argon",
+    "status": "settled"
+  },
+  "52b71f0230cf": {
+    "charge": 0.0002121,
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "status": "settled"
+  },
+  "532f765c9b09": {
+    "charge": 0.004128,
+    "model": "openai/gpt-6.1-sol",
+    "status": "settled"
+  },
+  "536d89a0db79": {
+    "charge": 0.0,
+    "model": "z-ai/glm-5.3-flash",
+    "status": "settled"
+  },
+  "541381eced3a": {
+    "charge": 0.0007052,
+    "model": "moonshotai/kimi-k3.1-pro",
+    "status": "settled"
+  },
+  "54347fd89605": {
+    "charge": 0.0036288,
+    "model": "google/gemini-4-argon",
+    "status": "settled"
+  },
+  "544e76e66085": {
+    "charge": 0.002862,
+    "model": "openai/gpt-6.1-sol",
+    "status": "settled"
+  },
+  "54db74480584": {
+    "charge": 0.0009712,
+    "model": "moonshotai/kimi-k3.1-pro",
+    "status": "settled"
+  },
+  "5515bf1e2bdb": {
+    "charge": 0.012484,
+    "model": "anthropic/claude-opus-5.5",
+    "status": "settled"
+  },
+  "5602a064a76e": {
+    "charge": 0.018572,
+    "model": "anthropic/claude-opus-5.5",
+    "status": "settled"
+  },
+  "566cb764eee4": {
+    "charge": 0.0002582,
+    "model": "z-ai/glm-5.3-flash",
+    "status": "settled"
+  },
+  "56a2a34786f6": {
+    "charge": 0.0002736,
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "status": "settled"
+  },
+  "571ebc98360c": {
+    "charge": 0.0023184,
+    "model": "google/gemini-4-argon",
+    "status": "settled"
+  },
+  "572b14c5a4dd": {
+    "charge": 0.002034,
+    "model": "moonshotai/kimi-k3.1-pro",
+    "status": "settled"
+  },
+  "5740aa8cf565": {
+    "charge": 0.005594,
+    "model": "openai/gpt-6.1-sol",
+    "status": "settled"
+  },
+  "57f2448df255": {
+    "charge": 0.0001782,
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "status": "settled"
+  },
+  "57fbd83437a4": {
+    "charge": 0.001158,
+    "model": "moonshotai/kimi-k3.1-pro",
+    "status": "settled"
+  },
+  "58647351c557": {
+    "charge": 0.020024,
+    "model": "anthropic/claude-opus-5.5",
+    "status": "settled"
+  },
+  "58c7ccb7dedb": {
+    "charge": 0.003086,
+    "model": "openai/gpt-6.1-sol",
+    "status": "settled"
+  },
+  "58d9df95e222": {
+    "charge": 0.013848,
+    "model": "anthropic/claude-opus-5.5",
+    "status": "settled"
+  },
+  "58fb11077724": {
+    "charge": 0.0001971,
+    "model": "z-ai/glm-5.3-flash",
+    "status": "settled"
+  },
+  "591fbadb1e5b": {
+    "charge": 0.00278,
+    "model": "openai/gpt-6.1-sol",
+    "status": "settled"
+  },
+  "597b212b53af": {
+    "charge": 0.0007072,
+    "model": "moonshotai/kimi-k3.1-pro",
+    "status": "settled"
+  },
+  "599faa854676": {
+    "charge": 0.0009632,
+    "model": "moonshotai/kimi-k3.1-pro",
+    "status": "settled"
+  },
+  "5a15fe0a84ac": {
+    "charge": 0.005756,
+    "model": "anthropic/claude-opus-5.5",
+    "status": "settled"
+  },
+  "5a370cdf4bba": {
+    "charge": 0.019408,
+    "model": "anthropic/claude-opus-5.5",
+    "status": "settled"
+  },
+  "5a486fad831e": {
+    "charge": 0.002288,
+    "model": "openai/gpt-6.1-sol",
+    "status": "settled"
+  },
+  "5a614371fa90": {
+    "charge": 0.005156,
+    "model": "anthropic/claude-opus-5.5",
+    "status": "settled"
+  },
+  "5aa15c4d3b41": {
+    "charge": 0.0029808,
+    "model": "google/gemini-4-argon",
+    "status": "settled"
+  },
+  "5ad1057dd847": {
+    "charge": 0.0038808,
+    "model": "google/gemini-4-argon",
+    "status": "settled"
+  },
+  "5afdda991e47": {
+    "charge": 0.003042,
+    "model": "openai/gpt-6.1-sol",
+    "status": "settled"
+  },
+  "5b0bda3f977e": {
+    "charge": 0.020928,
+    "model": "anthropic/claude-opus-5.5",
+    "status": "settled"
+  },
+  "5b2fdd427177": {
+    "charge": 0.0029808,
+    "model": "google/gemini-4-argon",
+    "status": "settled"
+  },
+  "5bc6508de7be": {
+    "charge": 0.001696,
+    "model": "moonshotai/kimi-k3.1-pro",
+    "status": "settled"
+  },
+  "5be9cab97481": {
+    "charge": 0.001952,
+    "model": "moonshotai/kimi-k3.1-pro",
+    "status": "settled"
+  },
+  "5bf2abbc3395": {
+    "charge": 0.0009692,
+    "model": "moonshotai/kimi-k3.1-pro",
+    "status": "settled"
+  },
+  "5c2d7da2e794": {
+    "charge": 0.003444,
+    "model": "openai/gpt-6.1-sol",
+    "status": "settled"
+  },
+  "5cb7d244c119": {
+    "charge": 0.0003593,
+    "model": "z-ai/glm-5.3-flash",
+    "status": "settled"
+  },
+  "5cd15fd2bdfc": {
+    "charge": 0.003068,
+    "model": "openai/gpt-6.1-sol",
+    "status": "settled"
+  },
+  "5d4182b9f141": {
+    "charge": 0.018792,
+    "model": "anthropic/claude-opus-5.5",
+    "status": "settled"
+  },
+  "5da1ad795e80": {
+    "charge": 0.004474,
+    "model": "openai/gpt-6.1-sol",
+    "status": "settled"
+  },
+  "5e01b1c8737f": {
+    "charge": 0.00168,
+    "model": "moonshotai/kimi-k3.1-pro",
+    "status": "settled"
+  },
+  "5e21c2c13b06": {
+    "charge": 0.00699195,
+    "model": "deepseek/deepseek-v4.1-flash",
+    "status": "settled"
+  },
+  "5e8302809b46": {
+    "charge": 0.0038772,
+    "model": "google/gemini-4-argon",
+    "status": "settled"
+  },
+  "5e9c55e708a8": {
+    "charge": 0.005338,
+    "model": "openai/gpt-6.1-sol",
+    "status": "settled"
+  },
+  "5eafb1be87a4": {
+    "charge": 0.004796,
+    "model": "anthropic/claude-opus-5.5",
+    "status": "settled"
+  },
+  "5ec78885eecf": {
+    "charge": 0.018832,
+    "model": "anthropic/claude-opus-5.5",
+    "status": "settled"
+  },
+  "5ef8dce3eaa4": {
+    "charge": 0.001166,
+    "model": "moonshotai/kimi-k3.1-pro",
+    "status": "settled"
+  },
+  "5fc56622b77a": {
+    "charge": 0.0029808,
+    "model": "google/gemini-4-argon",
+    "status": "settled"
+  },
+  "600518e7bbfa": {
+    "charge": 0.002398,
+    "model": "openai/gpt-6.1-sol",
+    "status": "settled"
+  },
+  "607f4ace018d": {
+    "charge": 0.001168,
+    "model": "moonshotai/kimi-k3.1-pro",
+    "status": "settled"
+  },
+  "60ab25fdfb35": {
+    "charge": 0.004468,
+    "model": "anthropic/claude-opus-5.5",
+    "status": "settled"
+  },
+  "60bbbf6e281b": {
+    "charge": 0.00178,
+    "model": "moonshotai/kimi-k3.1-pro",
+    "status": "settled"
+  },
+  "60d76699b47b": {
+    "charge": 0.0062172,
+    "model": "google/gemini-4-argon",
+    "status": "settled"
+  },
+  "60eaa133f4f6": {
+    "charge": 0.008724,
+    "model": "anthropic/claude-opus-5.5",
+    "status": "settled"
+  },
+  "6163a6c6cbdd": {
+    "charge": 0.0007072,
+    "model": "moonshotai/kimi-k3.1-pro",
+    "status": "settled"
+  },
+  "61953bb128b1": {
+    "charge": 0.0001758,
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "status": "settled"
+  },
+  "61b814b7a834": {
+    "charge": 0.0029628,
+    "model": "google/gemini-4-argon",
+    "status": "settled"
+  },
+  "61faeea04f89": {
+    "charge": 0.0002282,
+    "model": "z-ai/glm-5.3-flash",
+    "status": "settled"
+  },
+  "6253dae263fa": {
+    "charge": 0.0029592,
+    "model": "google/gemini-4-argon",
+    "status": "settled"
+  },
+  "62f80ecdd26e": {
+    "charge": 0.000103572,
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "status": "settled"
+  },
+  "6300d86eafb0": {
+    "charge": 0.00259,
+    "model": "openai/gpt-6.1-sol",
+    "status": "settled"
+  },
+  "63a056a18079": {
+    "charge": 0.00288,
+    "model": "openai/gpt-6.1-sol",
+    "status": "settled"
+  },
+  "63a20f20f209": {
+    "charge": 0.00292,
+    "model": "openai/gpt-6.1-sol",
+    "status": "settled"
+  },
+  "63e21d3ba0ff": {
+    "charge": 0.0006992,
+    "model": "moonshotai/kimi-k3.1-pro",
+    "status": "settled"
+  },
+  "640ab8556912": {
+    "charge": 0.002338,
+    "model": "openai/gpt-6.1-sol",
+    "status": "settled"
+  },
+  "650ca97fad44": {
+    "charge": 0.005752,
+    "model": "anthropic/claude-opus-5.5",
+    "status": "settled"
+  },
+  "65158ab4a482": {
+    "charge": 0.009608,
+    "model": "anthropic/claude-opus-5.5",
+    "status": "settled"
+  },
+  "6554a26b9bb8": {
+    "charge": 0.0002598,
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "status": "settled"
+  },
+  "65642d055b51": {
+    "charge": 0.0002574,
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "status": "settled"
+  },
+  "666912a31f11": {
+    "charge": 0.002804,
+    "model": "moonshotai/kimi-k3.1-pro",
+    "status": "settled"
+  },
+  "667c80bd7991": {
+    "charge": 0.0004749,
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "status": "settled"
+  },
+  "668378a0b103": {
+    "charge": 0.0069516,
+    "model": "google/gemini-4-argon",
+    "status": "settled"
+  },
+  "66ba4062a2d0": {
+    "charge": 0.003472,
+    "model": "openai/gpt-6.1-sol",
+    "status": "settled"
+  },
+  "66f2a324863c": {
+    "charge": 0.005724,
+    "model": "anthropic/claude-opus-5.5",
+    "status": "settled"
+  },
+  "6856a854d504": {
+    "charge": 0.002294,
+    "model": "openai/gpt-6.1-sol",
+    "status": "settled"
+  },
+  "68c830b8df58": {
+    "charge": 0.001488,
+    "model": "moonshotai/kimi-k3.1-pro",
+    "status": "settled"
+  },
+  "68e9e8647080": {
+    "charge": 0.003354,
+    "model": "moonshotai/kimi-k3.1-pro",
+    "status": "settled"
+  },
+  "6970b4d4bff4": {
+    "charge": 0.004648,
+    "model": "anthropic/claude-opus-5.5",
+    "status": "settled"
+  },
+  "69acaab2d62a": {
+    "charge": 0.00023665,
+    "model": "z-ai/glm-5.3-flash",
+    "status": "settled"
+  },
+  "6a0ebc13905f": {
+    "charge": 0.0007072,
+    "model": "moonshotai/kimi-k3.1-pro",
+    "status": "settled"
+  },
+  "6a745f062f6d": {
+    "charge": 0.011076,
+    "model": "anthropic/claude-opus-5.5",
+    "status": "settled"
+  },
+  "6aae55ca2b07": {
+    "charge": 0.0073656,
+    "model": "google/gemini-4-argon",
+    "status": "settled"
+  },
+  "6ad4e9540c31": {
+    "charge": 0.004828,
+    "model": "anthropic/claude-opus-5.5",
+    "status": "settled"
+  },
+  "6adf9f9aff12": {
+    "charge": 0.00234,
+    "model": "google/gemini-4-argon",
+    "status": "settled"
+  },
+  "6b37a73fe3ed": {
+    "charge": 0.0038808,
+    "model": "google/gemini-4-argon",
+    "status": "settled"
+  },
+  "6c39658f8d3d": {
+    "charge": 0.0002407,
+    "model": "z-ai/glm-5.3-flash",
+    "status": "settled"
+  },
+  "6d8494f41953": {
+    "charge": 0.003586,
+    "model": "openai/gpt-6.1-sol",
+    "status": "settled"
+  },
+  "6d9e4c406722": {
+    "charge": 0.0001782,
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "status": "settled"
+  },
+  "6e23e3bce560": {
+    "charge": 0.003888,
+    "model": "openai/gpt-6.1-sol",
+    "status": "settled"
+  },
+  "6e393f8525ca": {
+    "charge": 0.0009712,
+    "model": "moonshotai/kimi-k3.1-pro",
+    "status": "settled"
+  },
+  "6e5936f03253": {
+    "charge": 0.002688,
+    "model": "openai/gpt-6.1-sol",
+    "status": "settled"
+  },
+  "6e59529fcb8b": {
+    "charge": 0.0002124,
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "status": "settled"
+  },
+  "6e86b87f5a75": {
+    "charge": 0.014852,
+    "model": "anthropic/claude-opus-5.5",
+    "status": "settled"
+  },
+  "6f70088cc15d": {
+    "charge": 0.004556,
+    "model": "anthropic/claude-opus-5.5",
+    "status": "settled"
+  },
+  "6f88e7697054": {
+    "charge": 0.0007012,
+    "model": "moonshotai/kimi-k3.1-pro",
+    "status": "settled"
+  },
+  "6fa038bbc64e": {
+    "charge": 0.0004758,
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "status": "settled"
+  },
+  "6fc0c25de1b3": {
+    "charge": 0.001694,
+    "model": "moonshotai/kimi-k3.1-pro",
+    "status": "settled"
+  },
+  "6feb96b0be3a": {
+    "charge": 0.002746,
+    "model": "openai/gpt-6.1-sol",
+    "status": "settled"
+  },
+  "6ff98e05ce15": {
+    "charge": 0.003312,
+    "model": "google/gemini-4-argon",
+    "status": "settled"
+  },
+  "70afdab65cdc": {
+    "charge": 0.0002658,
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "status": "settled"
+  },
+  "70fdeae047e9": {
+    "charge": 0.004878,
+    "model": "google/gemini-4-argon",
+    "status": "settled"
+  },
+  "7150abc552ca": {
+    "charge": 0.0002466,
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "status": "settled"
+  },
+  "7171ba9ab40b": {
+    "charge": 0.0096,
+    "model": "anthropic/claude-opus-5.5",
+    "status": "settled"
+  },
+  "72c03136a8d7": {
+    "charge": 0.007668,
+    "model": "google/gemini-4-argon",
+    "status": "settled"
+  },
+  "72dce921a10b": {
+    "charge": 0.0004326,
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "status": "settled"
+  },
+  "73c6bfb2189e": {
+    "charge": 0.001698,
+    "model": "moonshotai/kimi-k3.1-pro",
+    "status": "settled"
+  },
+  "741a8189b0f0": {
+    "charge": 0.003052,
+    "model": "openai/gpt-6.1-sol",
+    "status": "settled"
+  },
+  "7421c088ea18": {
+    "charge": 0.0045036,
+    "model": "google/gemini-4-argon",
+    "status": "settled"
+  },
+  "74ed8dae79a3": {
+    "charge": 0.0002175,
+    "model": "z-ai/glm-5.3-flash",
+    "status": "settled"
+  },
+  "74f2f6b3697d": {
+    "charge": 0.003026,
+    "model": "moonshotai/kimi-k3.1-pro",
+    "status": "settled"
+  },
+  "753472460746": {
+    "charge": 0.00347,
+    "model": "openai/gpt-6.1-sol",
+    "status": "settled"
+  },
+  "758b2fa7d01b": {
+    "charge": 0.0013452,
+    "model": "moonshotai/kimi-k3.1-pro",
+    "status": "settled"
+  },
+  "75cdb0fddc3d": {
+    "charge": 0.00036475,
+    "model": "z-ai/glm-5.3-flash",
+    "status": "settled"
+  },
+  "7621d8006a72": {
+    "charge": 0.0002871,
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "status": "settled"
+  },
+  "765370ce143e": {
+    "charge": 0.0002118,
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "status": "settled"
+  },
+  "76b418740e09": {
+    "charge": 0.0003313,
+    "model": "z-ai/glm-5.3-flash",
+    "status": "settled"
+  },
+  "7823bcf198c2": {
+    "charge": 0.006126,
+    "model": "openai/gpt-6.1-sol",
+    "status": "settled"
+  },
+  "78479a836011": {
+    "charge": 0.0002118,
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "status": "settled"
+  },
+  "78875e468054": {
+    "charge": 0.0029628,
+    "model": "google/gemini-4-argon",
+    "status": "settled"
+  },
+  "788dec893405": {
+    "charge": 0.0013372,
+    "model": "moonshotai/kimi-k3.1-pro",
+    "status": "settled"
+  },
+  "790195802550": {
+    "charge": 0.0013972,
+    "model": "moonshotai/kimi-k3.1-pro",
+    "status": "settled"
+  },
+  "795911141db2": {
+    "charge": 0.0012352,
+    "model": "moonshotai/kimi-k3.1-pro",
+    "status": "settled"
+  },
+  "795c3b1c03b4": {
+    "charge": 0.0083385,
+    "model": "openai/gpt-6.1-sol",
+    "status": "settled"
+  },
+  "79bd081a7aec": {
+    "charge": 0.002948,
+    "model": "openai/gpt-6.1-sol",
+    "status": "settled"
+  },
+  "79c3be6c5f27": {
+    "charge": 0.004368,
+    "model": "anthropic/claude-opus-5.5",
+    "status": "settled"
+  },
+  "7abaf9abfe8d": {
+    "charge": 0.00031595,
+    "model": "z-ai/glm-5.3-flash",
+    "status": "settled"
+  },
+  "7b284f96a712": {
+    "charge": 0.0013072,
+    "model": "moonshotai/kimi-k3.1-pro",
+    "status": "settled"
+  },
+  "7bc551bf5be4": {
+    "charge": 0.00025555,
+    "model": "z-ai/glm-5.3-flash",
+    "status": "settled"
+  },
+  "7bdf74f64039": {
+    "charge": 0.000402,
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "status": "settled"
+  },
+  "7be2a4fbcab4": {
+    "charge": 0.0013472,
+    "model": "moonshotai/kimi-k3.1-pro",
+    "status": "settled"
+  },
+  "7c49ecd586eb": {
+    "charge": 0.001424,
+    "model": "moonshotai/kimi-k3.1-pro",
+    "status": "settled"
+  },
+  "7c78a96ed86b": {
+    "charge": 0.000246,
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "status": "settled"
+  },
+  "7cce1bd8adb8": {
+    "charge": 0.0009692,
+    "model": "moonshotai/kimi-k3.1-pro",
+    "status": "settled"
+  },
+  "7cd01faf9405": {
+    "charge": 0.0001565,
+    "model": "z-ai/glm-5.3-flash",
+    "status": "settled"
+  },
+  "7cea2cabca7a": {
+    "charge": 0.003312,
+    "model": "google/gemini-4-argon",
+    "status": "settled"
+  },
+  "7cef74533fa8": {
+    "charge": 0.016056,
+    "model": "anthropic/claude-opus-5.5",
+    "status": "settled"
+  },
+  "7d73b7651c93": {
+    "charge": 0.0036252,
+    "model": "google/gemini-4-argon",
+    "status": "settled"
+  },
+  "7da33ea0c6ea": {
+    "charge": 0.003596,
+    "model": "openai/gpt-6.1-sol",
+    "status": "settled"
+  },
+  "7dba381f6068": {
+    "charge": 0.0004323,
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "status": "settled"
+  },
+  "7dd6faea5cc3": {
+    "charge": 0.00010362,
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "status": "settled"
+  },
+  "7de9296f385c": {
+    "charge": 0.0002263,
+    "model": "z-ai/glm-5.3-flash",
+    "status": "settled"
+  },
+  "7e9d99f4c7a4": {
+    "charge": 0.0038772,
+    "model": "google/gemini-4-argon",
+    "status": "settled"
+  },
+  "7ecfdab86106": {
+    "charge": 0.0003928,
+    "model": "z-ai/glm-5.3-flash",
+    "status": "settled"
+  },
+  "7ee57a701196": {
+    "charge": 0.0015932,
+    "model": "moonshotai/kimi-k3.1-pro",
+    "status": "settled"
+  },
+  "7f276b4bca44": {
+    "charge": 0.000251232,
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "status": "settled"
+  },
+  "7f335a172b09": {
+    "charge": 0.003264,
+    "model": "openai/gpt-6.1-sol",
+    "status": "settled"
+  },
+  "7fc928ee5e53": {
+    "charge": 0.0039024,
+    "model": "google/gemini-4-argon",
+    "status": "settled"
+  },
+  "805cbce9af95": {
+    "charge": 0.0004326,
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "status": "settled"
+  },
+  "8063e593470a": {
+    "charge": 0.0036432,
+    "model": "google/gemini-4-argon",
+    "status": "settled"
+  },
+  "807bd7ad98de": {
+    "charge": 0.000103584,
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "status": "settled"
+  },
+  "80868e3cfb97": {
+    "charge": 0.00022395,
+    "model": "z-ai/glm-5.3-flash",
+    "status": "settled"
+  },
+  "809f41ac0367": {
+    "charge": 0.0004409,
+    "model": "z-ai/glm-5.3-flash",
+    "status": "settled"
+  },
+  "80a99ffdc749": {
+    "charge": 0.0002604,
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "status": "settled"
+  },
+  "80e290630796": {
+    "charge": 0.002938,
+    "model": "openai/gpt-6.1-sol",
+    "status": "settled"
+  },
+  "81f9e661d757": {
+    "charge": 0.00026964,
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "status": "settled"
+  },
+  "8203aabaeaea": {
+    "charge": 0.0009692,
+    "model": "moonshotai/kimi-k3.1-pro",
+    "status": "settled"
+  },
+  "822faf9adc1e": {
+    "charge": 0.001168,
+    "model": "moonshotai/kimi-k3.1-pro",
+    "status": "settled"
+  },
+  "82362882f19e": {
+    "charge": 0.0038808,
+    "model": "google/gemini-4-argon",
+    "status": "settled"
+  },
+  "8242c83f84a8": {
+    "charge": 0.0001767,
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "status": "settled"
+  },
+  "832b19901824": {
+    "charge": 0.00738,
+    "model": "google/gemini-4-argon",
+    "status": "settled"
+  },
+  "83343796a137": {
+    "charge": 0.0001689,
+    "model": "z-ai/glm-5.3-flash",
+    "status": "settled"
+  },
+  "833b55160106": {
+    "charge": 0.00293,
+    "model": "openai/gpt-6.1-sol",
+    "status": "settled"
+  },
+  "843f94db54f9": {
+    "charge": 0.003016,
+    "model": "openai/gpt-6.1-sol",
+    "status": "settled"
+  },
+  "845e0e4ca47b": {
+    "charge": 0.0029844,
+    "model": "google/gemini-4-argon",
+    "status": "settled"
+  },
+  "84a898bfbcb4": {
+    "charge": 0.013396,
+    "model": "anthropic/claude-opus-5.5",
+    "status": "settled"
+  },
+  "84b6561a650c": {
+    "charge": 0.0002118,
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "status": "settled"
+  },
+  "8532247c35d2": {
+    "charge": 0.0047916,
+    "model": "google/gemini-4-argon",
+    "status": "settled"
+  },
+  "85b80b2abad5": {
+    "charge": 0.003828,
+    "model": "openai/gpt-6.1-sol",
+    "status": "settled"
+  },
+  "86283e10e8cd": {
+    "charge": 0.00024115,
+    "model": "z-ai/glm-5.3-flash",
+    "status": "settled"
+  },
+  "86506643c975": {
+    "charge": 0.00143,
+    "model": "moonshotai/kimi-k3.1-pro",
+    "status": "settled"
+  },
+  "86983cf766e6": {
+    "charge": 0.016668,
+    "model": "anthropic/claude-opus-5.5",
+    "status": "settled"
+  },
+  "86a904f60909": {
+    "charge": 0.003556,
+    "model": "moonshotai/kimi-k3.1-pro",
+    "status": "settled"
+  },
+  "871bbcbb86c4": {
+    "charge": 0.0003363,
+    "model": "z-ai/glm-5.3-flash",
+    "status": "settled"
+  },
+  "874ce45f4844": {
+    "charge": 0.00032195,
+    "model": "z-ai/glm-5.3-flash",
+    "status": "settled"
+  },
+  "87c37caaaeaa": {
+    "charge": 0.0,
+    "model": "z-ai/glm-5.3-flash",
+    "status": "settled"
+  },
+  "882958781e66": {
+    "charge": 0.008276,
+    "model": "anthropic/claude-opus-5.5",
+    "status": "settled"
+  },
+  "88a506e96bf3": {
+    "charge": 0.013536,
+    "model": "anthropic/claude-opus-5.5",
+    "status": "settled"
+  },
+  "890471ebcf17": {
+    "charge": 0.0,
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": "settled"
+  },
+  "892a478d02e7": {
+    "charge": 0.016796,
+    "model": "anthropic/claude-opus-5.5",
+    "status": "settled"
+  },
+  "896a236b5d3f": {
+    "charge": 0.0002562,
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "status": "settled"
+  },
+  "898b8804a6c0": {
+    "charge": 0.0018924,
+    "model": "moonshotai/kimi-k3.1-pro",
+    "status": "settled"
+  },
+  "898e9ad052c9": {
+    "charge": 0.002668,
+    "model": "openai/gpt-6.1-sol",
+    "status": "settled"
+  },
+  "8a1a44def653": {
+    "charge": 0.01334,
+    "model": "anthropic/claude-opus-5.5",
+    "status": "settled"
+  },
+  "8a419d21b882": {
+    "charge": 0.0,
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": "settled"
+  },
+  "8af9024c8954": {
+    "charge": 0.001422,
+    "model": "moonshotai/kimi-k3.1-pro",
+    "status": "settled"
+  },
+  "8b1f01767484": {
+    "charge": 0.00025935,
+    "model": "z-ai/glm-5.3-flash",
+    "status": "settled"
+  },
+  "8c15ca744293": {
+    "charge": 0.0003032,
+    "model": "z-ai/glm-5.3-flash",
+    "status": "settled"
+  },
+  "8c42560f1e1a": {
+    "charge": 0.013728,
+    "model": "anthropic/claude-opus-5.5",
+    "status": "settled"
+  },
+  "8c45333fd311": {
+    "charge": 0.006804,
+    "model": "google/gemini-4-argon",
+    "status": "settled"
+  },
+  "8c4d9905cf53": {
+    "charge": 0.0036396,
+    "model": "google/gemini-4-argon",
+    "status": "settled"
+  },
+  "8c8b20e910b9": {
+    "charge": 0.0002639,
+    "model": "z-ai/glm-5.3-flash",
+    "status": "settled"
+  },
+  "8c8ee156818e": {
+    "charge": 0.020192,
+    "model": "anthropic/claude-opus-5.5",
+    "status": "settled"
+  },
+  "8ca89d5823f8": {
+    "charge": 0.003516,
+    "model": "openai/gpt-6.1-sol",
+    "status": "settled"
+  },
+  "8cccc86f4679": {
+    "charge": 0.005788,
+    "model": "anthropic/claude-opus-5.5",
+    "status": "settled"
+  },
+  "8cd01503b789": {
+    "charge": 0.004858,
+    "model": "openai/gpt-6.1-sol",
+    "status": "settled"
+  },
+  "8cd2131efe99": {
+    "charge": 0.0004761,
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "status": "settled"
+  },
+  "8d9d12e5b13b": {
+    "charge": 0.0076356,
+    "model": "google/gemini-4-argon",
+    "status": "settled"
+  },
+  "8dc520e022c7": {
+    "charge": 0.000246,
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "status": "settled"
+  },
+  "8de8481d8f5b": {
+    "charge": 0.000252768,
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "status": "settled"
+  },
+  "8e412f3aaf77": {
+    "charge": 0.00177,
+    "model": "moonshotai/kimi-k3.1-pro",
+    "status": "settled"
+  },
+  "8e93994ba222": {
+    "charge": 0.003066,
+    "model": "openai/gpt-6.1-sol",
+    "status": "settled"
+  },
+  "8ebcb2b831ab": {
+    "charge": 0.002582,
+    "model": "openai/gpt-6.1-sol",
+    "status": "settled"
+  },
+  "8f928ab22022": {
+    "charge": 0.0002894,
+    "model": "z-ai/glm-5.3-flash",
+    "status": "settled"
+  },
+  "8ff5d1c0b670": {
+    "charge": 0.00020994,
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "status": "settled"
+  },
+  "8ff96549e38e": {
+    "charge": 0.0012332,
+    "model": "moonshotai/kimi-k3.1-pro",
+    "status": "settled"
+  },
+  "912aef20ff0b": {
+    "charge": 0.000258,
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "status": "settled"
+  },
+  "91a5eff8b8f4": {
+    "charge": 0.0012332,
+    "model": "moonshotai/kimi-k3.1-pro",
+    "status": "settled"
+  },
+  "91c30b3deca4": {
+    "charge": 0.007632,
+    "model": "google/gemini-4-argon",
+    "status": "settled"
+  },
+  "91cf1ebcaaa8": {
+    "charge": 0.00551,
+    "model": "openai/gpt-6.1-sol",
+    "status": "settled"
+  },
+  "91d9074cf923": {
+    "charge": 0.0002217,
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "status": "settled"
+  },
+  "927b4b182354": {
+    "charge": 0.000402,
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "status": "settled"
+  },
+  "92b8e77f04ee": {
+    "charge": 0.000242832,
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "status": "settled"
+  },
+  "933dfbf82c3a": {
+    "charge": 0.0047952,
+    "model": "google/gemini-4-argon",
+    "status": "settled"
+  },
+  "9380cfa2de42": {
+    "charge": 0.001798,
+    "model": "moonshotai/kimi-k3.1-pro",
+    "status": "settled"
+  },
+  "938d2132a694": {
+    "charge": 0.00234,
+    "model": "google/gemini-4-argon",
+    "status": "settled"
+  },
+  "95c94741e1f0": {
+    "charge": 0.0003043,
+    "model": "z-ai/glm-5.3-flash",
+    "status": "settled"
+  },
+  "95d70d925ada": {
+    "charge": 0.000267,
+    "model": "z-ai/glm-5.3-flash",
+    "status": "settled"
+  },
+  "96088e20b3bd": {
+    "charge": 0.010448,
+    "model": "anthropic/claude-opus-5.5",
+    "status": "settled"
+  },
+  "964eb5ea2985": {
+    "charge": 0.003076,
+    "model": "openai/gpt-6.1-sol",
+    "status": "settled"
+  },
+  "96900303402d": {
+    "charge": 0.00286,
+    "model": "openai/gpt-6.1-sol",
+    "status": "settled"
+  },
+  "9699d65c90b8": {
+    "charge": 0.00234,
+    "model": "google/gemini-4-argon",
+    "status": "settled"
+  },
+  "96ad55916375": {
+    "charge": 0.001798,
+    "model": "moonshotai/kimi-k3.1-pro",
+    "status": "settled"
+  },
+  "98464d73c54e": {
+    "charge": 0.002908,
+    "model": "openai/gpt-6.1-sol",
+    "status": "settled"
+  },
+  "989bb63b5ab8": {
+    "charge": 0.00722,
+    "model": "anthropic/claude-opus-5.5",
+    "status": "settled"
+  },
+  "98e609bb7507": {
+    "charge": 0.003762,
+    "model": "openai/gpt-6.1-sol",
+    "status": "settled"
+  },
+  "999cc785e222": {
+    "charge": 0.0013192,
+    "model": "moonshotai/kimi-k3.1-pro",
+    "status": "settled"
+  },
+  "99a35990faab": {
+    "charge": 0.00908,
+    "model": "anthropic/claude-opus-5.5",
+    "status": "settled"
+  },
+  "99b19e76b840": {
+    "charge": 0.0004017,
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "status": "settled"
+  },
+  "99b97e5c0b69": {
+    "charge": 0.0010272,
+    "model": "moonshotai/kimi-k3.1-pro",
+    "status": "settled"
+  },
+  "9a679ffe8a4f": {
+    "charge": 0.001808,
+    "model": "moonshotai/kimi-k3.1-pro",
+    "status": "settled"
+  },
+  "9a8d21f5af31": {
+    "charge": 0.00301,
+    "model": "moonshotai/kimi-k3.1-pro",
+    "status": "settled"
+  },
+  "9af836afdfed": {
+    "charge": 0.01664,
+    "model": "anthropic/claude-opus-5.5",
+    "status": "settled"
+  },
+  "9b0ae828cf1b": {
+    "charge": 0.000202656,
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "status": "settled"
+  },
+  "9b0b1f30a207": {
+    "charge": 6.7644e-05,
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "status": "settled"
+  },
+  "9b96ab40952d": {
+    "charge": 0.0029808,
+    "model": "google/gemini-4-argon",
+    "status": "settled"
+  },
+  "9ba47f815409": {
+    "charge": 0.0002057,
+    "model": "z-ai/glm-5.3-flash",
+    "status": "settled"
+  },
+  "9bf21d799901": {
+    "charge": 0.0002466,
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "status": "settled"
+  },
+  "9c03d2e3ae3b": {
+    "charge": 0.0001776,
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "status": "settled"
+  },
+  "9c5096db1bf2": {
+    "charge": 0.00351,
+    "model": "openai/gpt-6.1-sol",
+    "status": "settled"
+  },
+  "9ca44c3faf48": {
+    "charge": 0.015716,
+    "model": "anthropic/claude-opus-5.5",
+    "status": "settled"
+  },
+  "9cbfa653459e": {
+    "charge": 0.002908,
+    "model": "openai/gpt-6.1-sol",
+    "status": "settled"
+  },
+  "9d20fa12189d": {
+    "charge": 0.0041436,
+    "model": "google/gemini-4-argon",
+    "status": "settled"
+  },
+  "9d98a5d7b99d": {
+    "charge": 0.0006972,
+    "model": "moonshotai/kimi-k3.1-pro",
+    "status": "settled"
+  },
+  "9dbbea162936": {
+    "charge": 0.019604,
+    "model": "anthropic/claude-opus-5.5",
+    "status": "settled"
+  },
+  "9e187252f025": {
+    "charge": 0.005904,
+    "model": "anthropic/claude-opus-5.5",
+    "status": "settled"
+  },
+  "9e2117f51cc6": {
+    "charge": 0.003866,
+    "model": "openai/gpt-6.1-sol",
+    "status": "settled"
+  },
+  "9e35fbc27b17": {
+    "charge": 0.0073836,
+    "model": "google/gemini-4-argon",
+    "status": "settled"
+  },
+  "9e910ba8dc57": {
+    "charge": 0.004308,
+    "model": "openai/gpt-6.1-sol",
+    "status": "settled"
+  },
+  "9ecb2e16a969": {
+    "charge": 0.015696,
+    "model": "anthropic/claude-opus-5.5",
+    "status": "settled"
+  },
+  "9f289f0b542f": {
+    "charge": 0.003028,
+    "model": "moonshotai/kimi-k3.1-pro",
+    "status": "settled"
+  },
+  "9f9ab2ff63f8": {
+    "charge": 0.00116,
+    "model": "moonshotai/kimi-k3.1-pro",
+    "status": "settled"
+  },
+  "9fa7c8be1c81": {
+    "charge": 0.014564,
+    "model": "anthropic/claude-opus-5.5",
+    "status": "settled"
+  },
+  "9fb4d458a27a": {
+    "charge": 0.0036432,
+    "model": "google/gemini-4-argon",
+    "status": "settled"
+  },
+  "9fc4c44b7e5b": {
+    "charge": 0.0,
+    "model": "google/gemma-4-31b-it:free",
+    "status": "settled"
+  },
+  "9fe7be501662": {
+    "charge": 0.000163464,
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "status": "settled"
+  },
+  "a029bacaaf1d": {
+    "charge": 0.008824,
+    "model": "anthropic/claude-opus-5.5",
+    "status": "settled"
+  },
+  "a04e38e0ba98": {
+    "charge": 0.0073656,
+    "model": "google/gemini-4-argon",
+    "status": "settled"
+  },
+  "a0c4bd2e46c8": {
+    "charge": 0.0004284,
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "status": "settled"
+  },
+  "a0e32102702b": {
+    "charge": 0.0076176,
+    "model": "google/gemini-4-argon",
+    "status": "settled"
+  },
+  "a12bed65fbf3": {
+    "charge": 0.005044,
+    "model": "openai/gpt-6.1-sol",
+    "status": "settled"
+  },
+  "a13fc5cbfef3": {
+    "charge": 0.0021064,
+    "model": "moonshotai/kimi-k3.1-pro",
+    "status": "settled"
+  },
+  "a1b0fb856a4e": {
+    "charge": 0.002898,
+    "model": "openai/gpt-6.1-sol",
+    "status": "settled"
+  },
+  "a20d7219ac84": {
+    "charge": 0.009884,
+    "model": "anthropic/claude-opus-5.5",
+    "status": "settled"
+  },
+  "a24784e7dc52": {
+    "charge": 0.019688,
+    "model": "anthropic/claude-opus-5.5",
+    "status": "settled"
+  },
+  "a2956cdcde7f": {
+    "charge": 0.00234,
+    "model": "google/gemini-4-argon",
+    "status": "settled"
+  },
+  "a2c3a5df7eae": {
+    "charge": 0.005768,
+    "model": "openai/gpt-6.1-sol",
+    "status": "settled"
+  },
+  "a2ff49d9b03d": {
+    "charge": 0.006026,
+    "model": "openai/gpt-6.1-sol",
+    "status": "settled"
+  },
+  "a38065afc8c5": {
+    "charge": 0.0,
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": "settled"
+  },
+  "a39e638742e4": {
+    "charge": 0.00405,
+    "model": "google/gemini-4-argon",
+    "status": "settled"
+  },
+  "a3de91fe010c": {
+    "charge": 0.010068,
+    "model": "anthropic/claude-opus-5.5",
+    "status": "settled"
+  },
+  "a3e9e3b0dd06": {
+    "charge": 0.002752,
+    "model": "openai/gpt-6.1-sol",
+    "status": "settled"
+  },
+  "a3ecffab0f04": {
+    "charge": 0.002876,
+    "model": "openai/gpt-6.1-sol",
+    "status": "settled"
+  },
+  "a43e919cc4f3": {
+    "charge": 0.003812,
+    "model": "anthropic/claude-opus-5.5",
+    "status": "settled"
+  },
+  "a443da12783a": {
+    "charge": 0.0,
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": "settled"
+  },
+  "a4726ecd8227": {
+    "charge": 0.01098,
+    "model": "anthropic/claude-opus-5.5",
+    "status": "settled"
+  },
+  "a48d8444b081": {
+    "charge": 0.014452,
+    "model": "anthropic/claude-opus-5.5",
+    "status": "settled"
+  },
+  "a49f9134596d": {
+    "charge": 0.014792,
+    "model": "anthropic/claude-opus-5.5",
+    "status": "settled"
+  },
+  "a517fe63f542": {
+    "charge": 0.00281,
+    "model": "openai/gpt-6.1-sol",
+    "status": "settled"
+  },
+  "a53b12b41258": {
+    "charge": 0.0029844,
+    "model": "google/gemini-4-argon",
+    "status": "settled"
+  },
+  "a549d812de7e": {
+    "charge": 0.0013472,
+    "model": "moonshotai/kimi-k3.1-pro",
+    "status": "settled"
+  },
+  "a54a275ac018": {
+    "charge": 0.00021515,
+    "model": "z-ai/glm-5.3-flash",
+    "status": "settled"
+  },
+  "a55de7bce07d": {
+    "charge": 0.0029628,
+    "model": "google/gemini-4-argon",
+    "status": "settled"
+  },
+  "a57b99644d74": {
+    "charge": 0.003288,
+    "model": "openai/gpt-6.1-sol",
+    "status": "settled"
+  },
+  "a5c54fbcb75a": {
+    "charge": 0.00020946,
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "status": "settled"
+  },
+  "a6023b5283be": {
+    "charge": 0.003088,
+    "model": "openai/gpt-6.1-sol",
+    "status": "settled"
+  },
+  "a6b39a54e796": {
+    "charge": 0.0039024,
+    "model": "google/gemini-4-argon",
+    "status": "settled"
+  },
+  "a7098b09f80c": {
+    "charge": 0.012888,
+    "model": "anthropic/claude-opus-5.5",
+    "status": "settled"
+  },
+  "a755235db70c": {
+    "charge": 0.0004323,
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "status": "settled"
+  },
+  "a77e30fc067a": {
+    "charge": 0.017384,
+    "model": "anthropic/claude-opus-5.5",
+    "status": "settled"
+  },
+  "a791793f0b82": {
+    "charge": 0.00039045,
+    "model": "z-ai/glm-5.3-flash",
+    "status": "settled"
+  },
+  "a7d7f4a1c49f": {
+    "charge": 0.0002103,
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "status": "settled"
+  },
+  "a7dc7345bb86": {
+    "charge": 0.0004185,
+    "model": "z-ai/glm-5.3-flash",
+    "status": "settled"
+  },
+  "a82989944f07": {
+    "charge": 0.00482811,
+    "model": "deepseek/deepseek-v4.1-flash",
+    "status": "settled"
+  },
+  "a82d6e3913bf": {
+    "charge": 0.0010292,
+    "model": "moonshotai/kimi-k3.1-pro",
+    "status": "settled"
+  },
+  "a8a0f6245493": {
+    "charge": 0.0002814,
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "status": "settled"
+  },
+  "a8bcfcc91452": {
+    "charge": 0.0024324,
+    "model": "moonshotai/kimi-k3.1-pro",
+    "status": "settled"
+  },
+  "a9055e7a9eb7": {
+    "charge": 0.003416,
+    "model": "openai/gpt-6.1-sol",
+    "status": "settled"
+  },
+  "a926d9cc518a": {
+    "charge": 0.001158,
+    "model": "moonshotai/kimi-k3.1-pro",
+    "status": "settled"
+  },
+  "a95fa0d3574f": {
+    "charge": 0.000379,
+    "model": "z-ai/glm-5.3-flash",
+    "status": "settled"
+  },
+  "a9a2d77d719d": {
+    "charge": 0.0002835,
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "status": "settled"
+  },
+  "a9c781aa6091": {
+    "charge": 0.0068004,
+    "model": "google/gemini-4-argon",
+    "status": "settled"
+  },
+  "a9d65360b454": {
+    "charge": 0.0002736,
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "status": "settled"
+  },
+  "a9e0d7db7078": {
+    "charge": 0.006804,
+    "model": "google/gemini-4-argon",
+    "status": "settled"
+  },
+  "aa95b4f5a9d2": {
+    "charge": 0.000246,
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "status": "settled"
+  },
+  "aab2f4eb7272": {
+    "charge": 0.00333,
+    "model": "openai/gpt-6.1-sol",
+    "status": "settled"
+  },
+  "aaf4bc75e347": {
+    "charge": 0.000181788,
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "status": "settled"
+  },
+  "ab4adef0bba9": {
+    "charge": 0.002572,
+    "model": "openai/gpt-6.1-sol",
+    "status": "settled"
+  },
+  "ab8c71fa59a2": {
+    "charge": 0.0002083,
+    "model": "z-ai/glm-5.3-flash",
+    "status": "settled"
+  },
+  "abd95cc57e27": {
+    "charge": 0.0013392,
+    "model": "moonshotai/kimi-k3.1-pro",
+    "status": "settled"
+  },
+  "ac22f8bd8e10": {
+    "charge": 0.009988,
+    "model": "anthropic/claude-opus-5.5",
+    "status": "settled"
+  },
+  "ad1fa7f3211d": {
+    "charge": 0.0023148,
+    "model": "google/gemini-4-argon",
+    "status": "settled"
+  },
+  "adc5ef411ea8": {
+    "charge": 0.007668,
+    "model": "anthropic/claude-opus-5.5",
+    "status": "settled"
+  },
+  "adca1e4b468e": {
+    "charge": 0.005504,
+    "model": "openai/gpt-6.1-sol",
+    "status": "settled"
+  },
+  "ae3e43806b7d": {
+    "charge": 0.00037045,
+    "model": "z-ai/glm-5.3-flash",
+    "status": "settled"
+  },
+  "ae3fcb2bdee8": {
+    "charge": 0.0001776,
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "status": "settled"
+  },
+  "ae407254ab21": {
+    "charge": 0.0004746,
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "status": "settled"
+  },
+  "ae976e43aa53": {
+    "charge": 0.0002074,
+    "model": "z-ai/glm-5.3-flash",
+    "status": "settled"
+  },
+  "af3259e8fb3d": {
+    "charge": 0.00309,
+    "model": "openai/gpt-6.1-sol",
+    "status": "settled"
+  },
+  "afb82041bd28": {
+    "charge": 0.0123,
+    "model": "anthropic/claude-opus-5.5",
+    "status": "settled"
+  },
+  "affa22e9ccbf": {
+    "charge": 0.0004194,
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "status": "settled"
+  },
+  "b025e1152c08": {
+    "charge": 0.0023184,
+    "model": "google/gemini-4-argon",
+    "status": "settled"
+  },
+  "b0430150acb7": {
+    "charge": 0.0068364,
+    "model": "google/gemini-4-argon",
+    "status": "settled"
+  },
+  "b07bc24859b8": {
+    "charge": 0.001426,
+    "model": "moonshotai/kimi-k3.1-pro",
+    "status": "settled"
+  },
+  "b0d5ce5864d6": {
+    "charge": 0.003494,
+    "model": "openai/gpt-6.1-sol",
+    "status": "settled"
+  },
+  "b0e37876771f": {
+    "charge": 0.0013992,
+    "model": "moonshotai/kimi-k3.1-pro",
+    "status": "settled"
+  },
+  "b163da2e06c2": {
+    "charge": 0.0029844,
+    "model": "google/gemini-4-argon",
+    "status": "settled"
+  },
+  "b175dd990137": {
+    "charge": 0.0018,
+    "model": "moonshotai/kimi-k3.1-pro",
+    "status": "settled"
+  },
+  "b17cfcf193b5": {
+    "charge": 0.000268404,
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "status": "settled"
+  },
+  "b19978b54d14": {
+    "charge": 0.0045036,
+    "model": "google/gemini-4-argon",
+    "status": "settled"
+  },
+  "b1ac41f68f89": {
+    "charge": 0.002548,
+    "model": "openai/gpt-6.1-sol",
+    "status": "settled"
+  },
+  "b1cc3b0bbde4": {
+    "charge": 0.0021844,
+    "model": "moonshotai/kimi-k3.1-pro",
+    "status": "settled"
+  },
+  "b1f62ae408ee": {
+    "charge": 0.0002871,
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "status": "settled"
+  },
+  "b21625c8fbad": {
+    "charge": 0.002984,
+    "model": "openai/gpt-6.1-sol",
+    "status": "settled"
+  },
+  "b235840c0639": {
+    "charge": 0.0002466,
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "status": "settled"
+  },
+  "b26fc1c09616": {
+    "charge": 0.0036288,
+    "model": "google/gemini-4-argon",
+    "status": "settled"
+  },
+  "b2829996e3c8": {
+    "charge": 0.0002798,
+    "model": "z-ai/glm-5.3-flash",
+    "status": "settled"
+  },
+  "b3740c3d7c4f": {
+    "charge": 0.002034,
+    "model": "moonshotai/kimi-k3.1-pro",
+    "status": "settled"
+  },
+  "b3ddac5dbb7e": {
+    "charge": 0.010036,
+    "model": "anthropic/claude-opus-5.5",
+    "status": "settled"
+  },
+  "b45fc48b9d0c": {
+    "charge": 0.0036252,
+    "model": "google/gemini-4-argon",
+    "status": "settled"
+  },
+  "b487437c1527": {
+    "charge": 0.01624,
+    "model": "anthropic/claude-opus-5.5",
+    "status": "settled"
+  },
+  "b49b2dd4f34d": {
+    "charge": 0.002804,
+    "model": "openai/gpt-6.1-sol",
+    "status": "settled"
+  },
+  "b4a907ef5805": {
+    "charge": 0.0001751,
+    "model": "z-ai/glm-5.3-flash",
+    "status": "settled"
+  },
+  "b4d1ae401522": {
+    "charge": 0.003662,
+    "model": "openai/gpt-6.1-sol",
+    "status": "settled"
+  },
+  "b58863fea62c": {
+    "charge": 0.013536,
+    "model": "anthropic/claude-opus-5.5",
+    "status": "settled"
+  },
+  "b589c0259e11": {
+    "charge": 0.0015112,
+    "model": "moonshotai/kimi-k3.1-pro",
+    "status": "settled"
+  },
+  "b58c4fd888e3": {
+    "charge": 0.011676,
+    "model": "anthropic/claude-opus-5.5",
+    "status": "settled"
+  },
+  "b5e05117ab97": {
+    "charge": 0.0003273,
+    "model": "z-ai/glm-5.3-flash",
+    "status": "settled"
+  },
+  "b5e274cb2d56": {
+    "charge": 0.002702,
+    "model": "openai/gpt-6.1-sol",
+    "status": "settled"
+  },
+  "b5e75f1273c7": {
+    "charge": 0.0,
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": "settled"
+  },
+  "b60787b1b98a": {
+    "charge": 0.001436,
+    "model": "moonshotai/kimi-k3.1-pro",
+    "status": "settled"
+  },
+  "b629c124cc14": {
+    "charge": 0.0029592,
+    "model": "google/gemini-4-argon",
+    "status": "settled"
+  },
+  "b67b46136eb6": {
+    "charge": 0.015048,
+    "model": "anthropic/claude-opus-5.5",
+    "status": "settled"
+  },
+  "b67ebeceb349": {
+    "charge": 0.00234,
+    "model": "google/gemini-4-argon",
+    "status": "settled"
+  },
+  "b6a922ad40ad": {
+    "charge": 0.004206,
+    "model": "openai/gpt-6.1-sol",
+    "status": "settled"
+  },
+  "b6a9ff04652b": {
+    "charge": 0.0001866,
+    "model": "z-ai/glm-5.3-flash",
+    "status": "settled"
+  },
+  "b6bdc752fc6a": {
+    "charge": 0.00020946,
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "status": "settled"
+  },
+  "b6d147267126": {
+    "charge": 0.007936,
+    "model": "anthropic/claude-opus-5.5",
+    "status": "settled"
+  },
+  "b6e47ffb2300": {
+    "charge": 0.003906,
+    "model": "google/gemini-4-argon",
+    "status": "settled"
+  },
+  "b716422a6648": {
+    "charge": 0.00171,
+    "model": "moonshotai/kimi-k3.1-pro",
+    "status": "settled"
+  },
+  "b7622cf2ad81": {
+    "charge": 0.0,
+    "model": "google/gemma-4-31b-it:free",
+    "status": "settled"
+  },
+  "b77569a569f5": {
+    "charge": 0.0009632,
+    "model": "moonshotai/kimi-k3.1-pro",
+    "status": "settled"
+  },
+  "b7bb548c6703": {
+    "charge": 0.0022164,
+    "model": "moonshotai/kimi-k3.1-pro",
+    "status": "settled"
+  },
+  "b8f600697ef6": {
+    "charge": 0.012148,
+    "model": "anthropic/claude-opus-5.5",
+    "status": "settled"
+  },
+  "b92293fce8ca": {
+    "charge": 0.000240132,
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "status": "settled"
+  },
+  "b93ec2007970": {
+    "charge": 0.0002103,
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "status": "settled"
+  },
+  "b94cbfde4cf1": {
+    "charge": 0.0023364,
+    "model": "google/gemini-4-argon",
+    "status": "settled"
+  },
+  "b9a05525749b": {
+    "charge": 0.0069192,
+    "model": "google/gemini-4-argon",
+    "status": "settled"
+  },
+  "b9d4464c44fd": {
+    "charge": 0.022344,
+    "model": "anthropic/claude-opus-5.5",
+    "status": "settled"
+  },
+  "ba37f1665c41": {
+    "charge": 0.014161,
+    "model": "z-ai/glm-5.3-flash",
+    "status": "settled"
+  },
+  "ba6fe0666787": {
+    "charge": 0.0002586,
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "status": "settled"
+  },
+  "ba87772b8357": {
+    "charge": 0.017012,
+    "model": "anthropic/claude-opus-5.5",
+    "status": "settled"
+  },
+  "ba9ef13e818d": {
+    "charge": 0.005848,
+    "model": "anthropic/claude-opus-5.5",
+    "status": "settled"
+  },
+  "bb02cc031498": {
+    "charge": 0.0009712,
+    "model": "moonshotai/kimi-k3.1-pro",
+    "status": "settled"
+  },
+  "bba4e1d20841": {
+    "charge": 0.0001766,
+    "model": "z-ai/glm-5.3-flash",
+    "status": "settled"
+  },
+  "bbab04e8a3aa": {
+    "charge": 0.014728,
+    "model": "anthropic/claude-opus-5.5",
+    "status": "settled"
+  },
+  "bbef5141fcd1": {
+    "charge": 0.0002604,
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "status": "settled"
+  },
+  "bc10d7222c3c": {
+    "charge": 0.0006992,
+    "model": "moonshotai/kimi-k3.1-pro",
+    "status": "settled"
+  },
+  "bc561135b81e": {
+    "charge": 0.0029808,
+    "model": "google/gemini-4-argon",
+    "status": "settled"
+  },
+  "bc9cfbda4c29": {
+    "charge": 0.014912,
+    "model": "anthropic/claude-opus-5.5",
+    "status": "settled"
+  },
+  "bcb6395d20bb": {
+    "charge": 0.0029592,
+    "model": "google/gemini-4-argon",
+    "status": "settled"
+  },
+  "bd8c6d12cd4b": {
+    "charge": 0.0004626,
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "status": "settled"
+  },
+  "bdbf9ce66614": {
+    "charge": 0.0002363,
+    "model": "z-ai/glm-5.3-flash",
+    "status": "settled"
+  },
+  "be084896ba8c": {
+    "charge": 0.0002202,
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "status": "settled"
+  },
+  "be534a66486a": {
+    "charge": 0.005094,
+    "model": "openai/gpt-6.1-sol",
+    "status": "settled"
+  },
+  "be70588b53d6": {
+    "charge": 0.000246,
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "status": "settled"
+  },
+  "be8b2c640ace": {
+    "charge": 0.012736,
+    "model": "anthropic/claude-opus-5.5",
+    "status": "settled"
+  },
+  "be938deb97eb": {
+    "charge": 0.0002586,
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "status": "settled"
+  },
+  "be9d7552947d": {
+    "charge": 0.00020394,
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "status": "settled"
+  },
+  "bedd68df7964": {
+    "charge": 0.003342,
+    "model": "openai/gpt-6.1-sol",
+    "status": "settled"
+  },
+  "bf24c40d1ad5": {
+    "charge": 0.0062208,
+    "model": "google/gemini-4-argon",
+    "status": "settled"
+  },
+  "bf3c0af88fe5": {
+    "charge": 0.0025,
+    "model": "openai/gpt-6.1-sol",
+    "status": "settled"
+  },
+  "bf40d13b5e1e": {
+    "charge": 0.00234,
+    "model": "google/gemini-4-argon",
+    "status": "settled"
+  },
+  "bf57bb2499db": {
+    "charge": 0.000285,
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "status": "settled"
+  },
+  "bf8aaf09a759": {
+    "charge": 0.005848,
+    "model": "anthropic/claude-opus-5.5",
+    "status": "settled"
+  },
+  "c02da05bc079": {
+    "charge": 0.018816,
+    "model": "anthropic/claude-opus-5.5",
+    "status": "settled"
+  },
+  "c0e92052a8db": {
+    "charge": 0.004138,
+    "model": "openai/gpt-6.1-sol",
+    "status": "settled"
+  },
+  "c11a60f09343": {
+    "charge": 0.000139584,
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "status": "settled"
+  },
+  "c1818a216941": {
+    "charge": 0.0002598,
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "status": "settled"
+  },
+  "c1d7b215ede2": {
+    "charge": 0.011076,
+    "model": "anthropic/claude-opus-5.5",
+    "status": "settled"
+  },
+  "c29d6a54da92": {
+    "charge": 0.006706,
+    "model": "openai/gpt-6.1-sol",
+    "status": "settled"
+  },
+  "c2aac227202a": {
+    "charge": 0.0002466,
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "status": "settled"
+  },
+  "c2e86a74336f": {
+    "charge": 0.004474,
+    "model": "openai/gpt-6.1-sol",
+    "status": "settled"
+  },
+  "c30f27601541": {
+    "charge": 0.00116,
+    "model": "moonshotai/kimi-k3.1-pro",
+    "status": "settled"
+  },
+  "c33c614ac647": {
+    "charge": 0.004996,
+    "model": "openai/gpt-6.1-sol",
+    "status": "settled"
+  },
+  "c362960c2b9b": {
+    "charge": 0.0029628,
+    "model": "google/gemini-4-argon",
+    "status": "settled"
+  },
+  "c370a05c0604": {
+    "charge": 0.008088,
+    "model": "anthropic/claude-opus-5.5",
+    "status": "settled"
+  },
+  "c3e0282772bc": {
+    "charge": 0.00116,
+    "model": "moonshotai/kimi-k3.1-pro",
+    "status": "settled"
+  },
+  "c43c0648f278": {
+    "charge": 0.017168,
+    "model": "anthropic/claude-opus-5.5",
+    "status": "settled"
+  },
+  "c45521617798": {
+    "charge": 0.001488,
+    "model": "moonshotai/kimi-k3.1-pro",
+    "status": "settled"
+  },
+  "c476919b0115": {
+    "charge": 0.003278,
+    "model": "openai/gpt-6.1-sol",
+    "status": "settled"
+  },
+  "c4c51f314955": {
+    "charge": 0.003876,
+    "model": "openai/gpt-6.1-sol",
+    "status": "settled"
+  },
+  "c4c5d092b6bb": {
+    "charge": 0.0013452,
+    "model": "moonshotai/kimi-k3.1-pro",
+    "status": "settled"
+  },
+  "c5e2865a6ffc": {
+    "charge": 0.001424,
+    "model": "moonshotai/kimi-k3.1-pro",
+    "status": "settled"
+  },
+  "c5e38bea8ef1": {
+    "charge": 0.00149,
+    "model": "moonshotai/kimi-k3.1-pro",
+    "status": "settled"
+  },
+  "c602e43edc54": {
+    "charge": 0.015016,
+    "model": "anthropic/claude-opus-5.5",
+    "status": "settled"
+  },
+  "c610b084280d": {
+    "charge": 0.0002469,
+    "model": "z-ai/glm-5.3-flash",
+    "status": "settled"
+  },
+  "c61597d06d76": {
+    "charge": 0.008932,
+    "model": "anthropic/claude-opus-5.5",
+    "status": "settled"
+  },
+  "c645af8b60fd": {
+    "charge": 0.0039024,
+    "model": "google/gemini-4-argon",
+    "status": "settled"
+  },
+  "c6499a315909": {
+    "charge": 0.0009692,
+    "model": "moonshotai/kimi-k3.1-pro",
+    "status": "settled"
+  },
+  "c671c12e9320": {
+    "charge": 0.0004017,
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "status": "settled"
+  },
+  "c6b90b8c89f7": {
+    "charge": 0.012596,
+    "model": "anthropic/claude-opus-5.5",
+    "status": "settled"
+  },
+  "c730b9ec0b9f": {
+    "charge": 0.002658,
+    "model": "openai/gpt-6.1-sol",
+    "status": "settled"
+  },
+  "c75ba0e93086": {
+    "charge": 0.012828,
+    "model": "anthropic/claude-opus-5.5",
+    "status": "settled"
+  },
+  "c76be17a6ba2": {
+    "charge": 0.014976,
+    "model": "anthropic/claude-opus-5.5",
+    "status": "settled"
+  },
+  "c7c3a8317cad": {
+    "charge": 0.0001984,
+    "model": "z-ai/glm-5.3-flash",
+    "status": "settled"
+  },
+  "c81ab198b9e5": {
+    "charge": 0.0029844,
+    "model": "google/gemini-4-argon",
+    "status": "settled"
+  },
+  "c8871e9b15e9": {
+    "charge": 0.0001776,
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "status": "settled"
+  },
+  "c8a4a31e5394": {
+    "charge": 0.001798,
+    "model": "moonshotai/kimi-k3.1-pro",
+    "status": "settled"
+  },
+  "c8ea76403bab": {
+    "charge": 0.0032,
+    "model": "openai/gpt-6.1-sol",
+    "status": "settled"
+  },
+  "c8f470221e40": {
+    "charge": 0.0,
+    "model": "google/gemma-4-31b-it:free",
+    "status": "settled"
+  },
+  "c921367e8a4d": {
+    "charge": 0.004506,
+    "model": "openai/gpt-6.1-sol",
+    "status": "settled"
+  },
+  "c92d20a1b154": {
+    "charge": 0.004456,
+    "model": "openai/gpt-6.1-sol",
+    "status": "settled"
+  },
+  "c95e7a0487bd": {
+    "charge": 0.000176424,
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "status": "settled"
+  },
+  "c9bb54077e2d": {
+    "charge": 0.000241032,
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "status": "settled"
+  },
+  "c9dd147d94d7": {
+    "charge": 0.022732,
+    "model": "anthropic/claude-opus-5.5",
+    "status": "settled"
+  },
+  "c9dfae91dd90": {
+    "charge": 0.004058,
+    "model": "openai/gpt-6.1-sol",
+    "status": "settled"
+  },
+  "ca8bbb4f75bd": {
+    "charge": 0.0004629,
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "status": "settled"
+  },
+  "cb01ab648f7d": {
+    "charge": 0.0009712,
+    "model": "moonshotai/kimi-k3.1-pro",
+    "status": "settled"
+  },
+  "cb3972888564": {
+    "charge": 0.015104,
+    "model": "anthropic/claude-opus-5.5",
+    "status": "settled"
+  },
+  "cba56b18e562": {
+    "charge": 0.0012352,
+    "model": "moonshotai/kimi-k3.1-pro",
+    "status": "settled"
+  },
+  "cbab5ab6e694": {
+    "charge": 0.0036432,
+    "model": "google/gemini-4-argon",
+    "status": "settled"
+  },
+  "cbf734e26eb8": {
+    "charge": 0.005864,
+    "model": "anthropic/claude-opus-5.5",
+    "status": "settled"
+  },
+  "cbf7acf4119a": {
+    "charge": 0.010168,
+    "model": "anthropic/claude-opus-5.5",
+    "status": "settled"
+  },
+  "cc100ba01002": {
+    "charge": 0.00022035,
+    "model": "z-ai/glm-5.3-flash",
+    "status": "settled"
+  },
+  "cc410ff9b524": {
+    "charge": 0.0004017,
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "status": "settled"
+  },
+  "cc5c45b4affd": {
+    "charge": 0.003602,
+    "model": "openai/gpt-6.1-sol",
+    "status": "settled"
+  },
+  "cc816071a12a": {
+    "charge": 0.0001896,
+    "model": "z-ai/glm-5.3-flash",
+    "status": "settled"
+  },
+  "ccb9cdc3f284": {
+    "charge": 0.01562,
+    "model": "anthropic/claude-opus-5.5",
+    "status": "settled"
+  },
+  "cccbab9ff8eb": {
+    "charge": 0.002928,
+    "model": "openai/gpt-6.1-sol",
+    "status": "settled"
+  },
+  "cccce8469762": {
+    "charge": 0.002992,
+    "model": "openai/gpt-6.1-sol",
+    "status": "settled"
+  },
+  "cd440a017706": {
+    "charge": 0.0023364,
+    "model": "moonshotai/kimi-k3.1-pro",
+    "status": "settled"
+  },
+  "cd742a0231b3": {
+    "charge": 0.003106,
+    "model": "moonshotai/kimi-k3.1-pro",
+    "status": "settled"
+  },
+  "cdb9c318ec9c": {
+    "charge": 0.0062208,
+    "model": "google/gemini-4-argon",
+    "status": "settled"
+  },
+  "cded277c35d9": {
+    "charge": 0.001424,
+    "model": "moonshotai/kimi-k3.1-pro",
+    "status": "settled"
+  },
+  "ce1ae0a4e38a": {
+    "charge": 0.0,
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": "settled"
+  },
+  "ce60ebcd52fb": {
+    "charge": 6.732e-05,
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "status": "settled"
+  },
+  "cea5dad1232f": {
+    "charge": 0.000237768,
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "status": "settled"
+  },
+  "cf49a2b2c89b": {
+    "charge": 0.007424,
+    "model": "openai/gpt-6.1-sol",
+    "status": "settled"
+  },
+  "cf5e50d8e558": {
+    "charge": 0.00366,
+    "model": "openai/gpt-6.1-sol",
+    "status": "settled"
+  },
+  "cf879b698284": {
+    "charge": 0.0038772,
+    "model": "google/gemini-4-argon",
+    "status": "settled"
+  },
+  "cf97d062f839": {
+    "charge": 0.015212,
+    "model": "anthropic/claude-opus-5.5",
+    "status": "settled"
+  },
+  "cfd94ff64ece": {
+    "charge": 0.0,
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": "settled"
+  },
+  "cfe348a83939": {
+    "charge": 0.00772,
+    "model": "anthropic/claude-opus-5.5",
+    "status": "settled"
+  },
+  "d0447b9aae07": {
+    "charge": 0.005348,
+    "model": "openai/gpt-6.1-sol",
+    "status": "settled"
+  },
+  "d0b784f8851b": {
+    "charge": 0.0082028,
+    "model": "z-ai/glm-5.3-flash",
+    "status": "settled"
+  },
+  "d0cd0c01d05a": {
+    "charge": 0.000432,
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "status": "settled"
+  },
+  "d177b2060568": {
+    "charge": 0.0,
+    "model": "z-ai/glm-5.3-flash",
+    "status": "settled"
+  },
+  "d22742f13f1e": {
+    "charge": 0.0005286,
+    "model": "z-ai/glm-5.3-flash",
+    "status": "settled"
+  },
+  "d238d0c3e61c": {
+    "charge": 0.00012855,
+    "model": "z-ai/glm-5.3-flash",
+    "status": "settled"
+  },
+  "d2458fd2a10e": {
+    "charge": 0.0002598,
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "status": "settled"
+  },
+  "d2fa1a8c5324": {
+    "charge": 0.001162,
+    "model": "moonshotai/kimi-k3.1-pro",
+    "status": "settled"
+  },
+  "d342eb66d612": {
+    "charge": 0.014072,
+    "model": "anthropic/claude-opus-5.5",
+    "status": "settled"
+  },
+  "d3a061aee48e": {
+    "charge": 0.007312,
+    "model": "anthropic/claude-opus-5.5",
+    "status": "settled"
+  },
+  "d3a517447acb": {
+    "charge": 0.007812,
+    "model": "anthropic/claude-opus-5.5",
+    "status": "settled"
+  },
+  "d43efe02cb58": {
+    "charge": 0.0002574,
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "status": "settled"
+  },
+  "d495aa6ff34a": {
+    "charge": 0.001432,
+    "model": "moonshotai/kimi-k3.1-pro",
+    "status": "settled"
+  },
+  "d54883da1c73": {
+    "charge": 0.003488,
+    "model": "openai/gpt-6.1-sol",
+    "status": "settled"
+  },
+  "d5bfc4acc23b": {
+    "charge": 0.0023184,
+    "model": "google/gemini-4-argon",
+    "status": "settled"
+  },
+  "d61820e50e41": {
+    "charge": 0.0022984,
+    "model": "moonshotai/kimi-k3.1-pro",
+    "status": "settled"
+  },
+  "d6d6d650e6bc": {
+    "charge": 0.00269,
+    "model": "openai/gpt-6.1-sol",
+    "status": "settled"
+  },
+  "d70f1bd4b014": {
+    "charge": 0.001768,
+    "model": "moonshotai/kimi-k3.1-pro",
+    "status": "settled"
+  },
+  "d769d668789d": {
+    "charge": 0.0033156,
+    "model": "google/gemini-4-argon",
+    "status": "settled"
+  },
+  "d793dd783ae9": {
+    "charge": 0.0,
+    "model": "qwen/qwen3.8-flash",
+    "status": "settled"
+  },
+  "d793fa065d7c": {
+    "charge": 0.0036252,
+    "model": "google/gemini-4-argon",
+    "status": "settled"
+  },
+  "d8431d9f567d": {
+    "charge": 0.0,
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": "settled"
+  },
+  "d8cc00d882fc": {
+    "charge": 0.00048985,
+    "model": "z-ai/glm-5.3-flash",
+    "status": "settled"
+  },
+  "d90db7d14670": {
+    "charge": 0.0032076,
+    "model": "google/gemini-4-argon",
+    "status": "settled"
+  },
+  "d911d46be74d": {
+    "charge": 0.019752,
+    "model": "anthropic/claude-opus-5.5",
+    "status": "settled"
+  },
+  "d93772251be0": {
+    "charge": 0.00924,
+    "model": "anthropic/claude-opus-5.5",
+    "status": "settled"
+  },
+  "d943311d9892": {
+    "charge": 0.004916,
+    "model": "anthropic/claude-opus-5.5",
+    "status": "settled"
+  },
+  "d94c96ec953d": {
+    "charge": 0.0002205,
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "status": "settled"
+  },
+  "d95c5992d17f": {
+    "charge": 0.0003682,
+    "model": "z-ai/glm-5.3-flash",
+    "status": "settled"
+  },
+  "d960ae3e08f3": {
+    "charge": 0.003,
+    "model": "moonshotai/kimi-k3.1-pro",
+    "status": "settled"
+  },
+  "d9831944f121": {
+    "charge": 0.0036288,
+    "model": "google/gemini-4-argon",
+    "status": "settled"
+  },
+  "d993c2c07602": {
+    "charge": 0.0001782,
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "status": "settled"
+  },
+  "d99d688bd8ac": {
+    "charge": 0.009064,
+    "model": "anthropic/claude-opus-5.5",
+    "status": "settled"
+  },
+  "d99d9125d737": {
+    "charge": 0.0002202,
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "status": "settled"
+  },
+  "da5484a57172": {
+    "charge": 0.0002466,
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "status": "settled"
+  },
+  "da584e0ccd82": {
+    "charge": 0.00285,
+    "model": "openai/gpt-6.1-sol",
+    "status": "settled"
+  },
+  "da9fc2ff0bdb": {
+    "charge": 0.0002118,
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "status": "settled"
+  },
+  "db65198a58cc": {
+    "charge": 0.0002723,
+    "model": "z-ai/glm-5.3-flash",
+    "status": "settled"
+  },
+  "db6e5d43807d": {
+    "charge": 0.0039341,
+    "model": "openai/gpt-6.1-sol",
+    "status": "settled"
+  },
+  "dc475cba9905": {
+    "charge": 0.0036288,
+    "model": "google/gemini-4-argon",
+    "status": "settled"
+  },
+  "dc51d2d5f38b": {
+    "charge": 0.00040875,
+    "model": "z-ai/glm-5.3-flash",
+    "status": "settled"
+  },
+  "dc91b29e7cab": {
+    "charge": 0.00377,
+    "model": "openai/gpt-6.1-sol",
+    "status": "settled"
+  },
+  "dcb6614ac2d7": {
+    "charge": 0.00143,
+    "model": "moonshotai/kimi-k3.1-pro",
+    "status": "settled"
+  },
+  "dcdfa547cfe7": {
+    "charge": 0.0001764,
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "status": "settled"
+  },
+  "dd56ac6a0974": {
+    "charge": 0.003014,
+    "model": "openai/gpt-6.1-sol",
+    "status": "settled"
+  },
+  "ddb2f4b5e202": {
+    "charge": 0.002948,
+    "model": "openai/gpt-6.1-sol",
+    "status": "settled"
+  },
+  "de140344ee5d": {
+    "charge": 0.020312,
+    "model": "anthropic/claude-opus-5.5",
+    "status": "settled"
+  },
+  "de1ce26cfcde": {
+    "charge": 0.002804,
+    "model": "moonshotai/kimi-k3.1-pro",
+    "status": "settled"
+  },
+  "de5642e30601": {
+    "charge": 0.0029628,
+    "model": "google/gemini-4-argon",
+    "status": "settled"
+  },
+  "de640ce64cd9": {
+    "charge": 0.011336,
+    "model": "anthropic/claude-opus-5.5",
+    "status": "settled"
+  },
+  "dec9e970c15b": {
+    "charge": 0.000157488,
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "status": "settled"
+  },
+  "deca097ca40a": {
+    "charge": 0.0018,
+    "model": "moonshotai/kimi-k3.1-pro",
+    "status": "settled"
+  },
+  "df4f14f106e5": {
+    "charge": 0.0002466,
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "status": "settled"
+  },
+  "df5dc4dac9ba": {
+    "charge": 0.003812,
+    "model": "anthropic/claude-opus-5.5",
+    "status": "settled"
+  },
+  "df73299d34b9": {
+    "charge": 0.0037296,
+    "model": "google/gemini-4-argon",
+    "status": "settled"
+  },
+  "e05fc076972c": {
+    "charge": 0.000258,
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "status": "settled"
+  },
+  "e1d556a9818d": {
+    "charge": 0.004036,
+    "model": "openai/gpt-6.1-sol",
+    "status": "settled"
+  },
+  "e2208d3f29cb": {
+    "charge": 0.0023148,
+    "model": "google/gemini-4-argon",
+    "status": "settled"
+  },
+  "e29191d23a9e": {
+    "charge": 0.004304,
+    "model": "openai/gpt-6.1-sol",
+    "status": "settled"
+  },
+  "e2a22d1ec3cc": {
+    "charge": 0.0007052,
+    "model": "moonshotai/kimi-k3.1-pro",
+    "status": "settled"
+  },
+  "e2b5274c2b87": {
+    "charge": 0.002686,
+    "model": "openai/gpt-6.1-sol",
+    "status": "settled"
+  },
+  "e35b29f5f967": {
+    "charge": 0.00020946,
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "status": "settled"
+  },
+  "e38266359252": {
+    "charge": 0.002002,
+    "model": "moonshotai/kimi-k3.1-pro",
+    "status": "settled"
+  },
+  "e3b8fb124bbe": {
+    "charge": 0.0030888,
+    "model": "google/gemini-4-argon",
+    "status": "settled"
+  },
+  "e41db8d178f7": {
+    "charge": 0.0002021,
+    "model": "z-ai/glm-5.3-flash",
+    "status": "settled"
+  },
+  "e429077edbfe": {
+    "charge": 0.0003503,
+    "model": "z-ai/glm-5.3-flash",
+    "status": "settled"
+  },
+  "e487f59051d9": {
+    "charge": 0.000258,
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "status": "settled"
+  },
+  "e49fd9112fe8": {
+    "charge": 0.003686,
+    "model": "openai/gpt-6.1-sol",
+    "status": "settled"
+  },
+  "e5ba9bd99f93": {
+    "charge": 0.003218,
+    "model": "openai/gpt-6.1-sol",
+    "status": "settled"
+  },
+  "e610aeb6ec2a": {
+    "charge": 0.003028,
+    "model": "moonshotai/kimi-k3.1-pro",
+    "status": "settled"
+  },
+  "e643a022e813": {
+    "charge": 0.00255,
+    "model": "openai/gpt-6.1-sol",
+    "status": "settled"
+  },
+  "e66db8cce908": {
+    "charge": 0.005428,
+    "model": "openai/gpt-6.1-sol",
+    "status": "settled"
+  },
+  "e70920a998c6": {
+    "charge": 0.016808,
+    "model": "anthropic/claude-opus-5.5",
+    "status": "settled"
+  },
+  "e7fa169a6db4": {
+    "charge": 0.002778,
+    "model": "openai/gpt-6.1-sol",
+    "status": "settled"
+  },
+  "e809d094f727": {
+    "charge": 0.001694,
+    "model": "moonshotai/kimi-k3.1-pro",
+    "status": "settled"
+  },
+  "e89a93861c3a": {
+    "charge": 0.0045,
+    "model": "google/gemini-4-argon",
+    "status": "settled"
+  },
+  "e8beeff6b517": {
+    "charge": 0.0007052,
+    "model": "moonshotai/kimi-k3.1-pro",
+    "status": "settled"
+  },
+  "e9cf92b73aa7": {
+    "charge": 0.001708,
+    "model": "moonshotai/kimi-k3.1-pro",
+    "status": "settled"
+  },
+  "ea810f648712": {
+    "charge": 0.022648,
+    "model": "anthropic/claude-opus-5.5",
+    "status": "settled"
+  },
+  "eb1e323d42fb": {
+    "charge": 0.00038735,
+    "model": "z-ai/glm-5.3-flash",
+    "status": "settled"
+  },
+  "eb4a626435f9": {
+    "charge": 0.0023344,
+    "model": "moonshotai/kimi-k3.1-pro",
+    "status": "settled"
+  },
+  "eb4e8eae6441": {
+    "charge": 0.0012332,
+    "model": "moonshotai/kimi-k3.1-pro",
+    "status": "settled"
+  },
+  "ebb45b3b5152": {
+    "charge": 0.0,
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": "settled"
+  },
+  "ec1f198492dc": {
+    "charge": 0.004468,
+    "model": "anthropic/claude-opus-5.5",
+    "status": "settled"
+  },
+  "ec46f32a6cf4": {
+    "charge": 0.005084,
+    "model": "openai/gpt-6.1-sol",
+    "status": "settled"
+  },
+  "ecb5afb719ba": {
+    "charge": 0.0003948,
+    "model": "z-ai/glm-5.3-flash",
+    "status": "settled"
+  },
+  "ece5ef8a5f4d": {
+    "charge": 0.0029844,
+    "model": "google/gemini-4-argon",
+    "status": "settled"
+  },
+  "ed63731731e1": {
+    "charge": 0.017136,
+    "model": "anthropic/claude-opus-5.5",
+    "status": "settled"
+  },
+  "ed6e8c753058": {
+    "charge": 0.0036432,
+    "model": "google/gemini-4-argon",
+    "status": "settled"
+  },
+  "ed9178ee4f79": {
+    "charge": 0.0002142,
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "status": "settled"
+  },
+  "eda15bc532da": {
+    "charge": 0.001688,
+    "model": "moonshotai/kimi-k3.1-pro",
+    "status": "settled"
+  },
+  "ee0e27a7f6dd": {
+    "charge": 0.002512,
+    "model": "openai/gpt-6.1-sol",
+    "status": "settled"
+  },
+  "ee8f40ae1ed2": {
+    "charge": 0.008372,
+    "model": "anthropic/claude-opus-5.5",
+    "status": "settled"
+  },
+  "eedbee335b19": {
+    "charge": 0.0038808,
+    "model": "google/gemini-4-argon",
+    "status": "settled"
+  },
+  "efb962e1abca": {
+    "charge": 0.0001782,
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "status": "settled"
+  },
+  "efd3ef426e10": {
+    "charge": 0.00171,
+    "model": "moonshotai/kimi-k3.1-pro",
+    "status": "settled"
+  },
+  "f03f315b8214": {
+    "charge": 0.002032,
+    "model": "moonshotai/kimi-k3.1-pro",
+    "status": "settled"
+  },
+  "f06f42ef2756": {
+    "charge": 0.0004206,
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "status": "settled"
+  },
+  "f088d42e7e16": {
+    "charge": 0.000252168,
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "status": "settled"
+  },
+  "f0fc92cec9bb": {
+    "charge": 0.0036252,
+    "model": "google/gemini-4-argon",
+    "status": "settled"
+  },
+  "f1129dc8b728": {
+    "charge": 0.0023364,
+    "model": "google/gemini-4-argon",
+    "status": "settled"
+  },
+  "f18c36300210": {
+    "charge": 0.0009612,
+    "model": "moonshotai/kimi-k3.1-pro",
+    "status": "settled"
+  },
+  "f1d75d709a03": {
+    "charge": 0.0069516,
+    "model": "google/gemini-4-argon",
+    "status": "settled"
+  },
+  "f213b7fac011": {
+    "charge": 0.003906,
+    "model": "google/gemini-4-argon",
+    "status": "settled"
+  },
+  "f23d7513e145": {
+    "charge": 0.002998,
+    "model": "openai/gpt-6.1-sol",
+    "status": "settled"
+  },
+  "f2a8d6c905f4": {
+    "charge": 0.0041436,
+    "model": "google/gemini-4-argon",
+    "status": "settled"
+  },
+  "f2ea1b73af6f": {
+    "charge": 0.003822,
+    "model": "openai/gpt-6.1-sol",
+    "status": "settled"
+  },
+  "f325ccfd5dc9": {
+    "charge": 0.003224,
+    "model": "openai/gpt-6.1-sol",
+    "status": "settled"
+  },
+  "f35a748c3c5d": {
+    "charge": 0.0013472,
+    "model": "moonshotai/kimi-k3.1-pro",
+    "status": "settled"
+  },
+  "f390e0b2e453": {
+    "charge": 0.003698,
+    "model": "openai/gpt-6.1-sol",
+    "status": "settled"
+  },
+  "f39ff5524994": {
+    "charge": 0.000268704,
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "status": "settled"
+  },
+  "f40ba5cedf17": {
+    "charge": 0.00722,
+    "model": "anthropic/claude-opus-5.5",
+    "status": "settled"
+  },
+  "f4587cb1adc4": {
+    "charge": 0.003014,
+    "model": "openai/gpt-6.1-sol",
+    "status": "settled"
+  },
+  "f45e864c65ac": {
+    "charge": 0.0062208,
+    "model": "google/gemini-4-argon",
+    "status": "settled"
+  },
+  "f4a7eea7ce11": {
+    "charge": 0.016168,
+    "model": "anthropic/claude-opus-5.5",
+    "status": "settled"
+  },
+  "f4cba346a309": {
+    "charge": 0.002618,
+    "model": "openai/gpt-6.1-sol",
+    "status": "settled"
+  },
+  "f4db78d5e021": {
+    "charge": 0.015432,
+    "model": "anthropic/claude-opus-5.5",
+    "status": "settled"
+  },
+  "f526dcd58143": {
+    "charge": 0.00028115,
+    "model": "z-ai/glm-5.3-flash",
+    "status": "settled"
+  },
+  "f63a4f8c5157": {
+    "charge": 0.0,
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": "settled"
+  },
+  "f6b155a7d30d": {
+    "charge": 0.006804,
+    "model": "google/gemini-4-argon",
+    "status": "settled"
+  },
+  "f6e0505915ca": {
+    "charge": 0.0002604,
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "status": "settled"
+  },
+  "f6f4e4147cfc": {
+    "charge": 0.00022115,
+    "model": "z-ai/glm-5.3-flash",
+    "status": "settled"
+  },
+  "f77310c73298": {
+    "charge": 0.015928,
+    "model": "anthropic/claude-opus-5.5",
+    "status": "settled"
+  },
+  "f7c78be64da1": {
+    "charge": 0.00268,
+    "model": "openai/gpt-6.1-sol",
+    "status": "settled"
+  },
+  "f7df4a84dc4b": {
+    "charge": 0.01012,
+    "model": "anthropic/claude-opus-5.5",
+    "status": "settled"
+  },
+  "f8286d2dced1": {
+    "charge": 0.0068004,
+    "model": "google/gemini-4-argon",
+    "status": "settled"
+  },
+  "f82a6d3813d0": {
+    "charge": 0.00248,
+    "model": "openai/gpt-6.1-sol",
+    "status": "settled"
+  },
+  "f8582b00705c": {
+    "charge": 0.004334,
+    "model": "openai/gpt-6.1-sol",
+    "status": "settled"
+  },
+  "f8898a241cfc": {
+    "charge": 0.005412,
+    "model": "anthropic/claude-opus-5.5",
+    "status": "settled"
+  },
+  "f97ffb258745": {
+    "charge": 0.0012372,
+    "model": "moonshotai/kimi-k3.1-pro",
+    "status": "settled"
+  },
+  "f9b0e24eb1a7": {
+    "charge": 0.015932,
+    "model": "anthropic/claude-opus-5.5",
+    "status": "settled"
+  },
+  "f9e02c3e7b24": {
+    "charge": 0.0002493,
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "status": "settled"
+  },
+  "fa339d4441a7": {
+    "charge": 0.0007072,
+    "model": "moonshotai/kimi-k3.1-pro",
+    "status": "settled"
+  },
+  "fa4cf187c3a8": {
+    "charge": 0.0002457,
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "status": "settled"
+  },
+  "fb3e2089d327": {
+    "charge": 0.004228,
+    "model": "anthropic/claude-opus-5.5",
+    "status": "settled"
+  },
+  "fb4f5d6aa61f": {
+    "charge": 0.004836,
+    "model": "anthropic/claude-opus-5.5",
+    "status": "settled"
+  },
+  "fb7c64729aab": {
+    "charge": 0.016636,
+    "model": "anthropic/claude-opus-5.5",
+    "status": "settled"
+  },
+  "fc1c2aead5aa": {
+    "charge": 0.005752,
+    "model": "anthropic/claude-opus-5.5",
+    "status": "settled"
+  },
+  "fc77bfc462a8": {
+    "charge": 0.00361,
+    "model": "openai/gpt-6.1-sol",
+    "status": "settled"
+  },
+  "fcbb14c512b2": {
+    "charge": 0.0023184,
+    "model": "google/gemini-4-argon",
+    "status": "settled"
+  },
+  "fd1f84a97846": {
+    "charge": 0.0012492,
+    "model": "moonshotai/kimi-k3.1-pro",
+    "status": "settled"
+  },
+  "fd27cf16822b": {
+    "charge": 0.002658,
+    "model": "openai/gpt-6.1-sol",
+    "status": "settled"
+  },
+  "fdc413da47b7": {
+    "charge": 0.000267,
+    "model": "z-ai/glm-5.3-flash",
+    "status": "settled"
+  },
+  "fe01696eb741": {
+    "charge": 0.002004,
+    "model": "moonshotai/kimi-k3.1-pro",
+    "status": "settled"
+  },
+  "fe0bc7c6fad7": {
+    "charge": 0.00273,
+    "model": "openai/gpt-6.1-sol",
+    "status": "settled"
+  },
+  "fe5bdbc04d2f": {
+    "charge": 0.0062172,
+    "model": "google/gemini-4-argon",
+    "status": "settled"
+  },
+  "fe5dbf0205d6": {
+    "charge": 0.015736,
+    "model": "anthropic/claude-opus-5.5",
+    "status": "settled"
+  },
+  "fe885a4cfd76": {
+    "charge": 0.015532,
+    "model": "anthropic/claude-opus-5.5",
+    "status": "settled"
+  },
+  "ff677bc8b2dc": {
+    "charge": 0.010168,
+    "model": "anthropic/claude-opus-5.5",
+    "status": "settled"
+  },
+  "ff9b04236770": {
+    "charge": 0.0013452,
+    "model": "moonshotai/kimi-k3.1-pro",
+    "status": "settled"
+  },
+  "ffae7e016c8b": {
+    "charge": 0.0069012,
+    "model": "google/gemini-4-argon",
+    "status": "settled"
+  },
+  "ffb993c0c6d4": {
+    "charge": 0.000249768,
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "status": "settled"
+  },
+  "ffbe987bbbc1": {
+    "charge": 0.0002472,
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "status": "settled"
+  },
+  "ffc8a8368891": {
+    "charge": 0.004196,
+    "model": "openai/gpt-6.1-sol",
+    "status": "settled"
+  },
+  "ffcf0779ae39": {
+    "charge": 0.0001992,
+    "model": "z-ai/glm-5.3-flash",
+    "status": "settled"
+  },
+  "fff29e07b7d1": {
+    "charge": 0.013216,
+    "model": "anthropic/claude-opus-5.5",
+    "status": "settled"
+  },
+  "smoke-1/127452e06cf8": {
+    "charge": 0.004782,
+    "model": "openai/gpt-6.1-sol",
+    "status": "settled"
+  },
+  "smoke-1/1778543ba15b": {
+    "charge": 0.0,
+    "model": "google/gemma-4-31b-it:free",
+    "status": "settled"
+  },
+  "smoke-1/22980f68d269": {
+    "charge": 0.0014885994,
+    "model": "deepseek/deepseek-v4.1-flash",
+    "status": "settled"
+  },
+  "smoke-1/55cac76fd864": {
+    "charge": 0.00394354,
+    "model": "qwen/qwen3.8-flash",
+    "status": "settled"
+  },
+  "smoke-1/892a478d02e7": {
+    "charge": 0.017816,
+    "model": "anthropic/claude-opus-5.5",
+    "status": "settled"
+  },
+  "smoke-1/91c30b3deca4": {
+    "charge": 0.0045166,
+    "model": "google/gemini-4-argon",
+    "status": "settled"
+  },
+  "smoke-1/ebb45b3b5152": {
+    "charge": 0.0,
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": "settled"
+  },
+  "smoke-2/127452e06cf8": {
+    "charge": 0.004052,
+    "model": "openai/gpt-6.1-sol",
+    "status": "settled"
+  },
+  "smoke-2/1778543ba15b": {
+    "charge": 0.0,
+    "model": "google/gemma-4-31b-it:free",
+    "status": "settled"
+  },
+  "smoke-2/22980f68d269": {
+    "charge": 0.00638547,
+    "model": "deepseek/deepseek-v4.1-flash",
+    "status": "settled"
+  },
+  "smoke-2/55cac76fd864": {
+    "charge": 0.0,
+    "model": "qwen/qwen3.8-flash",
+    "status": "settled"
+  },
+  "smoke-2/892a478d02e7": {
+    "charge": 0.015116,
+    "model": "anthropic/claude-opus-5.5",
+    "status": "settled"
+  },
+  "smoke-2/91c30b3deca4": {
+    "charge": 0.007632,
+    "model": "google/gemini-4-argon",
+    "status": "settled"
+  },
+  "smoke-2/ebb45b3b5152": {
+    "charge": 0.0,
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": "settled"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "anchor_counts": [
+    0,
+    1,
+    3,
+    5
+  ],
+  "core_models": [
+    "anthropic/claude-opus-5",
+    "openai/gpt-5.6-sol",
+    "qwen/qwen3.8-max-0902",
+    "google/gemini-3.1-pro-preview"
+  ],
+  "datasets": [
+    "mackenzie",
+    "pdd"
+  ],
+  "error_model": "openai/gpt-5.6-sol",
+  "prompt_sha256": {
+    "error:mackenzie:k0:v1": "a12c4468e748893890c52bd212d6bd3a59a3697491ccb869b514f8c3e14a2e4a",
+    "error:mackenzie:k0:v2": "45074910db96c2508c258074d7bc5d0d8d7e131674e4a04ba3e276ba4433bdaa",
+    "rq3:pdd:natural_language": "22472310a0c3afc1c23e4022a7e9dac2f53ca2a485a0f43c6baae1412e4121cf",
+    "rq3:pdd:rendered_interface": "76ebdfdba00246aed08e454d096fe130884e129f27bfd157236db6042e926594",
+    "rq3:pdd:structured": "2a8cd8e3922d446fdd82743aebe5596f5537578f9f5161384983e412417f8909",
+    "time:mackenzie:k0:v1": "ab1e38f8820fb72ff155302772fbf6bc817d0703b1933d7a33f090fd3e39f8de",
+    "time:mackenzie:k0:v2": "6836db6d8da22be70327ef31628143bafc1457b5cc7ef414cd04e7292ed8e732",
+    "time:mackenzie:k1:v1": "16e2ed7e5fb0cd0c138a63093f9edded3ce5d7bfa139a8fd0f5ea344576d0380",
+    "time:mackenzie:k1:v2": "2012d4c4a17936ec6658f85d95f162aa75029f3ad672585490c6709075cf0332",
+    "time:mackenzie:k3:v1": "4abff0ee0179dc8c5806546b81ac35bbdbc45dffa64320f5d27859626bca7902",
+    "time:mackenzie:k3:v2": "98edbebeda9d86c76cd641c42f14aef35381e847a5b825326a8936ab0e289a00",
+    "time:mackenzie:k5:v1": "2a6f0196b29cb6172bf4326ad2ef5f8cd796d6b8f80f9dbeb8dde4e4d7b75c85",
+    "time:mackenzie:k5:v2": "a34959e4be91490c7d6b34134b74cb6c983147d62a0da3cae51c9d65768c06d4",
+    "time:pdd:k0:v1": "9f872f9647393f04c1e58e7d9d350f367fd5d3aac1d86de7e7a9452fa3375530",
+    "time:pdd:k0:v2": "0865b70a32ebb3ddcbb685027cd1bd91de8e7323d2c3b56c61b79f2891d96062",
+    "time:pdd:k1:v1": "7115383efcbf35005aab07273beee9f61a7beccf73e1c8ce345d856763d30302",
+    "time:pdd:k1:v2": "120b2730051afe4be935dc84ad6e1548974f8a0e09c33692b6ee9788ac9f6cfb",
+    "time:pdd:k3:v1": "87a10ae72273e0383c8a21d98e2d811a0031837909eec50942bf6cd20355b9da",
+    "time:pdd:k3:v2": "33c929dfeef0d7a11a0c09408b8366769a8bec446a1ef0c8af63a02c1a13c212",
+    "time:pdd:k5:v1": "91068f3a53165e6bb5cc153a819c0b6c6e18cf9b69860b05f5deefd34b940d02",
+    "time:pdd:k5:v2": "466c5f7e734cb6190a1e6a79582f5f66ccccba7e7e7a517ecf92795a36ba273c"
+  },
+  "prompt_versions": [
+    "v1",
+    "v2"
+  ],
+  "protocol_version": 2,
+  "repeats": 3,
+  "vision_model": "openai/gpt-5.6-sol"
+}

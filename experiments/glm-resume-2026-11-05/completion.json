@@ -1,0 +1,26 @@
+{
+  "finished_at": "2026-11-06T00:35:11.208321+00:00",
+  "run_exit_code": 0,
+  "analysis_exit_code": 0,
+  "status": {
+    "complete": false,
+    "expected_calls": 915,
+    "remaining_cells": 70,
+    "scope": {
+      "collected_phone_excluding": 144,
+      "collected_phone_including": 144,
+      "collected_trackpad_excluding": 144,
+      "collected_trackpad_including": 144,
+      "error": 6,
+      "mackenzie": 144,
+      "offgrid": 36,
+      "pdd": 144,
+      "rq3": 9
+    },
+    "spent_or_reserved": 3.5106656598,
+    "successful_cells": 845
+  },
+  "message": "Benchmark stopped at 845/915 cells. Failed models remain paused.",
+  "notification_exit_code": 0,
+  "notification_error": ""
+}

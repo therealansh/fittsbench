@@ -1,0 +1,30 @@
+[project]
+name = "fittsbench"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = [
+    "numpy>=1.26",
+    "scipy>=1.11",
+    "pandas>=2.1",
+    "matplotlib>=3.8",
+]
+
+[project.optional-dependencies]
+# Only `make llm` needs a provider SDK. The whole reproduction path -
+# `make data`, `make splits`, `make gates`, `make all`, `make test` - runs
+# without either of these.
+llm = ["anthropic>=0.40", "openai>=1.40"]
+dev = ["pytest>=8.0"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+# Stated explicitly. The repository has several top-level directories
+# (tests, scripts, web, data, results, runs) beside the package, which makes
+# setuptools' flat-layout auto-discovery ambiguous and fails the install.
+[tool.setuptools.packages.find]
+include = ["fittsbench*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

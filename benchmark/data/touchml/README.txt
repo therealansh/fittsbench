@@ -1,0 +1,1 @@
+To easily load this database within the Python toolkit, please copy the touchesDB.sqlite file from this folder to: TouchML/Toolkit/python/TouchML/data/

@@ -1,0 +1,225 @@
+{
+  "geometry": [
+    {
+      "cond_id": "ID2_D212",
+      "distance": 212.0,
+      "distance_px": 765.0,
+      "geom_units": "mm",
+      "id_shannon": 2.001021377062759,
+      "nominal_id": 2.0,
+      "width": 70.6,
+      "width_px": 255.0
+    },
+    {
+      "cond_id": "ID2_D353",
+      "distance": 353.0,
+      "distance_px": 1275.0,
+      "geom_units": "mm",
+      "id_shannon": 1.996940200250942,
+      "nominal_id": 2.0,
+      "width": 118.0,
+      "width_px": 425.0
+    },
+    {
+      "cond_id": "ID4_D212",
+      "distance": 212.0,
+      "distance_px": 765.0,
+      "geom_units": "mm",
+      "id_shannon": 4.003193924352735,
+      "nominal_id": 4.0,
+      "width": 14.1,
+      "width_px": 51.0
+    },
+    {
+      "cond_id": "ID4_D353",
+      "distance": 353.0,
+      "distance_px": 1275.0,
+      "geom_units": "mm",
+      "id_shannon": 4.00191720299429,
+      "nominal_id": 4.0,
+      "width": 23.5,
+      "width_px": 85.0
+    },
+    {
+      "cond_id": "ID6_D212",
+      "distance": 212.0,
+      "distance_px": 765.0,
+      "geom_units": "mm",
+      "id_shannon": 6.019155278672506,
+      "nominal_id": 6.0,
+      "width": 3.32,
+      "width_px": 12.0
+    },
+    {
+      "cond_id": "ID6_D353",
+      "distance": 353.0,
+      "distance_px": 1275.0,
+      "geom_units": "mm",
+      "id_shannon": 6.016104293605884,
+      "nominal_id": 6.0,
+      "width": 5.54,
+      "width_px": 20.0
+    },
+    {
+      "cond_id": "ID8_D212",
+      "distance": 212.0,
+      "distance_px": 765.0,
+      "geom_units": "mm",
+      "id_shannon": 8.002374472165224,
+      "nominal_id": 8.0,
+      "width": 0.83,
+      "width_px": 3.0
+    },
+    {
+      "cond_id": "ID8_D353",
+      "distance": 353.0,
+      "distance_px": 1275.0,
+      "geom_units": "mm",
+      "id_shannon": 8.004485108168133,
+      "nominal_id": 8.0,
+      "width": 1.38,
+      "width_px": 5.0
+    }
+  ],
+  "model_id": "anthropic/claude-opus-5.5",
+  "model_params": {
+    "budget_charge": 0.016808,
+    "request": {
+      "max_tokens": 8192,
+      "messages": [
+        {
+          "content": "You are estimating human pointing performance in a controlled experiment.\nDevice: mouse, constant gain 4.36, cursor constrained to horizontal movement.\nInstruction: click the targets as fast as possible while maintaining an error rate below 5%.\n\nMeasured results from the same experiment, for calibration:\n- id ID2_D212\n  Target-centre distance: 212 mm\n  Target width: 70.6 mm\n  measured: 449.85 ms\n- id ID4_D212\n  Target-centre distance: 212 mm\n  Target width: 14.1 mm\n  measured: 894.269 ms\n- id ID6_D212\n  Target-centre distance: 212 mm\n  Target width: 3.32 mm\n  measured: 1230.02 ms\n\nPredict the mean time in milliseconds to complete one selection for each of the following conditions.\n- id ID2_D353\n  Target-centre distance: 353 mm\n  Target width: 118 mm\n- id ID4_D353\n  Target-centre distance: 353 mm\n  Target width: 23.5 mm\n- id ID6_D353\n  Target-centre distance: 353 mm\n  Target width: 5.54 mm\n- id ID8_D212\n  Target-centre distance: 212 mm\n  Target width: 0.83 mm\n- id ID8_D353\n  Target-centre distance: 353 mm\n  Target width: 1.38 mm\n\nRespond with JSON only. No prose, no code fences.\n{\"predictions\":[{\"cond_id\":\"<id>\",\"time_ms\":<number>}, ...]} with exactly 5 entries, one per condition id given above.",
+          "role": "user"
+        }
+      ],
+      "model": "anthropic/claude-opus-5.5",
+      "provider": {
+        "allow_fallbacks": false,
+        "max_price": {
+          "completion": 20.0,
+          "prompt": 4.0
+        },
+        "only": [
+          "anthropic"
+        ]
+      },
+      "reasoning": {
+        "effort": "low",
+        "exclude": true
+      },
+      "response_format": {
+        "type": "json_object"
+      }
+    },
+    "response": {
+      "choices": [
+        {
+          "finish_reason": "stop",
+          "index": 0,
+          "logprobs": null,
+          "message": {
+            "content": "Approach: fit Fitts' law, MT = a + b\u00b7ID with ID = log2(D/W + 1), to the three calibration points, then adjust for distance and very small widths.\n\n**Calibration IDs (D = 212 mm)**\n- W = 70.6: D/W = 3.003, so ID = log2(4.003) = 2.0; measured 449.85 ms.\n- W = 14.1: D/W = 15.04, so ID = 4.0; measured 894.3 ms.\n- W = 3.32: D/W = 63.9, so ID = 6.0; measured 1230 ms.\n\n**Slope**\n- From ID 2 to 4 the slope is 222 ms/bit; from ID 4 to 6 it is 168 ms/bit.\n- The curve is concave, so the slope flattens at higher IDs.\n- A least-squares fit gives a slope of about 195 ms/bit and an intercept of about 72 ms.\n\n**Distance adjustment (D = 353 mm)**\n- The D353 conditions have the same IDs as their D212 counterparts.\n- Pure Fitts' law would give the same times, but longer distances usually add a little time at equal ID.\n- I assume a small increase of about 3\u20135%.\n\n**ID 8 (D = 212 mm)**\n- Extending the ID 4\u20136 slope of 168 ms/bit gives about 1566 ms.\n- A 0.83 mm target is likely limited by motor precision with a mouse at gain 4.36.\n- I therefore add time and estimate about 1650 ms.\n- For D = 353 mm I estimate about 1700 ms.\n\n**Predictions**\n- ID2_D353: 470 ms\n- ID4_D353: 925 ms\n- ID6_D353: 1270 ms\n- ID8_D212: 1650 ms\n- ID8_D353: 1700 ms\n\n{\"predictions\":[{\"cond_id\":\"ID2_D353\",\"time_ms\":470},{\"cond_id\":\"ID4_D353\",\"time_ms\":925},{\"cond_id\":\"ID6_D353\",\"time_ms\":1270},{\"cond_id\":\"ID8_D212\",\"time_ms\":1650},{\"cond_id\":\"ID8_D353\",\"time_ms\":1700}]}",
+            "refusal": null,
+            "role": "assistant"
+          },
+          "native_finish_reason": "end_turn"
+        }
+      ],
+      "created": 1793920044,
+      "id": "gen-1793920044-LrpBtOpyvAQpbTFdu84J",
+      "model": "anthropic/claude-opus-5.5",
+      "object": "chat.completion",
+      "provider": "Anthropic",
+      "service_tier": "default",
+      "system_fingerprint": null,
+      "usage": {
+        "completion_tokens": 733,
+        "completion_tokens_details": {
+          "audio_tokens": 0,
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+        },
+        "cost": 0.016808,
+        "cost_details": {
+          "upstream_inference_completions_cost": 0.01466,
+          "upstream_inference_cost": 0.016808,
+          "upstream_inference_prompt_cost": 0.002148
+        },
+        "is_byok": false,
+        "prompt_tokens": 537,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "video_tokens": 0
+        },
+        "total_tokens": 1270
+      }
+    },
+    "served_model": "anthropic/claude-opus-5.5",
+    "served_provider": "Anthropic"
+  },
+  "note": "Valid prediction JSON extracted from surrounding text; raw response retained.",
+  "parse_status": "ok",
+  "predictions": [
+    {
+      "cond_id": "ID2_D353",
+      "value": 470.0
+    },
+    {
+      "cond_id": "ID4_D353",
+      "value": 925.0
+    },
+    {
+      "cond_id": "ID6_D353",
+      "value": 1270.0
+    },
+    {
+      "cond_id": "ID8_D212",
+      "value": 1650.0
+    },
+    {
+      "cond_id": "ID8_D353",
+      "value": 1700.0
+    }
+  ],
+  "provider": "openrouter",
+  "raw_text": "Approach: fit Fitts' law, MT = a + b\u00b7ID with ID = log2(D/W + 1), to the three calibration points, then adjust for distance and very small widths.\n\n**Calibration IDs (D = 212 mm)**\n- W = 70.6: D/W = 3.003, so ID = log2(4.003) = 2.0; measured 449.85 ms.\n- W = 14.1: D/W = 15.04, so ID = 4.0; measured 894.3 ms.\n- W = 3.32: D/W = 63.9, so ID = 6.0; measured 1230 ms.\n\n**Slope**\n- From ID 2 to 4 the slope is 222 ms/bit; from ID 4 to 6 it is 168 ms/bit.\n- The curve is concave, so the slope flattens at higher IDs.\n- A least-squares fit gives a slope of about 195 ms/bit and an intercept of about 72 ms.\n\n**Distance adjustment (D = 353 mm)**\n- The D353 conditions have the same IDs as their D212 counterparts.\n- Pure Fitts' law would give the same times, but longer distances usually add a little time at equal ID.\n- I assume a small increase of about 3\u20135%.\n\n**ID 8 (D = 212 mm)**\n- Extending the ID 4\u20136 slope of 168 ms/bit gives about 1566 ms.\n- A 0.83 mm target is likely limited by motor precision with a mouse at gain 4.36.\n- I therefore add time and estimate about 1650 ms.\n- For D = 353 mm I estimate about 1700 ms.\n\n**Predictions**\n- ID2_D353: 470 ms\n- ID4_D353: 925 ms\n- ID6_D353: 1270 ms\n- ID8_D212: 1650 ms\n- ID8_D353: 1700 ms\n\n{\"predictions\":[{\"cond_id\":\"ID2_D353\",\"time_ms\":470},{\"cond_id\":\"ID4_D353\",\"time_ms\":925},{\"cond_id\":\"ID6_D353\",\"time_ms\":1270},{\"cond_id\":\"ID8_D212\",\"time_ms\":1650},{\"cond_id\":\"ID8_D353\",\"time_ms\":1700}]}",
+  "spec": {
+    "anchor_cond_ids": [
+      "ID6_D212",
+      "ID2_D212",
+      "ID4_D212"
+    ],
+    "attempt": 1,
+    "cell_id": "fd58ef028028",
+    "dataset": "pdd",
+    "image_hashes": [],
+    "image_paths": [],
+    "model": "anthropic/claude-opus-5.5",
+    "n_anchors": 3,
+    "prompt": "You are estimating human pointing performance in a controlled experiment.\nDevice: mouse, constant gain 4.36, cursor constrained to horizontal movement.\nInstruction: click the targets as fast as possible while maintaining an error rate below 5%.\n\nMeasured results from the same experiment, for calibration:\n- id ID2_D212\n  Target-centre distance: 212 mm\n  Target width: 70.6 mm\n  measured: 449.85 ms\n- id ID4_D212\n  Target-centre distance: 212 mm\n  Target width: 14.1 mm\n  measured: 894.269 ms\n- id ID6_D212\n  Target-centre distance: 212 mm\n  Target width: 3.32 mm\n  measured: 1230.02 ms\n\nPredict the mean time in milliseconds to complete one selection for each of the following conditions.\n- id ID2_D353\n  Target-centre distance: 353 mm\n  Target width: 118 mm\n- id ID4_D353\n  Target-centre distance: 353 mm\n  Target width: 23.5 mm\n- id ID6_D353\n  Target-centre distance: 353 mm\n  Target width: 5.54 mm\n- id ID8_D212\n  Target-centre distance: 212 mm\n  Target width: 0.83 mm\n- id ID8_D353\n  Target-centre distance: 353 mm\n  Target width: 1.38 mm\n\nRespond with JSON only. No prose, no code fences.\n{\"predictions\":[{\"cond_id\":\"<id>\",\"time_ms\":<number>}, ...]} with exactly 5 entries, one per condition id given above.",
+    "prompt_version": "v1",
+    "protocol_version": 4,
+    "repeat": 3,
+    "representation": "text",
+    "run_id": "e70920a998c6",
+    "scored_cond_ids": [
+      "ID2_D353",
+      "ID4_D353",
+      "ID6_D353",
+      "ID8_D212",
+      "ID8_D353"
+    ],
+    "split_seed": 518,
+    "task": "time",
+    "time_var": "pdd_click_to_click"
+  },
+  "time_base_provenance": "inherited: PD-Dataset.pickle carries processed-data indices with no timestamp column, so 2 ms per index comes from Mueller et al. (2017), where 1,000 Hz acquisition is downsampled to 500 Hz. Not re-measured.",
+  "timestamp_utc": "2026-11-05T23:07:32.071369+00:00",
+  "usage": {
+    "completion_tokens": 733,
+    "latency_ms": 7162.038124981336,
+    "prompt_tokens": 537
+  }
+}

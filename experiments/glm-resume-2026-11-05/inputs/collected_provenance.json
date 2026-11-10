@@ -1,0 +1,166 @@
+{
+  "aggregation": "Mean sessions within participant, then equal participant weight within device. Mixed postures retained.",
+  "inclusion": "All recorded attempts, including misses; practice excluded. Legacy, pilot and study pooled.",
+  "participants_note": "Counts within devices are not an overall count of unique people.",
+  "pilot_identity": "P-PJGQPK and P-1DOFVN belong to the same person on different devices.",
+  "protocol_note": "Collectors differ in practice and validated starting presses; original metadata retained.",
+  "sessions": [
+    {
+      "attempts": 90,
+      "collection_purpose": "study",
+      "device": "trackpad",
+      "participant_id": "P-000002",
+      "posture": "seated",
+      "schema_version": 2,
+      "session_id": "2026-11-05T14:54:19.068Z"
+    },
+    {
+      "attempts": 90,
+      "collection_purpose": "study",
+      "device": "phone",
+      "participant_id": "P-16BBPE",
+      "posture": "one_hand_thumb",
+      "schema_version": 2,
+      "session_id": "2026-11-05T19:36:59.498Z"
+    },
+    {
+      "attempts": 90,
+      "collection_purpose": "pilot",
+      "device": "trackpad",
+      "participant_id": "P-1DOFVN",
+      "posture": "seated",
+      "schema_version": 2,
+      "session_id": "2026-11-05T00:47:54.225Z"
+    },
+    {
+      "attempts": 90,
+      "collection_purpose": "study",
+      "device": "phone",
+      "participant_id": "P-1EQZQS",
+      "posture": "one_hand_thumb",
+      "schema_version": 2,
+      "session_id": "2026-11-05T14:39:07.858Z"
+    },
+    {
+      "attempts": 90,
+      "collection_purpose": "study",
+      "device": "trackpad",
+      "participant_id": "P-1GJN7I",
+      "posture": "seated",
+      "schema_version": 2,
+      "session_id": "2026-11-05T22:08:56.421Z"
+    },
+    {
+      "attempts": 90,
+      "collection_purpose": "study",
+      "device": "phone",
+      "participant_id": "P-1QAZZJ",
+      "posture": "two_hands_index",
+      "schema_version": 2,
+      "session_id": "2026-11-05T14:40:45.449Z"
+    },
+    {
+      "attempts": 90,
+      "collection_purpose": "study",
+      "device": "trackpad",
+      "participant_id": "P-1YSXKR",
+      "posture": "seated",
+      "schema_version": 2,
+      "session_id": "2026-11-05T22:11:37.800Z"
+    },
+    {
+      "attempts": 90,
+      "collection_purpose": "study",
+      "device": "trackpad",
+      "participant_id": "P-2V8QQQ",
+      "posture": "seated",
+      "schema_version": 2,
+      "session_id": "2026-11-05T02:04:25.060Z"
+    },
+    {
+      "attempts": 90,
+      "collection_purpose": "study",
+      "device": "trackpad",
+      "participant_id": "P-8BJOUG",
+      "posture": "standing",
+      "schema_version": 2,
+      "session_id": "2026-11-05T01:49:39.645Z"
+    },
+    {
+      "attempts": 90,
+      "collection_purpose": "study",
+      "device": "trackpad",
+      "participant_id": "P-MK62RW",
+      "posture": "seated",
+      "schema_version": 2,
+      "session_id": "2026-11-05T01:47:37.631Z"
+    },
+    {
+      "attempts": 90,
+      "collection_purpose": "pilot",
+      "device": "phone",
+      "participant_id": "P-PJGQPK",
+      "posture": "one_hand_thumb",
+      "schema_version": 2,
+      "session_id": "2026-11-05T00:51:19.243Z"
+    },
+    {
+      "attempts": 90,
+      "collection_purpose": "legacy",
+      "device": "phone",
+      "participant_id": "P-000001",
+      "posture": "one_hand_thumb",
+      "schema_version": 1,
+      "session_id": "2026-09-07T03:13:15.374Z"
+    },
+    {
+      "attempts": 90,
+      "collection_purpose": "legacy",
+      "device": "trackpad",
+      "participant_id": "P-11NCU5",
+      "posture": "seated",
+      "schema_version": 1,
+      "session_id": "2026-09-07T23:41:40.941Z"
+    },
+    {
+      "attempts": 90,
+      "collection_purpose": "legacy",
+      "device": "phone",
+      "participant_id": "P-1KZWIK",
+      "posture": "one_hand_thumb",
+      "schema_version": 1,
+      "session_id": "2026-09-07T17:29:39.470Z"
+    },
+    {
+      "attempts": 90,
+      "collection_purpose": "legacy",
+      "device": "phone",
+      "participant_id": "P-1NM8IR",
+      "posture": "one_hand_thumb",
+      "schema_version": 1,
+      "session_id": "2026-09-07T23:35:28.163Z"
+    },
+    {
+      "attempts": 90,
+      "collection_purpose": "legacy",
+      "device": "trackpad",
+      "participant_id": "P-1QI4C8",
+      "posture": "seated",
+      "schema_version": 1,
+      "session_id": "2026-09-07T03:02:39.583Z"
+    },
+    {
+      "attempts": 90,
+      "collection_purpose": "legacy",
+      "device": "phone",
+      "participant_id": "P-KE006O",
+      "posture": "one_hand_thumb",
+      "schema_version": 1,
+      "session_id": "2026-09-08T05:06:36.059Z"
+    }
+  ],
+  "sources": {
+    "data/comparisons/excluding-P-1GJN7I.json": "4770423ae209a85a8a9acecd56a0d593c28a5c2f67c083b800cdf2119f4776ef",
+    "data/comparisons/including-P-1GJN7I.json": "6b6bcb0a31acb6026dfd4de8887885366e7d32634c2244fae2de83c9421c6e2e"
+  }
+}

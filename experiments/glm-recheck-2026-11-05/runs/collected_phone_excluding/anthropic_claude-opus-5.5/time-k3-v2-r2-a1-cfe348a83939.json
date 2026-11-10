@@ -1,0 +1,204 @@
+{
+  "geometry": [
+    {
+      "cond_id": "A32W12",
+      "distance": 32.0,
+      "distance_px": NaN,
+      "geom_units": "mm",
+      "id_shannon": 1.874469117916141,
+      "nominal_id": NaN,
+      "width": 12.0,
+      "width_px": NaN
+    },
+    {
+      "cond_id": "A32W4",
+      "distance": 32.0,
+      "distance_px": NaN,
+      "geom_units": "mm",
+      "id_shannon": 3.169925001442312,
+      "nominal_id": NaN,
+      "width": 4.0,
+      "width_px": NaN
+    },
+    {
+      "cond_id": "A32W8",
+      "distance": 32.0,
+      "distance_px": NaN,
+      "geom_units": "mm",
+      "id_shannon": 2.321928094887362,
+      "nominal_id": NaN,
+      "width": 8.0,
+      "width_px": NaN
+    },
+    {
+      "cond_id": "A48W12",
+      "distance": 48.0,
+      "distance_px": NaN,
+      "geom_units": "mm",
+      "id_shannon": 2.321928094887362,
+      "nominal_id": NaN,
+      "width": 12.0,
+      "width_px": NaN
+    },
+    {
+      "cond_id": "A48W4",
+      "distance": 48.0,
+      "distance_px": NaN,
+      "geom_units": "mm",
+      "id_shannon": 3.700439718141092,
+      "nominal_id": NaN,
+      "width": 4.0,
+      "width_px": NaN
+    },
+    {
+      "cond_id": "A48W8",
+      "distance": 48.0,
+      "distance_px": NaN,
+      "geom_units": "mm",
+      "id_shannon": 2.807354922057604,
+      "nominal_id": NaN,
+      "width": 8.0,
+      "width_px": NaN
+    }
+  ],
+  "model_id": "anthropic/claude-opus-5.5",
+  "model_params": {
+    "budget_charge": 0.00772,
+    "request": {
+      "max_tokens": 8192,
+      "messages": [
+        {
+          "content": "Estimate human intervals for:\n- id A32W4\n  Target-centre distance: 32 mm\n  Target width: 4 mm\n- id A32W8\n  Target-centre distance: 32 mm\n  Target width: 8 mm\n- id A48W12\n  Target-centre distance: 48 mm\n  Target width: 12 mm\nBrowser reciprocal horizontal pointing. Device: phone. Posture: one_hand_thumb: 7 sessions; two_hands_index: 1 sessions. Dimensions are physical millimetres; target height is 24 mm. Tap or click alternating targets as quickly and accurately as possible. Predict the participant-weighted mean recorded pointing-task interval in milliseconds, including hits and misses. The active target switches after each recorded attempt. The pooled sample combines collector versions; the revised version adds practice and requires a correct starting press. Recorded intervals use successive pointerdown handlers; historical event boundaries are not independently verified. Practice and starting presses are excluded; recorded interruptions are retained.\nMeasured results from the same experiment, for calibration:\n- id A32W12\n  Target-centre distance: 32 mm\n  Target width: 12 mm\n  measured: 470.778 ms\n- id A48W4\n  Target-centre distance: 48 mm\n  Target width: 4 mm\n  measured: 546.311 ms\n- id A48W8\n  Target-centre distance: 48 mm\n  Target width: 8 mm\n  measured: 663.26 ms\n\n\nReturn only JSON: {\"predictions\":[{\"cond_id\":\"...\",\"time_ms\":123.4}]}. Include each requested condition exactly once, with a finite positive time.",
+          "role": "user"
+        }
+      ],
+      "model": "anthropic/claude-opus-5.5",
+      "provider": {
+        "allow_fallbacks": false,
+        "max_price": {
+          "completion": 20.0,
+          "prompt": 4.0
+        },
+        "only": [
+          "anthropic"
+        ]
+      },
+      "reasoning": {
+        "effort": "low",
+        "exclude": true
+      },
+      "response_format": {
+        "type": "json_object"
+      }
+    },
+    "response": {
+      "choices": [
+        {
+          "finish_reason": "stop",
+          "index": 0,
+          "logprobs": null,
+          "message": {
+            "content": "{\"predictions\":[{\"cond_id\":\"A32W4\",\"time_ms\":545.0},{\"cond_id\":\"A32W8\",\"time_ms\":535.0},{\"cond_id\":\"A48W12\",\"time_ms\":565.0}]}",
+            "reasoning_details": [
+              {
+                "format": "anthropic-claude-v1",
+                "index": 0,
+                "signature": "CAQS0AcKEAgTGAI4AUIIdGhpbmtpbmcSDEYhdwQcTTL2OiidCxoMxUHxehVkMTGH2K8tIjD7hF57H51id93Fo9LKnn01prXhCDCMk/hfvQvh2Fu0WTZuauhkSw/1OiodcpS6+M4q7QatVWU9HNEvMcYZc3/T5MUJi4sIpdofsk1BGDCM6Ycdbg1rqhgXmGOOhTUgeHxQ89c1ZRgbNUwMBbT8Ck5FwIxri2GuiLlazHgZ0T6ISjViJBrSz3Oz1We5u02w+9FIBp2G7k/xKMf80X7L88TdrkdkWt5TP2rjKJdYTgTS/HyLjZ3nNULs9bJlNQDlTwqTvcjMrpe0VZyeid9z7pNZjUBLfX2J5zSvnulYoaxVoWkkD/QJRvAr4fY8RkCoJ+gNTt91FqYCTulMQa/WKv4oek8hWLexD2ZKtMwm/PpO6cw5hBXgTz0a0S1hpZpMPcTzzR/NFepSBGfJhHNefvcvZjyT2l8+GraYtHNIKQ6j+P1RR++jiB2PSyiNCOXwU7Sg7dWfHt/U/UfqdUK44bze8kRlz79DLv8F4pM0LnpS6m8Hc0QtBLRoHFqhfm1+jvldju+cR8K9eEtiZyufCen5Auile0rJ6NaclRfNEc2s2QQaN36KhXIrJL07E+gic5qP8430FSQ0IOLzIeAvfEAKfT2NUKlon2acQ0u6epB0RQnSVEzjmCe5gQU+Q6/4fJQnXUrOiEU2Sov41JQVopKCL+sdOx3nBIO3OWTocu7Q/loTTlopTmvyHgCRITuPrYhzDSnDzZviyzJvef5waFNfp7/g6IMWl56NcZHvYhORGspaB0O0VPDSPtNuW3Fo4/NDNwegxDKIwbq9MfxpSJd+s/9b/DtWlxJTbqAOsFcTmR+z5E2BcU23a5y6u+I2PXjPFycU4CsZ64UK1YLZLSG8vVK7LqyhWBScKFKHQ93viplNMHe4WVdhYfQS58GAmiJI1uiU7j3jSYEBAkOPYs4o6/sL4GD1QeScOhvTTsh6RI2FHVGNVTTJG0+DuWKaiWWzHPYPDEsvcYkMkZmNLsmBf2zahBSUaIk3CCXQRn192WVsPpHw35PWhlO0LgwWo0nG87b8x3srhfMcQLtxllAzV0OGfznnHqOvqfPKr8trZ07bf5oyjC/DOjVHMHrd/uhFb/DpUwx7QmPWk2UMC9L2F0wPGIKQKenB9sk9Asvhr2kGU5k+OrwqCz7nYlVR4ip0QKGmp1az89PRtMCDCyn72xet2qGrOsX5/0ZaUoR8oBa6uqbcI+4eoSBS19XEPKK9ibANpxEPg/VX1pJFYWTuGAE=.eyJlbmRwb2ludF9zbHVnIjoiYW50aHJvcGljL2NsYXVkZS1vcHVzLTUuNS0yMDI2MDkyMXxhbnRocm9waWMifQ",
+                "text": "I'm checking the calibration numbers, which look inconsistent since A48W4 comes out lower than A48W8, and I'm computing the index of difficulty for each target and width combination. The data seems noisy, and I'm wondering whether misses on the small targets are making the fast intervals look better than they are, so I'm starting to average the results.\n\nI'm averaging the 48-target results to about 605, then making predictions for the 32 and 48 target combinations with the narrower widths.\n\n",
+                "type": "reasoning.text"
+              }
+            ],
+            "refusal": null,
+            "role": "assistant"
+          },
+          "native_finish_reason": "end_turn"
+        }
+      ],
+      "created": 1793919869,
+      "id": "gen-1793919869-iZaDm5FdgI6uroMFU2cg",
+      "model": "anthropic/claude-opus-5.5",
+      "object": "chat.completion",
+      "provider": "Anthropic",
+      "service_tier": "default",
+      "system_fingerprint": null,
+      "usage": {
+        "completion_tokens": 273,
+        "completion_tokens_details": {
+          "audio_tokens": 0,
+          "image_tokens": 0,
+          "reasoning_tokens": 196
+        },
+        "cost": 0.00772,
+        "cost_details": {
+          "upstream_inference_completions_cost": 0.00546,
+          "upstream_inference_cost": 0.00772,
+          "upstream_inference_prompt_cost": 0.00226
+        },
+        "is_byok": false,
+        "prompt_tokens": 565,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "video_tokens": 0
+        },
+        "total_tokens": 838
+      }
+    },
+    "served_model": "anthropic/claude-opus-5.5",
+    "served_provider": "Anthropic"
+  },
+  "note": "",
+  "parse_status": "ok",
+  "predictions": [
+    {
+      "cond_id": "A32W4",
+      "value": 545.0
+    },
+    {
+      "cond_id": "A32W8",
+      "value": 535.0
+    },
+    {
+      "cond_id": "A48W12",
+      "value": 565.0
+    }
+  ],
+  "provider": "openrouter",
+  "raw_text": "{\"predictions\":[{\"cond_id\":\"A32W4\",\"time_ms\":545.0},{\"cond_id\":\"A32W8\",\"time_ms\":535.0},{\"cond_id\":\"A48W12\",\"time_ms\":565.0}]}",
+  "spec": {
+    "anchor_cond_ids": [
+      "A48W8",
+      "A32W12",
+      "A48W4"
+    ],
+    "attempt": 1,
+    "cell_id": "4be280ce044b",
+    "dataset": "collected_phone_excluding",
+    "image_hashes": [],
+    "image_paths": [],
+    "model": "anthropic/claude-opus-5.5",
+    "n_anchors": 3,
+    "prompt": "Estimate human intervals for:\n- id A32W4\n  Target-centre distance: 32 mm\n  Target width: 4 mm\n- id A32W8\n  Target-centre distance: 32 mm\n  Target width: 8 mm\n- id A48W12\n  Target-centre distance: 48 mm\n  Target width: 12 mm\nBrowser reciprocal horizontal pointing. Device: phone. Posture: one_hand_thumb: 7 sessions; two_hands_index: 1 sessions. Dimensions are physical millimetres; target height is 24 mm. Tap or click alternating targets as quickly and accurately as possible. Predict the participant-weighted mean recorded pointing-task interval in milliseconds, including hits and misses. The active target switches after each recorded attempt. The pooled sample combines collector versions; the revised version adds practice and requires a correct starting press. Recorded intervals use successive pointerdown handlers; historical event boundaries are not independently verified. Practice and starting presses are excluded; recorded interruptions are retained.\nMeasured results from the same experiment, for calibration:\n- id A32W12\n  Target-centre distance: 32 mm\n  Target width: 12 mm\n  measured: 470.778 ms\n- id A48W4\n  Target-centre distance: 48 mm\n  Target width: 4 mm\n  measured: 546.311 ms\n- id A48W8\n  Target-centre distance: 48 mm\n  Target width: 8 mm\n  measured: 663.26 ms\n\n\nReturn only JSON: {\"predictions\":[{\"cond_id\":\"...\",\"time_ms\":123.4}]}. Include each requested condition exactly once, with a finite positive time.",
+    "prompt_version": "v2",
+    "protocol_version": 4,
+    "repeat": 2,
+    "representation": "text",
+    "run_id": "cfe348a83939",
+    "scored_cond_ids": [
+      "A32W4",
+      "A32W8",
+      "A48W12"
+    ],
+    "split_seed": 518,
+    "task": "time",
+    "time_var": "recorded_pointing_task_interval"
+  },
+  "time_base_provenance": "",
+  "timestamp_utc": "2026-11-05T23:04:33.655413+00:00",
+  "usage": {
+    "completion_tokens": 273,
+    "latency_ms": 3848.592291935347,
+    "prompt_tokens": 565
+  }
+}

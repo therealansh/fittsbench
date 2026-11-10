@@ -1,0 +1,61 @@
+{
+  "audit": {
+    "passed": true,
+    "frozen_hashes_verified": 4575,
+    "cells": 915,
+    "complete_three_repeat_configurations": 305,
+    "prediction_rows": 5568,
+    "primary_score_rows_recomputed": 372,
+    "same_anchor_fitts_rows_recomputed": 144,
+    "normalized_id_prefix_run_ids": [
+      "790195802550"
+    ],
+    "total_ledger_charge_usd": 3.5832309698,
+    "historical_status_caveat": "Deduplicated by run_id, latest archived version. Offline reparsing can change status; HTTP retries need separate logs. Not an attempt-level API failure rate.",
+    "source_sha256": {
+      "experiments/glm-recheck-2026-11-07/manifest.json": "bfc71256837fed87b613628a4e282671bda083d9298d7885a11dc457898b5923",
+      "experiments/glm-recheck-2026-11-07/results/predictions.csv": "c92f963b803b85a24f227c4080f929def8749056a91779c007d6e32161833c16"
+    },
+    "touchml_taps_verified": 153600,
+    "collected_condition_means_recomputed": 24,
+    "rq3_and_error_scores_recomputed": 56
+  },
+  "optional": {
+    "phone_sessions": 8,
+    "phone_taps": 720,
+    "horizontal_misses": 133,
+    "vertical_misses": 0,
+    "folds": 8,
+    "ffitts_minus_fitts_mae_ms_mean_and_participant_bootstrap_95ci": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "dg_minus_constant_brier_mean_and_participant_bootstrap_95ci": [
+      0.000125230991804344,
+      0.0,
+      0.000375692975413032
+    ],
+    "dg_minus_empirical_brier_mean_and_participant_bootstrap_95ci": [
+      0.3422925029023359,
+      0.14463157700418366,
+      0.5054420262163128
+    ],
+    "ffitts_c_mm_range": [
+      0.0,
+      0.0
+    ],
+    "dg_alpha_range": [
+      0.0,
+      0.0211087496646481
+    ],
+    "dg_floor_mm2_range": [
+      108.53324713583837,
+      228.0045255763348
+    ],
+    "source_sha256": "6b6bcb0a31acb6026dfd4de8887885366e7d32634c2244fae2de83c9421c6e2e",
+    "split": "Leave one participant out; all parameters fitted on remaining seven. No tap trimming.",
+    "interpretation": "Exploratory new-participant prediction at six already observed geometries; not unseen-geometry generalization or an original FFitts calibration replication."
+  },
+  "analysis_script_sha256": "aeafc2b054f61f4b04a33f7ec0ff08d274a2a01db75632160b8974fd1a4bd527"
+}

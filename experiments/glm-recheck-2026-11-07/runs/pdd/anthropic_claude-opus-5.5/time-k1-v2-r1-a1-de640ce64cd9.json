@@ -1,0 +1,242 @@
+{
+  "geometry": [
+    {
+      "cond_id": "ID2_D212",
+      "distance": 212.0,
+      "distance_px": 765.0,
+      "geom_units": "mm",
+      "id_shannon": 2.001021377062759,
+      "nominal_id": 2.0,
+      "width": 70.6,
+      "width_px": 255.0
+    },
+    {
+      "cond_id": "ID2_D353",
+      "distance": 353.0,
+      "distance_px": 1275.0,
+      "geom_units": "mm",
+      "id_shannon": 1.996940200250942,
+      "nominal_id": 2.0,
+      "width": 118.0,
+      "width_px": 425.0
+    },
+    {
+      "cond_id": "ID4_D212",
+      "distance": 212.0,
+      "distance_px": 765.0,
+      "geom_units": "mm",
+      "id_shannon": 4.003193924352735,
+      "nominal_id": 4.0,
+      "width": 14.1,
+      "width_px": 51.0
+    },
+    {
+      "cond_id": "ID4_D353",
+      "distance": 353.0,
+      "distance_px": 1275.0,
+      "geom_units": "mm",
+      "id_shannon": 4.00191720299429,
+      "nominal_id": 4.0,
+      "width": 23.5,
+      "width_px": 85.0
+    },
+    {
+      "cond_id": "ID6_D212",
+      "distance": 212.0,
+      "distance_px": 765.0,
+      "geom_units": "mm",
+      "id_shannon": 6.019155278672506,
+      "nominal_id": 6.0,
+      "width": 3.32,
+      "width_px": 12.0
+    },
+    {
+      "cond_id": "ID6_D353",
+      "distance": 353.0,
+      "distance_px": 1275.0,
+      "geom_units": "mm",
+      "id_shannon": 6.016104293605884,
+      "nominal_id": 6.0,
+      "width": 5.54,
+      "width_px": 20.0
+    },
+    {
+      "cond_id": "ID8_D212",
+      "distance": 212.0,
+      "distance_px": 765.0,
+      "geom_units": "mm",
+      "id_shannon": 8.002374472165224,
+      "nominal_id": 8.0,
+      "width": 0.83,
+      "width_px": 3.0
+    },
+    {
+      "cond_id": "ID8_D353",
+      "distance": 353.0,
+      "distance_px": 1275.0,
+      "geom_units": "mm",
+      "id_shannon": 8.004485108168133,
+      "nominal_id": 8.0,
+      "width": 1.38,
+      "width_px": 5.0
+    }
+  ],
+  "model_id": "anthropic/claude-opus-5.5",
+  "model_params": {
+    "budget_charge": 0.011336,
+    "request": {
+      "max_tokens": 8192,
+      "messages": [
+        {
+          "content": "- id ID2_D212\n  Target-centre distance: 212 mm\n  Target width: 70.6 mm\n- id ID2_D353\n  Target-centre distance: 353 mm\n  Target width: 118 mm\n- id ID4_D212\n  Target-centre distance: 212 mm\n  Target width: 14.1 mm\n- id ID4_D353\n  Target-centre distance: 353 mm\n  Target width: 23.5 mm\n- id ID6_D353\n  Target-centre distance: 353 mm\n  Target width: 5.54 mm\n- id ID8_D212\n  Target-centre distance: 212 mm\n  Target width: 0.83 mm\n- id ID8_D353\n  Target-centre distance: 353 mm\n  Target width: 1.38 mm\n\nThe conditions above come from a controlled pointing experiment.\nDevice: mouse, constant gain 4.36, cursor constrained to horizontal movement.\nInstruction: click the targets as fast as possible while maintaining an error rate below 5%.\n\nMeasured results from the same experiment, for calibration:\n- id ID6_D212\n  Target-centre distance: 212 mm\n  Target width: 3.32 mm\n  measured: 1230.02 ms\n\nFor every condition listed, give your best estimate of the mean time in milliseconds to complete one selection.\nAnswer with JSON and nothing else, without code fences.\n{\"predictions\":[{\"cond_id\":\"<id>\",\"time_ms\":<number>}, ...]} with exactly 7 entries, one per condition id given above.",
+          "role": "user"
+        }
+      ],
+      "model": "anthropic/claude-opus-5.5",
+      "provider": {
+        "allow_fallbacks": false,
+        "max_price": {
+          "completion": 20.0,
+          "prompt": 4.0
+        },
+        "only": [
+          "anthropic"
+        ]
+      },
+      "reasoning": {
+        "effort": "low",
+        "exclude": true
+      },
+      "response_format": {
+        "type": "json_object"
+      }
+    },
+    "response": {
+      "choices": [
+        {
+          "finish_reason": "stop",
+          "index": 0,
+          "logprobs": null,
+          "message": {
+            "content": "{\"predictions\":[{\"cond_id\":\"ID2_D212\",\"time_ms\":540},{\"cond_id\":\"ID2_D353\",\"time_ms\":570},{\"cond_id\":\"ID4_D212\",\"time_ms\":880},{\"cond_id\":\"ID4_D353\",\"time_ms\":900},{\"cond_id\":\"ID6_D353\",\"time_ms\":1240},{\"cond_id\":\"ID8_D212\",\"time_ms\":1950},{\"cond_id\":\"ID8_D353\",\"time_ms\":1800}]}",
+            "reasoning_details": [
+              {
+                "format": "anthropic-claude-v1",
+                "index": 0,
+                "signature": "CAQSsAkKEAgTGAI4AUIIdGhpbmtpbmcSDEma/jo77YnzMVpvoRoM01obzaKlDdT8r9eLIjDXpXb/5SN6FbwJfvXg8fENM8I+TS5z6BoKJDKMAFOsJD3SgfBovkUIN+sQsgrgU8gqzQhf7utmsyDWPqIWvUiOH0gciEt3rNk49feVay8w8DFntIqsqIt2s+TDghVceISmHjZe2lmHYwaNtN3K8sExwNGVMAH0xqe9G/5IzFWiV2Y56GvnBL0T2/D5cO2uocgrYZW0X7+xIwKBzwVZzTUcxQ7ODkfA5E5/autKDJJgzeJEjJK5YNAjNnB2rczE/YDCO5kUirXbwapn1KrtyQL0tiKFNAna3fCDk1NxDV+O14EN0xgx5W6Ra3befSjZeP4lNRgVmJfaP1w6tsu2o16FYd/JG8ws1fxJCXoUBLX/RjhvOQT7ixwmWnHVhk7QS1aHABtAy3x00hZRTKE5Lh/rqW6gYKITmPmasFffUY9SAr02pDQzN9/U/Qu/7Mfcd2JUCHu2fSroCv4LCl1ZfJSBuPJJaPiHFixaXdiLUYAVUY9C9u033D9wVUr1ZZseuCMRi4HU9HDErhutVFceEyNoPjVxUPcgljqZ/KXqnZs41K6pgsv/iP6sQRd0JSoXrhGGLGgaa9DDl58nRrC9IQ6MhBZJ3ZzjO+FSnjymBM/elSDfjHwpSiNXnFO/qssaJR6njyfB2FXL/vaYCOkmzrGfIfVBJz+feimG9TWPfFrYVTXiJWzxpFcD3sVJKqavuVtda9oTZb0SEqStTU6QkwTUg/FwGpGpR3PI0D4e4MQ9RtYXyhc4eACtzwmBLW/JO/c6JfdGbCjdeyI2OOkMd1Wl5HsL7uyPCmQ1y9ov8PcGNZ/mHgQFGzWT+Fg7XX10uPJJc/A7hTaxykKjRmYFIPRXXg2Pqzm5S6IpM6sUwarT/qDe76b0RFVnA59t7VD6vLov0sLFqYjCYF/ek/NNZ980DotdU09h1+H9FCphvSqxaWtsFtnO0WEb1k7EvVk8h/BP0v8S7im1o8krGRyk2WxvEMYhCLU+SlhsUx8EGHBXwhNIjG86z8HwBXNbveFgkCvzRCTnzfnvNKoue037U5YlaGMWG6tV6fiSYNZ6A1wbW16VkbzwJTohQFsj5ajh9bKebonNzSaQVESdle3ln4xRVNvkHJt8IJaNzlZjqwU9xNtkaLlTbFJm2pCtHsB2hQly/YPSUIx4kk0omehOu49e39qeerp93EKb1FyB/1mxx+TIXg98aXBcufb4MftWduzLg3FpSJ/dzL+HaDjUuufpvsrYxkVpqRX57z/G7n4wjX5WPJcJMMTZxB75aqAGEFnEcwng+3AQiOzeWAvv5LQ2tWDg2BqBSfCgclqzwTtBDQTRASAk3yMHQlB1MMszY/FcLMORm/9JdHpoHuUtN0CSG85f35S8cwUbjEbEWYqa0Mo57uM0mDv+VevsVpola22CCwm9tPcgeAxsbJqvb9UGWBQx8SudHcJA+3N9IZdRBs8eftnKsL4IfDJjJeBP3GE5PaOEhVZfYKO5/GIFlaVU1VwD1sFlLz1daBXhpenD/6QzyOzkutn6dL8XeMfu3BEYAQ==.eyJlbmRwb2ludF9zbHVnIjoiYW50aHJvcGljL2NsYXVkZS1vcHVzLTUuNS0yMDI2MDkyMXxhbnRocm9waWMifQ",
+                "text": "I'm checking the Fitts' law index-of-difficulty values against the Shannon formulation, and the ID values come out to about 2, 6, and 8. Then I'm testing a typical mouse calibration of roughly 200 + 170 \u00d7 ID, which gives about 1220 ms for ID6 and fits the measured 1230 ms. I'm now wondering whether that same fit holds for the ID8 case with the very small target width.\n\nThe ID8 case at the narrow width looks like it's pushing past where the linear fit holds, since a movement of about 0.19 mm is very hard to make precisely. I'm estimating the times by hand: roughly 550 ms for ID2, 880 ms for ID4, and around 1,700 to 1,900 ms for ID8. A larger distance adds a little time, and the smallest targets are hardest at the shorter distance. For the larger target width I'll use 1,950 ms at the shorter distance and 1,800 ms at the longer one, with the other cases nudged up by about 20 ms at the longer distance.\n\n",
+                "type": "reasoning.text"
+              }
+            ],
+            "refusal": null,
+            "role": "assistant"
+          },
+          "native_finish_reason": "end_turn"
+        }
+      ],
+      "created": 1793919668,
+      "id": "gen-1793919668-wMoBFM2fnz4Tm7F7t5Kj",
+      "model": "anthropic/claude-opus-5.5",
+      "object": "chat.completion",
+      "provider": "Anthropic",
+      "service_tier": "default",
+      "system_fingerprint": null,
+      "usage": {
+        "completion_tokens": 464,
+        "completion_tokens_details": {
+          "audio_tokens": 0,
+          "image_tokens": 0,
+          "reasoning_tokens": 296
+        },
+        "cost": 0.011336,
+        "cost_details": {
+          "upstream_inference_completions_cost": 0.00928,
+          "upstream_inference_cost": 0.011336,
+          "upstream_inference_prompt_cost": 0.002056
+        },
+        "is_byok": false,
+        "prompt_tokens": 514,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "video_tokens": 0
+        },
+        "total_tokens": 978
+      }
+    },
+    "served_model": "anthropic/claude-opus-5.5",
+    "served_provider": "Anthropic"
+  },
+  "note": "",
+  "parse_status": "ok",
+  "predictions": [
+    {
+      "cond_id": "ID2_D212",
+      "value": 540.0
+    },
+    {
+      "cond_id": "ID2_D353",
+      "value": 570.0
+    },
+    {
+      "cond_id": "ID4_D212",
+      "value": 880.0
+    },
+    {
+      "cond_id": "ID4_D353",
+      "value": 900.0
+    },
+    {
+      "cond_id": "ID6_D353",
+      "value": 1240.0
+    },
+    {
+      "cond_id": "ID8_D212",
+      "value": 1950.0
+    },
+    {
+      "cond_id": "ID8_D353",
+      "value": 1800.0
+    }
+  ],
+  "provider": "openrouter",
+  "raw_text": "{\"predictions\":[{\"cond_id\":\"ID2_D212\",\"time_ms\":540},{\"cond_id\":\"ID2_D353\",\"time_ms\":570},{\"cond_id\":\"ID4_D212\",\"time_ms\":880},{\"cond_id\":\"ID4_D353\",\"time_ms\":900},{\"cond_id\":\"ID6_D353\",\"time_ms\":1240},{\"cond_id\":\"ID8_D212\",\"time_ms\":1950},{\"cond_id\":\"ID8_D353\",\"time_ms\":1800}]}",
+  "spec": {
+    "anchor_cond_ids": [
+      "ID6_D212"
+    ],
+    "attempt": 1,
+    "cell_id": "b4d28e1a5b5b",
+    "dataset": "pdd",
+    "image_hashes": [],
+    "image_paths": [],
+    "model": "anthropic/claude-opus-5.5",
+    "n_anchors": 1,
+    "prompt": "- id ID2_D212\n  Target-centre distance: 212 mm\n  Target width: 70.6 mm\n- id ID2_D353\n  Target-centre distance: 353 mm\n  Target width: 118 mm\n- id ID4_D212\n  Target-centre distance: 212 mm\n  Target width: 14.1 mm\n- id ID4_D353\n  Target-centre distance: 353 mm\n  Target width: 23.5 mm\n- id ID6_D353\n  Target-centre distance: 353 mm\n  Target width: 5.54 mm\n- id ID8_D212\n  Target-centre distance: 212 mm\n  Target width: 0.83 mm\n- id ID8_D353\n  Target-centre distance: 353 mm\n  Target width: 1.38 mm\n\nThe conditions above come from a controlled pointing experiment.\nDevice: mouse, constant gain 4.36, cursor constrained to horizontal movement.\nInstruction: click the targets as fast as possible while maintaining an error rate below 5%.\n\nMeasured results from the same experiment, for calibration:\n- id ID6_D212\n  Target-centre distance: 212 mm\n  Target width: 3.32 mm\n  measured: 1230.02 ms\n\nFor every condition listed, give your best estimate of the mean time in milliseconds to complete one selection.\nAnswer with JSON and nothing else, without code fences.\n{\"predictions\":[{\"cond_id\":\"<id>\",\"time_ms\":<number>}, ...]} with exactly 7 entries, one per condition id given above.",
+    "prompt_version": "v2",
+    "protocol_version": 4,
+    "repeat": 1,
+    "representation": "text",
+    "run_id": "de640ce64cd9",
+    "scored_cond_ids": [
+      "ID2_D212",
+      "ID2_D353",
+      "ID4_D212",
+      "ID4_D353",
+      "ID6_D353",
+      "ID8_D212",
+      "ID8_D353"
+    ],
+    "split_seed": 518,
+    "task": "time",
+    "time_var": "pdd_click_to_click"
+  },
+  "time_base_provenance": "inherited: PD-Dataset.pickle carries processed-data indices with no timestamp column, so 2 ms per index comes from Mueller et al. (2017), where 1,000 Hz acquisition is downsampled to 500 Hz. Not re-measured.",
+  "timestamp_utc": "2026-11-05T23:01:18.529732+00:00",
+  "usage": {
+    "completion_tokens": 464,
+    "latency_ms": 10422.85858397372,
+    "prompt_tokens": 514
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "127452e06cf8": {
+    "charge": 0.004052,
+    "model": "openai/gpt-6.1-sol",
+    "status": "settled"
+  },
+  "1778543ba15b": {
+    "charge": 0.0,
+    "model": "google/gemma-4-31b-it:free",
+    "status": "settled"
+  },
+  "22980f68d269": {
+    "charge": 0.00638547,
+    "model": "deepseek/deepseek-v4.1-flash",
+    "status": "settled"
+  },
+  "55cac76fd864": {
+    "charge": 0.0,
+    "model": "qwen/qwen3.8-flash",
+    "status": "settled"
+  },
+  "892a478d02e7": {
+    "charge": 0.015116,
+    "model": "anthropic/claude-opus-5.5",
+    "status": "settled"
+  },
+  "91c30b3deca4": {
+    "charge": 0.007632,
+    "model": "google/gemini-4-argon",
+    "status": "settled"
+  },
+  "ebb45b3b5152": {
+    "charge": 0.0,
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": "settled"
+  },
+  "smoke-1/127452e06cf8": {
+    "charge": 0.004782,
+    "model": "openai/gpt-6.1-sol",
+    "status": "settled"
+  },
+  "smoke-1/1778543ba15b": {
+    "charge": 0.0,
+    "model": "google/gemma-4-31b-it:free",
+    "status": "settled"
+  },
+  "smoke-1/22980f68d269": {
+    "charge": 0.0014885994,
+    "model": "deepseek/deepseek-v4.1-flash",
+    "status": "settled"
+  },
+  "smoke-1/55cac76fd864": {
+    "charge": 0.00394354,
+    "model": "qwen/qwen3.8-flash",
+    "status": "settled"
+  },
+  "smoke-1/892a478d02e7": {
+    "charge": 0.017816,
+    "model": "anthropic/claude-opus-5.5",
+    "status": "settled"
+  },
+  "smoke-1/91c30b3deca4": {
+    "charge": 0.0045166,
+    "model": "google/gemini-4-argon",
+    "status": "settled"
+  },
+  "smoke-1/ebb45b3b5152": {
+    "charge": 0.0,
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": "settled"
+  }
+}

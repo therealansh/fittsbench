@@ -1,0 +1,204 @@
+{
+  "geometry": [
+    {
+      "cond_id": "A32W12",
+      "distance": 32.0,
+      "distance_px": NaN,
+      "geom_units": "mm",
+      "id_shannon": 1.874469117916141,
+      "nominal_id": NaN,
+      "width": 12.0,
+      "width_px": NaN
+    },
+    {
+      "cond_id": "A32W4",
+      "distance": 32.0,
+      "distance_px": NaN,
+      "geom_units": "mm",
+      "id_shannon": 3.169925001442312,
+      "nominal_id": NaN,
+      "width": 4.0,
+      "width_px": NaN
+    },
+    {
+      "cond_id": "A32W8",
+      "distance": 32.0,
+      "distance_px": NaN,
+      "geom_units": "mm",
+      "id_shannon": 2.321928094887362,
+      "nominal_id": NaN,
+      "width": 8.0,
+      "width_px": NaN
+    },
+    {
+      "cond_id": "A48W12",
+      "distance": 48.0,
+      "distance_px": NaN,
+      "geom_units": "mm",
+      "id_shannon": 2.321928094887362,
+      "nominal_id": NaN,
+      "width": 12.0,
+      "width_px": NaN
+    },
+    {
+      "cond_id": "A48W4",
+      "distance": 48.0,
+      "distance_px": NaN,
+      "geom_units": "mm",
+      "id_shannon": 3.700439718141092,
+      "nominal_id": NaN,
+      "width": 4.0,
+      "width_px": NaN
+    },
+    {
+      "cond_id": "A48W8",
+      "distance": 48.0,
+      "distance_px": NaN,
+      "geom_units": "mm",
+      "id_shannon": 2.807354922057604,
+      "nominal_id": NaN,
+      "width": 8.0,
+      "width_px": NaN
+    }
+  ],
+  "model_id": "anthropic/claude-opus-5.5",
+  "model_params": {
+    "budget_charge": 0.009544,
+    "request": {
+      "max_tokens": 8192,
+      "messages": [
+        {
+          "content": "Browser reciprocal horizontal pointing. Device: trackpad. Posture: seated: 7 sessions; standing: 1 sessions. Dimensions are physical millimetres; target height is 24 mm. Tap or click alternating targets as quickly and accurately as possible. Predict the participant-weighted mean recorded pointing-task interval in milliseconds, including hits and misses. The active target switches after each recorded attempt. The pooled sample combines collector versions; the revised version adds practice and requires a correct starting press. Recorded intervals use successive pointerdown handlers; historical event boundaries are not independently verified. Practice and starting presses are excluded; recorded interruptions are retained.\nMeasured results from the same experiment, for calibration:\n- id A32W12\n  Target-centre distance: 32 mm\n  Target width: 12 mm\n  measured: 641.578 ms\n- id A48W4\n  Target-centre distance: 48 mm\n  Target width: 4 mm\n  measured: 868.636 ms\n- id A48W8\n  Target-centre distance: 48 mm\n  Target width: 8 mm\n  measured: 1026.23 ms\n\n\nPredict these conditions:\n- id A32W4\n  Target-centre distance: 32 mm\n  Target width: 4 mm\n- id A32W8\n  Target-centre distance: 32 mm\n  Target width: 8 mm\n- id A48W12\n  Target-centre distance: 48 mm\n  Target width: 12 mm\nReturn only JSON: {\"predictions\":[{\"cond_id\":\"...\",\"time_ms\":123.4}]}. Include each requested condition exactly once, with a finite positive time.",
+          "role": "user"
+        }
+      ],
+      "model": "anthropic/claude-opus-5.5",
+      "provider": {
+        "allow_fallbacks": false,
+        "max_price": {
+          "completion": 20.0,
+          "prompt": 4.0
+        },
+        "only": [
+          "anthropic"
+        ]
+      },
+      "reasoning": {
+        "effort": "low",
+        "exclude": true
+      },
+      "response_format": {
+        "type": "json_object"
+      }
+    },
+    "response": {
+      "choices": [
+        {
+          "finish_reason": "stop",
+          "index": 0,
+          "logprobs": null,
+          "message": {
+            "content": "{\"predictions\":[{\"cond_id\":\"A32W4\",\"time_ms\":885.0},{\"cond_id\":\"A32W8\",\"time_ms\":765.0},{\"cond_id\":\"A48W12\",\"time_ms\":800.0}]}",
+            "reasoning_details": [
+              {
+                "format": "anthropic-claude-v1",
+                "index": 0,
+                "signature": "CAQS+QgKEAgTGAI4AUIIdGhpbmtpbmcSDCNWch7IPRmIy3xjUhoMdOV+Cunpp6OyYPs8IjAmwQkwkz7Li+s8v7zw+ZBlWBaXaU4xBBiftjPuJylrC8idYz/eQbByEQuv4vdF20kqlggWIVXVTAdiRrtU1lI6ksEp578w77hNiUwLnB2MkoJGpNpJbdmAHcEBMGi1rMPl7q36mmIG3Odkd9ok7FBwuhIYUQaAmAqNYc6xvz+P+AS8sV/nCxTO7sQSCNtuIPpgZ5UnwG2rJ2Agm5QgO5q04tM6+R3T1tYaWqIwjsSy/WiYwXGrWtnqr7oo14HkB1haHBhMJYfE4/5UEuklSfcU8W6Rqbr7+gq6KhsbleAgg6z5rJFtd+UP4EIVUqbq08nVTm/QOl1dGdlmTEwNpKxgQ1q0q+MKZfGBKJJzYvBm/UHkhyon9DgXRKVHJGKPwZGZWPaO05yJhD/nOyVR7iMDhO1PIfDEz6TSpT4QVpWlzSP5C0HMNU5D9WyGg7rfhLC1w6PGzLpYi7eWosMFgFcuAfOnJ1aN29cyxeh4RxOK+CsaObEkepgY4y7Gt5JYdXpqgsLdQFeKP3NsPw9Qq4irp+wYWIeny03ajl6MFG1RRxno1SLwOJsneTr/hAyNOdKvzxqwJt9i7YIl1d8tsPdKxg10WykkIv2I+5u3ABKtfgs4Lpd3+IhLNDru7KKfuctGl9Sv1MP7cjrV/nSqDbZNo6LMxemoJEOfXbD3NwDO1tYNu4WTMz8cd0/eMi99SdU5I/TwJHmsQtrbAD8LfvFIqsUBe/NCoXMgruMEe74bqbW5miBXE1s7gMbSegt8Jzj0gej5pw/fwvtO8gGag4/tcRGz/3JrBiTsTg/o7l6i1rYOZZFn2B475fz+krTY98J6N+JSCeQyU3dRmET4NtjWKp6o/eFSa0OVJ7XhzENQTJFJrt49e6PRcATZ9xSKZMLEhfumHaWm50SI2MgXDwnu+E/+DsT6MqilsZ6Mum9nYzxEdVxwi9lRn46d9oIerikZEP4/a04+vh6q8RU4d4h1xKO+mnzNTqvgzjxX92QeOyn7L/PNdCXqh5P0R3znboKlr7G/DOBq/ijVabqCPzOr3JTLtNgiGX8ppfEljPLbhlWVMAFvuFrfeUNKyIoOrX4aIb3QqYxsEgwTukJcH/3aYOVINsaDL2hkNntlqpwuc2uJsn5jZwVLi0Kp+Egu/esiJ/57snctvaEV1EGIsxYRbkyuVcQcuX9P2WNWU9/xyGetRv7MBpGH4nfl41udyljoe9lHo+HgwSTak9R9bBsQ1jaKKlFuiwcG3Yx0omY4N50imhg+W6tVsKxwfJK13iTDrzPVkouNrr+ApejCVL9RmmbW5PJWFXUWOXLA8FkhYwq5+9xTNEfO/8TH5oCLl6x2Hu3bIIgkKEId65w8EhfzDztv/DCY/Xebv7AlgehNrwpzzzF5QLGPMDnjvrcWZfrZOYaLj4uTXEkbdoIuGUJLwQIDtvVHSi24l7aVgetzVdB4mmP5nq4lHhgB.eyJlbmRwb2ludF9zbHVnIjoiYW50aHJvcGljL2NsYXVkZS1vcHVzLTUuNS0yMDI2MDkyMXxhbnRocm9waWMifQ",
+                "text": "I'm checking the calibration numbers, which look inconsistent since one configuration scored higher than another with fewer bits. With only eight sessions that could just be noise, so I'll work out the Shannon ID values for each configuration next.\n\nI'm fitting a rough trend through the Shannon ID values, which puts the points near 641 and 950 and gives a slope around 220. From that I'm estimating the A32W4, A32W8, and A48W12 configurations at roughly 880, 760, and 800.\n\n",
+                "type": "reasoning.text"
+              }
+            ],
+            "refusal": null,
+            "role": "assistant"
+          },
+          "native_finish_reason": "end_turn"
+        }
+      ],
+      "created": 1793920036,
+      "id": "gen-1793920036-fyMma4CoWo1oHZgXxtKa",
+      "model": "anthropic/claude-opus-5.5",
+      "object": "chat.completion",
+      "provider": "Anthropic",
+      "service_tier": "default",
+      "system_fingerprint": null,
+      "usage": {
+        "completion_tokens": 366,
+        "completion_tokens_details": {
+          "audio_tokens": 0,
+          "image_tokens": 0,
+          "reasoning_tokens": 289
+        },
+        "cost": 0.009544,
+        "cost_details": {
+          "upstream_inference_completions_cost": 0.00732,
+          "upstream_inference_cost": 0.009544,
+          "upstream_inference_prompt_cost": 0.002224
+        },
+        "is_byok": false,
+        "prompt_tokens": 556,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "video_tokens": 0
+        },
+        "total_tokens": 922
+      }
+    },
+    "served_model": "anthropic/claude-opus-5.5",
+    "served_provider": "Anthropic"
+  },
+  "note": "",
+  "parse_status": "ok",
+  "predictions": [
+    {
+      "cond_id": "A32W4",
+      "value": 885.0
+    },
+    {
+      "cond_id": "A32W8",
+      "value": 765.0
+    },
+    {
+      "cond_id": "A48W12",
+      "value": 800.0
+    }
+  ],
+  "provider": "openrouter",
+  "raw_text": "{\"predictions\":[{\"cond_id\":\"A32W4\",\"time_ms\":885.0},{\"cond_id\":\"A32W8\",\"time_ms\":765.0},{\"cond_id\":\"A48W12\",\"time_ms\":800.0}]}",
+  "spec": {
+    "anchor_cond_ids": [
+      "A48W8",
+      "A32W12",
+      "A48W4"
+    ],
+    "attempt": 1,
+    "cell_id": "1b8b3c381d57",
+    "dataset": "collected_trackpad_excluding",
+    "image_hashes": [],
+    "image_paths": [],
+    "model": "anthropic/claude-opus-5.5",
+    "n_anchors": 3,
+    "prompt": "Browser reciprocal horizontal pointing. Device: trackpad. Posture: seated: 7 sessions; standing: 1 sessions. Dimensions are physical millimetres; target height is 24 mm. Tap or click alternating targets as quickly and accurately as possible. Predict the participant-weighted mean recorded pointing-task interval in milliseconds, including hits and misses. The active target switches after each recorded attempt. The pooled sample combines collector versions; the revised version adds practice and requires a correct starting press. Recorded intervals use successive pointerdown handlers; historical event boundaries are not independently verified. Practice and starting presses are excluded; recorded interruptions are retained.\nMeasured results from the same experiment, for calibration:\n- id A32W12\n  Target-centre distance: 32 mm\n  Target width: 12 mm\n  measured: 641.578 ms\n- id A48W4\n  Target-centre distance: 48 mm\n  Target width: 4 mm\n  measured: 868.636 ms\n- id A48W8\n  Target-centre distance: 48 mm\n  Target width: 8 mm\n  measured: 1026.23 ms\n\n\nPredict these conditions:\n- id A32W4\n  Target-centre distance: 32 mm\n  Target width: 4 mm\n- id A32W8\n  Target-centre distance: 32 mm\n  Target width: 8 mm\n- id A48W12\n  Target-centre distance: 48 mm\n  Target width: 12 mm\nReturn only JSON: {\"predictions\":[{\"cond_id\":\"...\",\"time_ms\":123.4}]}. Include each requested condition exactly once, with a finite positive time.",
+    "prompt_version": "v1",
+    "protocol_version": 4,
+    "repeat": 3,
+    "representation": "text",
+    "run_id": "1953402a480a",
+    "scored_cond_ids": [
+      "A32W4",
+      "A32W8",
+      "A48W12"
+    ],
+    "split_seed": 518,
+    "task": "time",
+    "time_var": "recorded_pointing_task_interval"
+  },
+  "time_base_provenance": "",
+  "timestamp_utc": "2026-11-05T23:07:21.692216+00:00",
+  "usage": {
+    "completion_tokens": 366,
+    "latency_ms": 5343.089874950238,
+    "prompt_tokens": 556
+  }
+}

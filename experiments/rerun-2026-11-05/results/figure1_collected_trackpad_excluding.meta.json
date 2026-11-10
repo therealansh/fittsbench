@@ -1,0 +1,25 @@
+{
+  "figure": "figure1_collected_trackpad_excluding",
+  "git_sha": "800595bc91da82043de6a07d24bc56aa23591183",
+  "runs": [
+    "06b8f1e3e63d",
+    "2644bd23d79b",
+    "2a252c4fa580",
+    "2bd1776398a8",
+    "3fad016bcc65",
+    "4b62aeaf3046",
+    "6b37a73fe3ed",
+    "82362882f19e",
+    "88a506e96bf3",
+    "8ebcb2b831ab",
+    "a7098b09f80c",
+    "ab4adef0bba9",
+    "b8f600697ef6",
+    "bbab04e8a3aa",
+    "c1d7b215ede2",
+    "c6b90b8c89f7",
+    "cf879b698284",
+    "da584e0ccd82"
+  ],
+  "sources": "data/README.md"
+}

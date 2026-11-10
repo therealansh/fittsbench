@@ -1,0 +1,9 @@
+dataset,cond_id,distance,width,geom_units,distance_px,width_px,id_fitts,id_shannon,nominal_id,time_ms,time_var,err_rate,n,source
+pdd,ID2_D212,212.0,70.6,mm,765.0,255.0,2.586324176179381,2.001021377062759,2.0,449.8495483669323,pdd_click_to_click,,12,pdd_mueller2017:pdd_click_to_click
+pdd,ID2_D353,353.0,118.0,mm,1275.0,425.0,2.580881323909339,1.996940200250942,2.0,492.2605686494576,pdd_click_to_click,,12,pdd_mueller2017:pdd_click_to_click
+pdd,ID4_D212,212.0,14.1,mm,765.0,51.0,4.910297197051768,4.003193924352735,4.0,894.2693389592124,pdd_click_to_click,,12,pdd_mueller2017:pdd_click_to_click
+pdd,ID4_D353,353.0,23.5,mm,1275.0,85.0,4.908935521593543,4.00191720299429,4.0,881.9754128249206,pdd_click_to_click,,12,pdd_mueller2017:pdd_click_to_click
+pdd,ID6_D212,212.0,3.32,mm,765.0,12.0,6.9967372129909995,6.019155278672506,6.0,1230.0216700526123,pdd_click_to_click,,12,pdd_mueller2017:pdd_click_to_click
+pdd,ID6_D353,353.0,5.54,mm,1275.0,20.0,6.993638396996717,6.016104293605884,6.0,1215.6087149033704,pdd_click_to_click,,12,pdd_mueller2017:pdd_click_to_click
+pdd,ID8_D212,212.0,0.83,mm,765.0,3.0,8.996737212990999,8.002374472165224,8.0,1727.5971505964474,pdd_click_to_click,,12,pdd_mueller2017:pdd_click_to_click
+pdd,ID8_D353,353.0,1.38,mm,1275.0,5.0,8.998856106267736,8.004485108168133,8.0,1601.2484502786892,pdd_click_to_click,,12,pdd_mueller2017:pdd_click_to_click

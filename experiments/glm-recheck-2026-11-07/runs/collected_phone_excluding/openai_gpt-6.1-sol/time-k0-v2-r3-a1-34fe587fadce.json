@@ -1,0 +1,215 @@
+{
+  "geometry": [
+    {
+      "cond_id": "A32W12",
+      "distance": 32.0,
+      "distance_px": NaN,
+      "geom_units": "mm",
+      "id_shannon": 1.874469117916141,
+      "nominal_id": NaN,
+      "width": 12.0,
+      "width_px": NaN
+    },
+    {
+      "cond_id": "A32W4",
+      "distance": 32.0,
+      "distance_px": NaN,
+      "geom_units": "mm",
+      "id_shannon": 3.169925001442312,
+      "nominal_id": NaN,
+      "width": 4.0,
+      "width_px": NaN
+    },
+    {
+      "cond_id": "A32W8",
+      "distance": 32.0,
+      "distance_px": NaN,
+      "geom_units": "mm",
+      "id_shannon": 2.321928094887362,
+      "nominal_id": NaN,
+      "width": 8.0,
+      "width_px": NaN
+    },
+    {
+      "cond_id": "A48W12",
+      "distance": 48.0,
+      "distance_px": NaN,
+      "geom_units": "mm",
+      "id_shannon": 2.321928094887362,
+      "nominal_id": NaN,
+      "width": 12.0,
+      "width_px": NaN
+    },
+    {
+      "cond_id": "A48W4",
+      "distance": 48.0,
+      "distance_px": NaN,
+      "geom_units": "mm",
+      "id_shannon": 3.700439718141092,
+      "nominal_id": NaN,
+      "width": 4.0,
+      "width_px": NaN
+    },
+    {
+      "cond_id": "A48W8",
+      "distance": 48.0,
+      "distance_px": NaN,
+      "geom_units": "mm",
+      "id_shannon": 2.807354922057604,
+      "nominal_id": NaN,
+      "width": 8.0,
+      "width_px": NaN
+    }
+  ],
+  "model_id": "openai/gpt-6.1-sol",
+  "model_params": {
+    "budget_charge": 0.00284,
+    "request": {
+      "max_tokens": 8192,
+      "messages": [
+        {
+          "content": "Estimate human intervals for:\n- id A32W12\n  Target-centre distance: 32 mm\n  Target width: 12 mm\n- id A32W4\n  Target-centre distance: 32 mm\n  Target width: 4 mm\n- id A32W8\n  Target-centre distance: 32 mm\n  Target width: 8 mm\n- id A48W12\n  Target-centre distance: 48 mm\n  Target width: 12 mm\n- id A48W4\n  Target-centre distance: 48 mm\n  Target width: 4 mm\n- id A48W8\n  Target-centre distance: 48 mm\n  Target width: 8 mm\nBrowser reciprocal horizontal pointing. Device: phone. Posture: one_hand_thumb: 7 sessions; two_hands_index: 1 sessions. Dimensions are physical millimetres; target height is 24 mm. Tap or click alternating targets as quickly and accurately as possible. Predict the participant-weighted mean recorded pointing-task interval in milliseconds, including hits and misses. The active target switches after each recorded attempt. The pooled sample combines collector versions; the revised version adds practice and requires a correct starting press. Recorded intervals use successive pointerdown handlers; historical event boundaries are not independently verified. Practice and starting presses are excluded; recorded interruptions are retained.\n\nReturn only JSON: {\"predictions\":[{\"cond_id\":\"...\",\"time_ms\":123.4}]}. Include each requested condition exactly once, with a finite positive time.",
+          "role": "user"
+        }
+      ],
+      "model": "openai/gpt-6.1-sol",
+      "provider": {
+        "allow_fallbacks": false,
+        "max_price": {
+          "completion": 10.0,
+          "prompt": 2.0
+        },
+        "only": [
+          "openai"
+        ]
+      },
+      "reasoning": {
+        "effort": "low",
+        "exclude": true
+      },
+      "response_format": {
+        "type": "json_object"
+      }
+    },
+    "response": {
+      "choices": [
+        {
+          "finish_reason": "stop",
+          "index": 0,
+          "logprobs": null,
+          "message": {
+            "content": "{\"predictions\":[{\"cond_id\":\"A32W12\",\"time_ms\":420.0},{\"cond_id\":\"A32W4\",\"time_ms\":575.0},{\"cond_id\":\"A32W8\",\"time_ms\":467.0},{\"cond_id\":\"A48W12\",\"time_ms\":472.0},{\"cond_id\":\"A48W4\",\"time_ms\":650.0},{\"cond_id\":\"A48W8\",\"time_ms\":533.0}]}",
+            "reasoning_details": [
+              {
+                "data": "gAAAAABq7QviT7AjsZ9a4LAK5Z3LZQIgqm0PO9e3MdwgYMoFt0qRXai0yj_xyoj6lAsxp48Xih7epbW90qb9EQok5TEGfVvUrKc7euntxKZ0NZpz02SOhRKcUuF2ff1rXvWLq5QybXIPA6IABxmY_FsuYRAUXF2fF7SkWSv28b1AKZyJQQXgSQZnTUHUBhsZburaDY3gBLW3vgSoelVLtQmPGo3ecHQsWtiVPnCTc3Wstv4EYotk939pOiC1qwefHVC7Sj1zouZL5Ido45s7oADvirIBeqUhsA8lwAIEYZqmnPlXor__PQNhFqgoA45j_4syMohm0YYZmgy3DBClHmQpCNFhvrYKZRE2wYT96kPrrlx6QHPZTJ3nQeNmcYQSRVg0PIiJqWqQry38dNbaBqT7dSrBPWyaun5mxHRaV7sYRqtxiIitrSIWKIvkZ5rjpPMMf_pOndwl3KzbS_ALn-yvC9SDgvk3U8BSwupzOwAh7ZOZkNAZq9ZmuqHSiALh6_LPKiVkEPZmS8EykTxkI6Kr3kOOMIMkfVDvpF4B5fdX1eUzm-gYOxUTlQiLMtWss5WpdCaP5TKZBhmypBg083I8OG9lZI-kY-JfS0a9hSQSuvwKVjOS411I18KN03sp-vi_g939GtrwnPHGV-44LnSncWCGxg8FnreaumONG6is5NyNfIJHsZIt5IKDmyJYnUGA7w8vXBwypIz_cWi-BlvZiBOleME6nja02ULOGXtjo8aS7OSUZcKsdQA4YSSvvSDQQ4AT-Tk5e7ME2MKpiP6GNboNd3uzTrML0gTKT9OsxFXkD6iT2-FOwkk6pEh-Z5qzK4IhKQuZczkCgC31F-W4v6TSJ9n_Rt8UL05yHz9AZm6fIP_y9Dv5d8jwDfwrELnbi08tclyGi65PKLKWHnRe9vY7besP0LGFfaWiqTVRcGfbLxrMPJAHZWhC45LSwpjgMAd__StyCUhP51Q0RIk-twKwkP1sJ3wc4WNyTp6Ikjj3iH2k8Qbc1yweR-uoCUHxCq-gryv86cyhGeJFXbIrXi4lEbiS-4piTntXRKiwCYjW0iPiK2OV1nWwXGmz6CCKGVAbLpd7yvOGKBy2fmHTn_Q4vNNjHkdMC075Iq3rq4Tx5kDpd-NEnIceW1yIDrjM9fylUpQXuNltGGKiNXG4Zdh9J9mpqz_8VpIL7dIp5LbfXPg7OFYaQtEyhYRShIq1lxJwZYYcYIcLOQRD6GHGmyQfmnGePN2S39jAYtuYdFaO6IxR9dqrKSDMNhG5bCzYKCfcO1JojdMHLSDEpQr2mwjFMigzgk4h99Y4L8Un35irCj3imcbLF6xgIfRUcLk-TC86OVxWk3zSySiTqh8zObx9yg4uRabiZDcx_YvgAuxeqxqusrgPXJjc0KXEfElc3B_ZobOwExmk3JLwugzlOMXZLfLWFoje6tvQnDmYc-Z6ZvHIsLNfGVt4IYOsSpzeu1z1lqqMypqNvXVgCVO5i-cesChbyNuHiOsy3_RwErYm_8BCgjGWz0GQetb5_pUIQbBAMbmQSuXN5D0fkMHZg-xP-F1cH-EcwYhHWZAkQfbSwL5CN6yJ1I11P48mPXr1PmNgTOK_Gn_PVZ-AqO0iiB1IkJSWNYMOWCEPQZx6Cn5mZMb8sqQ9UPp8pMgDCcL26zW98xGWEnd6lSMcyMq3nJnT9UDeUrStgrLrXKgR29xGcl5aDGEPRVrfby-1ybg0kPGAoZknxpoqornId9jGWWrazjBsAqiC6YVPm6sLxSvjj8fC8E2ku8anvmwrHPCZwO_u3xjgKtf1VhV1-bUvdHc4FPVTfXDospKRKcvzBccpaBd0MS2awV9FVDDHflEfX4L3eu50WEIyskHapgeOvF8hIdp80MTvQ8aapml6dnLIHWaQg_EiVFc_E5u1U-5UQJQ6ClBSVHcsMe0eF-TjH1ikZ1BhDRjMrP2FXlMogmOXjfJiFVEqT3XztYxvFCVE5J3ydpJOCvWhwD4OfoUxeV8YAI_jReGk7NOX3llMpe4S-jgLoNa3fL4GdAGkQgkqxPtqbMyLCYpsK_2gOQad8cUzGXF3Ss8pJsHSbghutIklRMkuc2UGFKfVBMvcZrhZh9nFbjKT7bshCA21RoxDbFNaOi2DrLQ-wbozztxtWbGHaYapcLN-xwFhwKDh6xsv7X_f2F-EeIsObk80QfgZ6Lzq4sKR-XjuQtaAjjUoOM8c-RDNyr-NXyEVRNOXGTVd8d7ksyacAd4sxRNDf3EzjNmr53qtGzU2CVK3E8-o07U0s6PIBPEceta5TXAva8Hlk1kn8pIN4gfVsOwLYFPVyPIbZYg4baATGfR4JSdq4dUwvY9bHC5ZABIal6XsKTqvPTy8zWtjbJyN-IEuETZ9BVy7edYkntyauEC3hrOlY0FXIDYBnnwogWFonm5KwtZzP5HwGv4bjCFrIhk9aPyX7SvI5-p7sxx3HEcE72YRjCxdxWCIqyOjqwgKEeLLUkkYyX_Ae0b0UQrSnhSB2I10k-TALrOz2ABNdaspkyfqejrJrjzLy26MHsCIyYCRJAvnto6OFMI2jIzxHJ5n5LRZh-UcOCoiv2x-lx-XlXb1ZZbF9GlZ0iqdvQzcwTEyc8YEuLB1nZ81qUUBujQIrqtpkoiZR3abLWCm0R-CAck0ur83Y7xwjoqmEMQEnc3Sn8Ja4omsqoHwIwArjDQqG2nrSdI-3oCey6uIYRQZrHHP8bSeLFxQ7SRC4vL3DfRgEjYUSbRkffsVJjQYs5nI3MLG4-bDREXHzQ==.eyJlbmRwb2ludF9zbHVnIjoib3BlbmFpL2dwdC02LjEtc29sLTIwMjYwOTI5fG9wZW5haSJ9",
+                "format": "openai-responses-v1",
+                "id": "rs_0c50a5ef30139361016aed0bdf824c87d1960dd00fb6f1aab6",
+                "index": 0,
+                "type": "reasoning.encrypted"
+              }
+            ],
+            "refusal": null,
+            "role": "assistant"
+          },
+          "native_finish_reason": "completed"
+        }
+      ],
+      "created": 1793919966,
+      "id": "gen-1793919966-iGY8aV5Sk984FYFQRegg",
+      "model": "openai/gpt-6.1-sol",
+      "object": "chat.completion",
+      "provider": "OpenAI",
+      "service_tier": "default",
+      "system_fingerprint": null,
+      "usage": {
+        "completion_tokens": 219,
+        "completion_tokens_details": {
+          "audio_tokens": 0,
+          "image_tokens": 0,
+          "reasoning_tokens": 114
+        },
+        "cost": 0.00284,
+        "cost_details": {
+          "upstream_inference_completions_cost": 0.00219,
+          "upstream_inference_cost": 0.00284,
+          "upstream_inference_prompt_cost": 0.00065
+        },
+        "is_byok": false,
+        "prompt_tokens": 325,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "video_tokens": 0
+        },
+        "total_tokens": 544
+      }
+    },
+    "served_model": "openai/gpt-6.1-sol",
+    "served_provider": "OpenAI"
+  },
+  "note": "",
+  "parse_status": "ok",
+  "predictions": [
+    {
+      "cond_id": "A32W12",
+      "value": 420.0
+    },
+    {
+      "cond_id": "A32W4",
+      "value": 575.0
+    },
+    {
+      "cond_id": "A32W8",
+      "value": 467.0
+    },
+    {
+      "cond_id": "A48W12",
+      "value": 472.0
+    },
+    {
+      "cond_id": "A48W4",
+      "value": 650.0
+    },
+    {
+      "cond_id": "A48W8",
+      "value": 533.0
+    }
+  ],
+  "provider": "openrouter",
+  "raw_text": "{\"predictions\":[{\"cond_id\":\"A32W12\",\"time_ms\":420.0},{\"cond_id\":\"A32W4\",\"time_ms\":575.0},{\"cond_id\":\"A32W8\",\"time_ms\":467.0},{\"cond_id\":\"A48W12\",\"time_ms\":472.0},{\"cond_id\":\"A48W4\",\"time_ms\":650.0},{\"cond_id\":\"A48W8\",\"time_ms\":533.0}]}",
+  "spec": {
+    "anchor_cond_ids": [],
+    "attempt": 1,
+    "cell_id": "289a2ce67e3c",
+    "dataset": "collected_phone_excluding",
+    "image_hashes": [],
+    "image_paths": [],
+    "model": "openai/gpt-6.1-sol",
+    "n_anchors": 0,
+    "prompt": "Estimate human intervals for:\n- id A32W12\n  Target-centre distance: 32 mm\n  Target width: 12 mm\n- id A32W4\n  Target-centre distance: 32 mm\n  Target width: 4 mm\n- id A32W8\n  Target-centre distance: 32 mm\n  Target width: 8 mm\n- id A48W12\n  Target-centre distance: 48 mm\n  Target width: 12 mm\n- id A48W4\n  Target-centre distance: 48 mm\n  Target width: 4 mm\n- id A48W8\n  Target-centre distance: 48 mm\n  Target width: 8 mm\nBrowser reciprocal horizontal pointing. Device: phone. Posture: one_hand_thumb: 7 sessions; two_hands_index: 1 sessions. Dimensions are physical millimetres; target height is 24 mm. Tap or click alternating targets as quickly and accurately as possible. Predict the participant-weighted mean recorded pointing-task interval in milliseconds, including hits and misses. The active target switches after each recorded attempt. The pooled sample combines collector versions; the revised version adds practice and requires a correct starting press. Recorded intervals use successive pointerdown handlers; historical event boundaries are not independently verified. Practice and starting presses are excluded; recorded interruptions are retained.\n\nReturn only JSON: {\"predictions\":[{\"cond_id\":\"...\",\"time_ms\":123.4}]}. Include each requested condition exactly once, with a finite positive time.",
+    "prompt_version": "v2",
+    "protocol_version": 4,
+    "repeat": 3,
+    "representation": "text",
+    "run_id": "34fe587fadce",
+    "scored_cond_ids": [
+      "A32W12",
+      "A32W4",
+      "A32W8",
+      "A48W12",
+      "A48W4",
+      "A48W8"
+    ],
+    "split_seed": 518,
+    "task": "time",
+    "time_var": "recorded_pointing_task_interval"
+  },
+  "time_base_provenance": "",
+  "timestamp_utc": "2026-11-05T23:06:11.209217+00:00",
+  "usage": {
+    "completion_tokens": 219,
+    "latency_ms": 4907.477249973454,
+    "prompt_tokens": 325
+  }
+}

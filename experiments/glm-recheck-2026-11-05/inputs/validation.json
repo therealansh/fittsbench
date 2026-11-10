@@ -1,0 +1,163 @@
+{
+  "gate_a_mackenzie": {
+    "fitts_a": 53.72500000000002,
+    "fitts_b": 147.85,
+    "fitts_r": 0.992111103179665,
+    "mean_err_pct": 3.6000000000000005,
+    "mean_mt_ms": 645.125,
+    "n_conditions": 16,
+    "shannon_a": 81.36532845274337,
+    "shannon_b": 172.83647355107755,
+    "shannon_r": 0.9950506321768336
+  },
+  "gate_b_pdd_conditions": {
+    "display_pitch_mm_per_px": 0.2767249,
+    "expected_participants": 12,
+    "max_id_residual_bits": 0.019155278672505993,
+    "mm_per_px": 0.2769934640522876,
+    "mm_per_px_relative_spread": 0.0009438414346390574,
+    "ms_per_index": 2.0,
+    "n_conditions": 8,
+    "nominal_ids": [
+      2.0,
+      4.0,
+      6.0,
+      8.0
+    ],
+    "pitch_agreement": 0.0009705091673629292,
+    "processed_hz": 500.0
+  },
+  "gate_b_pdd_trials": {
+    "available": true,
+    "inclusion_rule": "all 7,732 retained trajectories represented by the OFC4HCI index pickle",
+    "index_ordering": "N0 <= ndelta <= N1 on every trajectory",
+    "n_conditions": 8,
+    "n_participants": 12,
+    "n_trajectories": 7732,
+    "reciprocal_slope_bits_per_s": 5.116896370098483,
+    "shannon_a": 83.34504130740572,
+    "shannon_b": 195.43096589637466,
+    "shannon_r": 0.9956491890587603,
+    "time_base_provenance": "inherited: PD-Dataset.pickle carries processed-data indices with no timestamp column, so 2 ms per index comes from Mueller et al. (2017), where 1,000 Hz acquisition is downsampled to 500 Hz. Not re-measured.",
+    "time_var": "pdd_click_to_click"
+  },
+  "gate_c_pdd_time_base": {
+    "dt_seconds": 0.002,
+    "measured": false,
+    "provenance": "inherited: PD-Dataset.pickle carries processed-data indices with no timestamp column, so 2 ms per index comes from Mueller et al. (2017), where 1,000 Hz acquisition is downsampled to 500 Hz. Not re-measured."
+  },
+  "gate_d_splits": {
+    "datasets": {
+      "mackenzie": {
+        "1": [
+          "A16W2"
+        ],
+        "3": [
+          "A16W2",
+          "A64W1",
+          "A8W8"
+        ],
+        "5": [
+          "A16W2",
+          "A64W1",
+          "A8W8",
+          "A16W8",
+          "A16W4"
+        ]
+      },
+      "pdd": {
+        "1": [
+          "ID6_D212"
+        ],
+        "3": [
+          "ID6_D212",
+          "ID2_D212",
+          "ID4_D212"
+        ],
+        "5": [
+          "ID6_D212",
+          "ID2_D212",
+          "ID4_D212",
+          "ID8_D212",
+          "ID6_D353"
+        ]
+      }
+    },
+    "seed": 518
+  },
+  "gate_e_runs": {
+    "n_records": 0
+  },
+  "optional_touchml_gate": {
+    "available": true,
+    "licence": "No explicit licence file is present in the downloaded archive; raw data stays local.",
+    "movement_time_dataset": false,
+    "n_participants": 24,
+    "n_taps": 153600,
+    "n_trials": 384,
+    "postures": [
+      0,
+      1
+    ],
+    "schema_has_posture": true,
+    "schema_has_target_size": true,
+    "schema_has_touch_and_target_locations": true,
+    "sessions": [
+      0,
+      1
+    ],
+    "target_sizes_px": [
+      [
+        0,
+        0
+      ],
+      [
+        69,
+        122
+      ],
+      [
+        156,
+        157
+      ],
+      [
+        1080,
+        157
+      ]
+    ],
+    "trial_modes": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  "wobbrock_identity": {
+    "checks": [
+      {
+        "A": 32.0,
+        "W": 8.0,
+        "predicted_error": 0.03882847958682023
+      },
+      {
+        "A": 212.0,
+        "W": 14.1,
+        "predicted_error": 0.03882847958682023
+      },
+      {
+        "A": 8.0,
+        "W": 8.0,
+        "predicted_error": 0.03882847958682012
+      },
+      {
+        "A": 1275.0,
+        "W": 5.0,
+        "predicted_error": 0.03882847958682012
+      }
+    ],
+    "identity": 0.0388
+  }
+}

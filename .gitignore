@@ -1,0 +1,23 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.cache/
+.DS_Store
+.idea/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+build/
+*.log
+*.pid
+*.lock
+!requirements.lock
+*.aux
+*.out
+benchmark/data/touchml/TouchML.zip
+benchmark/data/touchml/touchesDB.sqlite
+# Raw observations, recorded runs, and frozen result tables are intentionally tracked.
