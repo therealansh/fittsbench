@@ -2152,6 +2152,10 @@
       "export_sha256": "1c87137fdf266f20ddd8c1e0858617c1673ff7bb26715f35de11ece506cb7e46",
       "source_sha256": "1c87137fdf266f20ddd8c1e0858617c1673ff7bb26715f35de11ece506cb7e46"
     },
+    "deliverables/FittsBench_3_Minute_Pitch.html": {
+      "export_sha256": "291aaa21ebea02432350b4f64d0f3836fb50a338a12a9684d7e64ccb2ff2b703",
+      "source_sha256": "291aaa21ebea02432350b4f64d0f3836fb50a338a12a9684d7e64ccb2ff2b703"
+    },
     "deliverables/latex-report/FittsBench_Project_Report.pdf": {
       "export_sha256": "a0b5badd027890e71e90a57d7f0946c4dd4a495f20ddb3a8def9638fb06e0a56",
       "source_sha256": "a0b5badd027890e71e90a57d7f0946c4dd4a495f20ddb3a8def9638fb06e0a56"
