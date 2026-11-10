@@ -6,14 +6,15 @@ const fs = require('node:fs');
 const path = require('node:path');
 const vm = require('node:vm');
 
-const web = path.join(__dirname, '..');
+const web = process.env.EXPLORER_WEB || path.join(__dirname, '..');
 const repo = path.join(web, '..', '..');
-const results = path.join(repo, 'experiments/glm-recheck-2026-11-07/results');
+const results = process.env.EXPLORER_RESULTS || path.join(repo, 'experiments/glm-recheck-2026-11-07/results');
+const fixtures = path.resolve(__dirname, '../../../experiments/glm-recheck-2026-11-07/results');
 const html = fs.readFileSync(path.join(web, 'index.html'), 'utf8');
 const script = html.match(/<script>([\s\S]*?)<\/script>/)[1];
 
 function csv(name) {
-  const [head, ...lines] = fs.readFileSync(path.join(results, name), 'utf8').trim().split('\n');
+  const [head, ...lines] = fs.readFileSync(path.join(fixtures, name), 'utf8').trim().split('\n');
   const keys = head.split(',');
   return lines.map(l => Object.fromEntries(l.split(',').map((v, i) => [keys[i], v])));
 }
@@ -47,7 +48,7 @@ test('shows a loading state, then loads the four final-campaign files', async ()
   assert.match(x.el('status').innerHTML, /Loading final-campaign results/);
   assert.equal(await x.run('ready'), true);
   assert.deepEqual(x.requested.sort(), ['conditions.csv', 'predictions.csv', 'table1_dataset_validation.csv',
-    'table3_rq2_calibration.csv'].map(f => `experiments/glm-recheck-2026-11-07/results/${f}`));
+    'table3_rq2_calibration.csv'].map(f => path.relative(repo, path.join(results, f))));
   assert.equal(x.el('status').innerHTML, '');
   assert.equal(x.el('controls').hidden, false);
   assert.equal(x.read('S.preds.length'), 5568);

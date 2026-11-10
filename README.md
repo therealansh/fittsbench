@@ -172,6 +172,8 @@ browser collector in [`web/`](web/README.md) for this study.
 
 ## 🔍 Explore the results
 
+[**Open the live explorer →**](https://therealansh.com/projects/fittsbench/)
+
 The interactive explorer in [`benchmark/web/index.html`](benchmark/web/index.html) plots each
 measured human condition mean, the saved LLM predictions (mean and range of the three calls)
 and both Fitts lines: the same-anchor predictive baseline (3 or 5 anchors only) and the
@@ -191,6 +193,24 @@ Then open <http://localhost:8000/benchmark/web/>.
 Measured timing, error rate and off-grid fit proxies are separate modes. Only held-out
 conditions are scored. Anchors are drawn as open rings and are never scored. The controls
 only offer combinations that exist in the results.
+
+### Automatic website publishing
+
+Push explorer changes to `main` in this repository. The
+[Publish explorer workflow](.github/workflows/publish-explorer.yml) tests the
+source and deployment copy, then updates only `projects/fittsbench/` on the
+`master` branch of `therealansh/therealansh.github.io`. GitHub Pages publishes
+that commit at the live URL above. Changes to `benchmark/web/`, campaign results
+CSVs, the builder or the workflow trigger it; documentation-only changes do not.
+You can also run it manually from the Actions tab.
+
+The website copy is generated; edit the explorer here, not in the website repo.
+The `WEBSITE_DEPLOY_KEY` Actions secret is a deploy key with write access only
+to the website repository. No personal access token is needed. Failed tests
+leave the current website unchanged. Deployment takes a few minutes.
+
+For a local deployment preview, run `python3 scripts/build_explorer.py build/explorer`
+(the output directory must be new), then serve `build/` with a static server.
 
 ---
 

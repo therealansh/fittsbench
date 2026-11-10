@@ -1,0 +1,55 @@
+name: Publish explorer
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'benchmark/web/**'
+      - 'experiments/**/results/*.csv'
+      - 'scripts/build_explorer.py'
+      - '.github/workflows/publish-explorer.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: publish-explorer
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - name: Test and package explorer
+        run: |
+          node benchmark/web/tests/explorer.test.cjs
+          python3 scripts/build_explorer.py "$RUNNER_TEMP/fittsbench-explorer"
+          EXPLORER_WEB="$RUNNER_TEMP/fittsbench-explorer" EXPLORER_RESULTS="$RUNNER_TEMP/fittsbench-explorer/results" node benchmark/web/tests/explorer.test.cjs
+      - name: Check out website
+        uses: actions/checkout@v6
+        with:
+          repository: therealansh/therealansh.github.io
+          ref: master
+          path: website
+          ssh-key: ${{ secrets.WEBSITE_DEPLOY_KEY }}
+      - name: Publish generated files
+        working-directory: website
+        run: |
+          mkdir -p projects/fittsbench
+          rsync -a --delete "$RUNNER_TEMP/fittsbench-explorer/" projects/fittsbench/
+          git add -- projects/fittsbench
+          if git diff --cached --quiet; then
+            echo "Explorer is already up to date."
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "Publish FittsBench explorer from ${GITHUB_SHA}"
+          git pull --rebase origin master
+          git push origin HEAD:master

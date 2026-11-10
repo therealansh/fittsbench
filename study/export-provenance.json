@@ -26550,7 +26550,9 @@
     "study/RELEASE.md",
     "study/VALIDATION.md",
     "tests/test_release.py",
-    "benchmark/web/tests/explorer.test.cjs"
+    "benchmark/web/tests/explorer.test.cjs",
+    ".github/workflows/publish-explorer.yml",
+    "scripts/build_explorer.py"
   ],
   "transformations": {
     "benchmark/data/README.md": "Public-copy portability, documentation, optional-data handling, or exported-manifest checksum update; see study/RELEASE.md.",
