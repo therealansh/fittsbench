@@ -16,6 +16,7 @@
 [**📄 Read the paper**](deliverables/latex-report/FittsBench_Project_Report.pdf) ·
 [**▶️ Reproduce**](#%EF%B8%8F-reproduce-in-four-commands) ·
 [**📊 Results**](#-results-at-a-glance) ·
+[**🔍 Explorer**](#-explore-the-results) ·
 [**🧪 Collector**](web/README.md) ·
 [**📜 Protocol**](study/protocol.md)
 
@@ -169,6 +170,30 @@ browser collector in [`web/`](web/README.md) for this study.
 
 ---
 
+## 🔍 Explore the results
+
+The interactive explorer in [`benchmark/web/index.html`](benchmark/web/index.html) plots each
+measured human condition mean, the saved LLM predictions (mean and range of the three calls)
+and both Fitts lines: the same-anchor predictive baseline (3 or 5 anchors only) and the
+full-data reference fit. Use it to switch between datasets, models, anchor counts, prompts and
+representations. It reads the final campaign's tables in place from
+`experiments/glm-recheck-2026-11-07/results/`, works offline and makes no model calls.
+
+Serve the **repository root** with any static server. Opening the file directly
+(`file://`) does not work, because browsers block local `fetch` requests:
+
+```sh
+python3 -m http.server 8000
+```
+
+Then open <http://localhost:8000/benchmark/web/>.
+
+Measured timing, error rate and off-grid fit proxies are separate modes. Only held-out
+conditions are scored. Anchors are drawn as open rings and are never scored. The controls
+only offer combinations that exist in the results.
+
+---
+
 ## ▶️ Reproduce in four commands
 
 The default reproduction uses **saved model responses**. It runs **offline**,
@@ -294,6 +319,7 @@ failed trials, is about $3.58.</sub>
 | `benchmark/fittsbench/`, `benchmark/tests/` | Classical models, benchmark analysis, provider adapters and tests |
 | `fittsbench/`, `tests/` | Collected-session pipeline and tests |
 | `web/` | Browser collector, deployment configuration and 13 behavior checks |
+| `benchmark/web/` | Results explorer for the final campaign, and its data-loading checks |
 | `experiments/` | All seven November campaign folders, frozen inputs, requests, run records and saved results |
 | `benchmark/runs/`, `benchmark/experiments/` | Earlier protocol runs and frozen specifications |
 | `results/final-audit-2026-11-07/` | Archived final audit and phone comparisons |

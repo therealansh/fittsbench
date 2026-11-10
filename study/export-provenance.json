@@ -2017,7 +2017,7 @@
       "source_sha256": "c8e23e5c3499d328ce87c908dd440a031377cc22089918527cef4c203c79521e"
     },
     "benchmark/tests/test_explorer.py": {
-      "export_sha256": "173b9778699ff8f73f46758df7125114113469af996c5e67329e737392276f75",
+      "export_sha256": "b7890c6b210d2c5c661998bd7c66781c30ed922bc42fe1f25f7a980ad325e936",
       "source_sha256": "173b9778699ff8f73f46758df7125114113469af996c5e67329e737392276f75"
     },
     "benchmark/tests/test_fit.py": {
@@ -2089,7 +2089,7 @@
       "source_sha256": "cdc56ca2f64647bbf26aeafc5a6602ae4a8ddd2cfd49bca3e347ba8df2e4cc67"
     },
     "benchmark/web/index.html": {
-      "export_sha256": "8f079d69ee00fb7e43a43ab9290680df79b6c49ac1d75c673c4733d4dec5c41b",
+      "export_sha256": "0d9425c772853879927e6fde56057396aa888c78db3cfcfe9f5b77e8013c2a5f",
       "source_sha256": "8f079d69ee00fb7e43a43ab9290680df79b6c49ac1d75c673c4733d4dec5c41b"
     },
     "benchmark/web/tapping.html": {
@@ -26549,7 +26549,8 @@
     "scripts/reproduce.py",
     "study/RELEASE.md",
     "study/VALIDATION.md",
-    "tests/test_release.py"
+    "tests/test_release.py",
+    "benchmark/web/tests/explorer.test.cjs"
   ],
   "transformations": {
     "benchmark/data/README.md": "Public-copy portability, documentation, optional-data handling, or exported-manifest checksum update; see study/RELEASE.md.",
@@ -26682,6 +26683,8 @@
     "results/final-audit-2026-11-07/phone_session_diagnostics.csv": "Relocated paths and/or pseudonymized name-like participant labels; numerical observations unchanged.",
     "results/final-audit-2026-11-07/phone_timing_predictions.csv": "Relocated paths and/or pseudonymized name-like participant labels; numerical observations unchanged.",
     "scripts/final_audit.py": "Relocated paths and/or pseudonymized name-like participant labels; numerical observations unchanged.",
-    "study/collected-pipeline.md": "Relocated paths and/or pseudonymized name-like participant labels; numerical observations unchanged."
+    "study/collected-pipeline.md": "Relocated paths and/or pseudonymized name-like participant labels; numerical observations unchanged.",
+    "benchmark/web/index.html": "Explorer now reads the final campaign results in place from experiments/glm-recheck-2026-11-07/results/ and its test replays the archived scores; no result values changed.",
+    "benchmark/tests/test_explorer.py": "Explorer now reads the final campaign results in place from experiments/glm-recheck-2026-11-07/results/ and its test replays the archived scores; no result values changed."
   }
 }
