@@ -13,7 +13,8 @@
 ![Tests](https://img.shields.io/badge/tests-251%20core%20%2B%2025%20collector-informational)
 ![Status](https://img.shields.io/badge/data%20frozen-7%20Nov%202026-lightgrey)
 
-[**📄 Read the paper**](deliverables/latex-report/FittsBench_Project_Report.pdf) ·
+[**📄 Read the paper**](deliverables/latex-report/FittsBench_Project_Report-Ansh.pdf) ·
+[**LaTeX source**](deliverables/FittsBench_LaTeX_Source.zip) ·
 [**▶️ Reproduce**](#%EF%B8%8F-reproduce-in-four-commands) ·
 [**📊 Results**](#-results-at-a-glance) ·
 [**🔍 Explorer**](#-explore-the-results) ·
@@ -245,7 +246,10 @@ It writes only to `build/reproduction/`, leaving archived inputs, runs and resul
 2. Rebuilds the 17-session collected-data analysis (1,530 recorded attempts).
 3. Rescores the final 915 saved model-call cells and regenerates their tables and figures.
 4. Recomputes the final audit and exploratory phone comparisons.
-5. Regenerates the paper's tables and figures.
+5. Regenerates the analysis tables and figures. Checks Table 5 on fixed test
+   conditions, the phone refit and all 72 paired intervals in Section 5.
+   The intervals are written to `deliverables/latex-report/tables/paired_intervals.csv`
+   inside the reproduction directory. The manuscript itself is edited separately.
 6. Compares 23 CSV tables with the archived values (absolute tolerance 1e-8,
    relative tolerance 1e-10) and writes `reproduction-check.json`.
 
@@ -285,7 +289,7 @@ revalidated as part of packaging.
 <details>
 <summary><b>Rebuild the paper and run the collector</b></summary>
 
-Read `deliverables/latex-report/FittsBench_Project_Report.pdf`. After reproducing,
+Read `deliverables/latex-report/FittsBench_Project_Report-Ansh.pdf`. After reproducing,
 compile the regenerated source from `build/reproduction/deliverables/latex-report/`:
 
 ```sh
@@ -392,7 +396,7 @@ See [dataset provenance](benchmark/data/README.md) and
 5. Bi, X., Zhai, S. 2016. Predicting finger-touch accuracy based on the Dual Gaussian Distribution Model. *UIST.* [doi](https://doi.org/10.1145/2984511.2984546)
 6. Buschek, D., Alt, F. 2015. TouchML. *IUI.* [dataset](https://www.medien.ifi.lmu.de/touchml/)
 
-The full reference list is in the [paper](deliverables/latex-report/FittsBench_Project_Report.pdf).
+The full reference list is in the [paper](deliverables/latex-report/FittsBench_Project_Report-Ansh.pdf).
 
 ---
 

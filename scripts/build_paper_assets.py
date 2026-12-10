@@ -51,19 +51,23 @@ def main():
     # Same primary score as the frozen pipeline: absolute errors before repeat averaging.
     eligible=r[r.dataset.isin(['mackenzie','pdd']) & r.n_anchors.isin([3,5])]
     assert len(eligible)==48 and (eligible.primary_mae<eligible.same_anchor_fits_mae).sum()==10
-    fig,axes=plt.subplots(2,2,figsize=(7.1,4.7),sharex=True,layout='constrained')
+    fig,axes=plt.subplots(2,2,figsize=(7.1,3.9),sharex=True,layout='constrained')
     colors=['#0072B2','#E69F00','#009E73','#CC79A7','#D55E00','#666666']
     for ax,d,label in zip(axes.flat,['mackenzie','pdd','collected_phone_including','collected_trackpad_including'],
                          ['(a) Published stylus','(b) Published mouse','(c) Collected phone','(d) Collected trackpad']):
-        for (m,_),short,color,marker in zip(MODELS.items(),SHORT,colors,['o','v','^','D','P','x']):
+        # Small horizontal offsets keep overlapping models visible; the scores are unchanged.
+        for i,((m,_),short,color,marker) in enumerate(zip(MODELS.items(),SHORT,colors,['o','v','^','D','P','x'])):
             vals=av.loc[(d,m)]
-            ax.plot(vals.index,vals.values,marker=marker,ms=3.5,lw=1.3,color=color,label=short)
+            ax.plot(vals.index+(i-2.5)*.07,vals.values,marker=marker,ms=4,lw=1.3,color=color,label=short)
         baseline=r[(r.dataset==d)&r.n_anchors.isin([3,5])].groupby('n_anchors').same_anchor_fits_mae.first()
         ax.plot(baseline.index,baseline.values,'ks--',lw=1.3,ms=4,label='Fitts')
-        ax.set(title=label,ylabel='MAE (ms)',xticks=[0,1,3,5],ylim=(0,None))
+        ax.set(ylabel='MAE (ms)',xticks=[0,1,3,5],ylim=(0,None))
+        ax.set_title(label,fontsize=10)
+        ax.tick_params(labelsize=9)
         ax.grid(axis='y',alpha=.2)
     for ax in axes[1]:ax.set_xlabel('Measured anchor conditions')
-    axes[0,1].legend(ncol=3,loc='upper right',fontsize=7,frameon=False)
+    handles,labels=axes[0,0].get_legend_handles_labels()
+    fig.legend(handles,labels,ncol=7,loc='outside upper center',fontsize=9,frameon=False)
     save(fig,'calibration')
     rq3=pd.read_csv(R/'table5_rq3_representation.csv')
     reps=['structured','natural_language','rendered_interface']

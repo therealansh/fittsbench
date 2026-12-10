@@ -1,38 +1,39 @@
-# FittsBench LaTeX report
+# FittsBench project report
 
-`FittsBench_Project_Report.tex` is the main source. The accompanying `figures/`
-and `tables/` files are required. References are embedded in the source; there
-is no separate bibliography file.
+The main file is FittsBench_Project_Report.tex. It uses the two-column ACM
+proceedings layout with the sigconf and nonacm options. This is a course
+report, so it has no ACM publication or rights information.
 
-## Compile
+## Build
 
-From this directory:
+Upload the source ZIP to Overleaf and select XeLaTeX. For a local build
+with TeX Live, run the following command in this directory.
 
-```sh
-tectonic FittsBench_Project_Report.tex
-```
+    latexmk -xelatex FittsBench_Project_Report.tex
 
-This command was used to build and check the supplied PDF. Tectonic may download
-standard TeX packages on its first run. After caching, `tectonic --only-cached
-FittsBench_Project_Report.tex` also works. The source can be uploaded as a ZIP to
-Overleaf; select XeLaTeX and this file as the main document. The Overleaf build
-has not been independently tested.
+Tectonic also runs the necessary BibTeX and LaTeX passes.
 
-## Results and figures
+    tectonic FittsBench_Project_Report.tex
 
-The supplied vector figures and table fragments are generated from the completed
-7 November 2026 campaign and its offline audit. They require no API calls to use.
-In the full project checkout, regenerate them with:
+Keep references.bib, ACM-Reference-Format.bst and the figures directory
+alongside the main file. All tables are editable in the main file.
+The supplied PDF was checked with Tectonic and acmart 1.83. It has seven
+pages including references. The preamble uses NewTX
+math letters only as a fallback for an older installation missing the
+Libertine math metrics. Other template versions may paginate differently.
 
-```sh
-.venv/bin/python scripts/build_paper_assets.py
-```
+## Figures and data
 
-`asset_provenance.json` records the hashes of the source result files. Raw
-participant recordings, API responses and credentials are not part of this
-source package. Rebuilding the PDF uses the supplied assets and does not require
-the experiment environment.
+Figures 1 and 3 and the tapping sequence in Figure 2 use TikZ.
+Figure 2 also uses scale.png. Figures 4 and 5 use calibration.pdf and
+secondary.pdf. No participant files or API calls are needed to compile.
 
-The earlier Word report is preserved separately. The original calibration-based
-FFitts evaluation remains future work; this paper reports the completed
-nominal-width variant as exploratory analysis.
+The values come from the completed 7 November 2026 campaign and its
+offline audit. Figure 3 uses the PDD time rows in predictions.csv for
+GPT-6.1 Sol, three anchors and prompt v1. Its bars show the mean of
+three predictions minus the measured mean. The worked example uses
+the first call (f8582b00705c). Tables 3 and 4 average per-call errors
+over both prompts in table3_rq2_calibration.csv. The source data are in
+experiments/glm-recheck-2026-11-07/results in the full project.
+
+The bibliography uses the supplied public-domain ACM BibTeX style.

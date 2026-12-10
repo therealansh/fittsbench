@@ -1,139 +1,208 @@
-\documentclass[11pt,letterpaper]{article}
-\usepackage[margin=0.82in]{geometry}
-\usepackage[T1]{fontenc}
-\usepackage{newtxtext,newtxmath}
-\usepackage{microtype}
-\usepackage{graphicx}
-\usepackage{booktabs,tabularx,array}
-\usepackage{amsmath}
-\usepackage{xcolor}
+\documentclass[sigconf,nonacm]{acmart}
+\settopmatter{printfolios=true,printacmref=false,printccs=false}
+\usepackage{tabularx}
 \usepackage{tikz}
 \usetikzlibrary{arrows.meta,positioning}
-\usepackage{caption}
-\usepackage{placeins}
 \usepackage{enumitem}
-\usepackage[hidelinks]{hyperref}
 \definecolor{blue}{HTML}{0072B2}
 \definecolor{green}{HTML}{007F65}
 \definecolor{grey}{HTML}{555555}
-\captionsetup{font=small,labelfont=bf,skip=6pt}
-\setlength{\parskip}{3pt}
-\setlength{\parindent}{1em}
-\setlength{\textfloatsep}{12pt plus 2pt minus 2pt}
-\setlength{\intextsep}{10pt plus 2pt minus 2pt}
-\setlength{\emergencystretch}{1.5em}
-\widowpenalty=10000
-\clubpenalty=10000
-\renewcommand{\arraystretch}{1.12}
-\setlist{nosep,leftmargin=1.5em}
 \newcommand{\MAE}{\operatorname{MAE}}
-\newcommand{\erf}{\operatorname{erf}}
-\newcommand{\code}[1]{\texttt{\small #1}}
-\title{\vspace{-1.5em}\textbf{FittsBench: Comparing Language Models with\protect\\Fitts' Law for Human Pointing Time}}
-\author{Ansh Tyagi\\Department of Computer Science, Stony Brook University}
-\date{}
-\hypersetup{pdftitle={FittsBench: Comparing Language Models with Fitts' Law for Human Pointing Time},pdfauthor={Ansh Tyagi}}
-
+\newcommand{\code}[1]{\texttt{#1}}
+% Tectonic's older offline bundle can contain the Libertine text fonts
+% without the corresponding math metrics. Full TeX installs use ACM defaults.
+\makeatletter
+\@ifclasslater{acmart}{2022/02/20}{}{%
+  \IfFileExists{nxlmi.tfm}{}{%
+    \tx@libertinefalse%
+    \SetSymbolFont{letters}{normal}{OML}{ntxmi}{m}{it}%
+    \SetSymbolFont{letters}{bold}{OML}{ntxmi}{b}{it}%
+    \SetSymbolFont{operators}{normal}{OT1}{lmr}{m}{n}%
+    \SetSymbolFont{operators}{bold}{OT1}{lmr}{bx}{n}%
+  }%
+}
+\makeatother
 \begin{document}
-\maketitle
-\vspace{-1.8em}
+\raggedbottom
+\setlength{\emergencystretch}{1em}
+\title[FittsBench]{FittsBench: Can Language Models Predict\texorpdfstring{\\}{ }Pointing Time Better Than Fitts' Law?}
+\author{Ansh Tyagi}
+\affiliation{
+  \department{Department of Computer Science}
+  \institution{Stony Brook University}
+  \city{Stony Brook}
+  \state{NY}
+  \country{USA}
+}
 \begin{abstract}
-Language models can give numerical estimates of human performance, but these estimates need to be tested against measured behaviour. FittsBench compares six language models with human pointing data and a Fitts-law baseline using the same calibration examples. The benchmark covers published stylus and mouse data and 1,530 recorded phone and trackpad attempts. It contains 915 completed model responses, with two prompt versions and three repeated calls for each main configuration. Measured examples often reduce timing error, but language models beat the same-anchor Fitts baseline in only 10 of 48 calibrated comparisons on the published datasets. In a separate GPT-only test, structured input gives a mean absolute error of 111.84\,ms, compared with 354.10\,ms for rendered interfaces. Exploratory phone tests find no gain from a fitted Finger-Fitts parameter, while a simple empirical accuracy predictor outperforms the Gaussian alternatives. The results show that calibrated language-model estimates can be useful for some aggregate conditions, but do not consistently improve on a simple motor model or replace measurements from people.
+How accurately can a large language model (LLM) predict how long a person takes to select a target? We built FittsBench to compare six LLMs with Fitts' law. We used published stylus and mouse data and recorded 1,530 phone and trackpad attempts. Three measured examples reduced average LLM error on all four devices when we kept the test conditions fixed. On the published data, LLMs beat Fitts' law in only 10 of 48 comparisons, each by less than 5\,ms. GPT's predictions closely matched the fitted line. On the phone, LLMs won eight of 12 comparisons. Removing one 12.57-second attempt and refitting only Fitts' law brought its error below all 12 original LLM scores. Input format also mattered. On the mouse task, GPT's mean absolute error was 112\,ms with numbers and 354\,ms with drawings. When a few timings are available, we recommend starting with Fitts' law and checking both time and misses with users.
 \end{abstract}
 
+\keywords{Fitts' law, pointing time, target selection, large language models, touch input}
+\maketitle
 \section{Introduction and motivation}
-Pointing is a common action in graphical interfaces. A user moves a finger, stylus or cursor towards a target and selects it. Target distance and size affect the time required. A useful prediction can help compare interface layouts before a larger user study. However, the prediction must be accurate enough to support that comparison.
+Suppose we reduce the width of a phone button from 8\,mm to 4\,mm to make space for another button. How much longer will people take to tap it? Will they miss it more often? An estimate can help a designer decide which layouts to test with users.
 
-Large language models (LLMs) can estimate task time from a text description without requiring the designer to write a mathematical model. This makes them convenient, but convenience does not establish accuracy. A model may produce a reasonable-looking number while missing the time scale, device effect or change caused by target size. Work on synthetic HCI data motivates checking such outputs against human observations~\cite{hamalainen2023}.
+Fitts' law relates pointing time to the distance and width of a target~\cite{fitts1954,mackenzie1992tool}. We call each combination of distance and width a \emph{condition}. If we measure the time for a few conditions, we can fit a line and predict the time for the others. We call these measured examples \emph{anchors}.
 
-Fitts' law gives a strong reference for this test. It predicts movement time from distance and width using two fitted coefficients~\cite{fitts1954,mackenzie1992tool}. FittsBench asks whether an LLM can predict observed condition means, both without examples and after seeing a few measured conditions. These measured examples are called \emph{anchors}. The central comparison gives the LLM and the classical baseline the same anchors, then scores only the remaining conditions.
+An LLM can estimate time without any recordings. Once we have a few timings, we can put them in a prompt or use them to fit Fitts' law. A fair comparison shows both methods the same examples and tests them on targets whose times we kept aside.
 
-\begin{figure}[htbp]
-\centering
-\begin{tikzpicture}[font=\small,>=Latex,
- box/.style={draw=grey,rounded corners=2pt,align=center,minimum height=1.05cm,text width=3.05cm},
- arrow/.style={->,line width=.7pt}]
-\node[box] (source) at (0,0) {Human data\\and geometry};
-\node[box] (split) at (3.7,0) {Fixed split\\$k$ measured anchors};
-\node[box,draw=blue] (llm) at (7.5,.85) {Language model\\geometry + anchors};
-\node[box,draw=green] (fitts) at (7.5,-.85) {Fitts baseline\\same anchors};
-\node[box] (score) at (11.3,0) {Error on held-out\\human conditions};
-\draw[arrow] (source)--(split);
-\draw[arrow,blue] (split.east)--(llm.west);
-\draw[arrow,green] (split.east)--(fitts.west);
-\draw[arrow] (llm.east)--(score.north west);
-\draw[arrow] (fitts.east)--(score.south west);
-\draw[arrow,dashed] (split.south)--++(0,-1.65)-|node[pos=.45,below,font=\footnotesize]{Held-out outcomes used only for scoring} (score.south);
-\end{tikzpicture}
-\caption{The main comparison. Geometry and measured anchors are inputs to the predictors. Held-out outcomes are not shown to either predictor. A two-parameter Fitts fit is evaluated only when at least three anchors are available.}
-\label{fig:pipeline}
-\end{figure}
+Our contributions are a benchmark that compares LLMs with Fitts' law on four devices (Figure~\ref{fig:pipeline}), a new phone and trackpad dataset with a browser task for collecting recordings, and an evaluation of how examples and input format affect predictions. An interactive explorer lets readers inspect each prediction.
 
-\begin{samepage}
-The study addresses three questions:
-\begin{enumerate}[label=\textbf{RQ\arabic*.}]
-\item How accurately do LLMs predict human pointing time without measured examples?
-\item How do one, three or five anchors change prediction error, compared with a baseline given the same information?
-\item Does changing the representation of the same geometry change the predictions?
+\noindent\textbf{Research questions}
+\begin{enumerate}[label=\textbf{RQ\arabic*.},itemsep=4pt]
+\item How accurately can an LLM predict pointing time without any measured examples?
+\item Do measured examples help? How do LLMs compare with Fitts' law given the same examples?
+\item Does the error change when we show the same targets as numbers, sentences or images?
 \end{enumerate}
-\end{samepage}
-
-The contribution is a reproducible comparison across devices, calibration levels and prompt wordings. The saved records link each prediction to its input, model, provider and observed value. Additional analyses examine equal-difficulty pairs, error-rate prediction, off-grid geometry and touch accuracy. These extensions have separate purposes and are not pooled into one overall score.
-
-The claim is limited to predicting aggregate observations in the tested conditions. Good predictions do not prove human-like motor reasoning. Published datasets and Fitts' law may be present in model training material. The study also does not treat repeated LLM calls as synthetic participants.
 
 \section{Related work}
-Fitts~\cite{fitts1954} related movement time to the precision required by a target. MacKenzie~\cite{mackenzie1992tool,mackenzie1992movement} discussed its use in HCI and compared formulations of the index of difficulty. The present study uses the Shannon formulation for prediction and the original formulation to verify a published stylus table. The Pointing Dynamics Dataset (PDD) comes from work on control-theoretic models of pointing~\cite{muller2017}. It provides a second device and a different timing endpoint.
+MacKenzie studied how different measures of target difficulty predict movement time~\cite{mackenzie1992movement,mackenzie1992tool}. Fitts' law needs only two fitted values, which makes it useful when we have few measurements. When people miss often, standard practice replaces the nominal width with an effective width computed from the spread of selections~\cite{soukoreff2004}. We used nominal widths throughout.
+\begin{figure}[!h]
+\centering
+\begin{tikzpicture}[font=\small,>=Latex,yscale=.86,
+ box/.style={rounded corners=2pt,draw=black!50,align=center,
+   minimum height=9.5mm,inner sep=3pt,line width=.55pt},
+ pathline/.style={line width=.65pt,draw=black!65},
+ arr/.style={pathline,->}]
+\node[box,fill=black!3,text width=5.4cm] (data) at (-.47,0)
+ {\textbf{Measure pointing time}\\8 mouse conditions};
+\node[box,text width=4.65cm] (train) at (-.47,-1.63)
+ {\textbf{Choose 3 conditions}\\Share their times with both methods};
+\node[box,draw=blue,fill=blue!5,text width=3.14cm] (llm) at (-2.35,-3.48)
+ {\textbf{Language model}\\Predict the other 5 times};
+\node[box,draw=green,fill=green!5,text width=3.14cm] (fit) at (1.43,-3.48)
+ {\textbf{Fitts' law}\\Fit a line and predict};
+\node[box,fill=black!3,text width=6.85cm] (score) at (-.47,-5.5)
+ {\textbf{Check predictions against the 5 remaining times}\\Calculate the mean absolute error for each method};
+\draw[arr] (data.south -| train.north) -- (train.north);
+\coordinate (split) at (-.47,-2.55);
+\draw[pathline] (train.south) -- (split);
+\draw[arr,draw=blue] (split) -| (llm.north);
+\draw[arr,draw=green] (split) -| (fit.north);
+\draw[arr,draw=blue] (llm.south) -- (llm.south |- score.north);
+\draw[arr,draw=green] (fit.south) -- (fit.south |- score.north);
+\draw[arr,dashed] (data.east) -- (3.89,0) -- (3.89,-5.5) -- (score.east);
+\node[rotate=90,fill=white,inner sep=3pt,font=\footnotesize] at (3.89,-2.72)
+ {Keep 5 times aside for testing};
+\end{tikzpicture}
+\caption{Both methods receive the distance and width for all eight mouse conditions and three measured times. We test their predictions against the five remaining times.}
+\label{fig:pipeline}
+\Description{Three of eight measured mouse times go to both predictors. The other five go directly to the scoring step.}
+\end{figure}
+Researchers have used LLMs to generate responses for HCI studies~\cite{hamalainen2023} and to estimate task times for people using an upper-limb prosthesis~\cite{park2025}. Such responses can differ considerably from human behaviour. In 12 first-click tests with 3,431 participants, GPT clicked differently from people in 53\% of tasks~\cite{kuric2026}. In agent evaluations, success rates changed by up to 9 percentage points with the LLM that simulated the users~\cite{seshadri2026}. It remains unclear how accurately LLMs predict basic motor performance compared with established HCI models. FittsBench studies this question with pointing tasks on four input devices.
 
-H\"am\"al\"ainen et al.~\cite{hamalainen2023} studied LLM-generated HCI research responses. Their work concerns synthetic research data rather than low-level movement time. Park et al.'s HPM-NL~\cite{park2025} uses GPT-assisted natural-language modelling to estimate task-completion time for upper-limb prosthesis tasks. FittsBench directly scores condition-level pointing estimates against recorded human times and a simple baseline.
+On a phone, a person may aim at the centre and still miss a small target. Finger-Fitts accounts for uncertainty in finger placement~\cite{bi2013,ko2021}. The Dual Gaussian model uses the spread of taps to estimate the chance of a hit~\cite{bi2016,yamanaka2020}. We check both ideas on our phone recordings.
 
-Touch input requires additional care because endpoint variability includes finger-related imprecision. FFitts separates absolute finger precision from movement-related variability~\cite{bi2013}. Ko et al.~\cite{ko2021} studied variants using nominal or effective target width and either measured or fitted ambiguity parameters. The Dual Gaussian model predicts touch accuracy from target size and endpoint variance~\cite{bi2016}; later work examined its use when movement starts on the screen~\cite{yamanaka2020}. TouchML provides a separate dataset for spatial touch analysis~\cite{buschek2015}. These works motivate the optional comparisons, without making their data or assumptions interchangeable.
+\begin{figure*}[!t]
+\centering
+\begin{minipage}[c]{.52\linewidth}
+\includegraphics[width=\linewidth]{figures/scale.png}
+\end{minipage}\hfill
+\begin{minipage}[c]{.455\linewidth}\centering
+\begin{tikzpicture}[x=1cm,y=1cm,font=\small]
+\foreach \x/\y in {0/0,3.65/0,0/-1.24,3.65/-1.24}{
+\draw[rounded corners=1pt,thick] (\x,\y) rectangle ++(.31,.83);}
+\foreach \x/\y in {0/0,3.65/-1.24}{
+\fill[blue,rounded corners=1pt] (\x,\y) rectangle ++(.31,.83);
+\node[blue,font=\scriptsize\bfseries] at (\x+.155,\y+1.04) {TAP};}
+\node at (1.98,.41) {First attempt};
+\node at (1.98,-.82) {Next attempt};
+\end{tikzpicture}
+\end{minipage}
+\caption{The participant sets the screen scale (left) and then taps the blue target (right). The target changes sides after every attempt, even if the participant misses it. The sketch is not to scale.}\label{fig:collector}
+\Description{A bank card sets the screen scale. Two vertical targets then take turns turning blue.}
+\end{figure*}
 
-\section{Benchmark design and implementation}
-\label{sec:method}
-\subsection{Data sources and timing definitions}
-Table~\ref{tab:data} summarises the observations. Each condition record contains a dataset name, condition identifier, distance, width, units, timing definition, mean time and, where available, error rate. Measurements from different devices are analysed separately using their original timing definitions.
+\section{The FittsBench prototype}
+\paragraph{Recording a session.}
+In the \href{https://therealansh.com/projects/fittsbench/tapping.html}{\textcolor{blue}{tapping application}}, participants select their device and posture. They match a line on the screen with the short edge of a bank card. This lets us set the target dimensions in millimetres across screens (Figure~\ref{fig:collector}).
 
-\begin{table}[htbp]
+In version 2, participants make six practice attempts. The first correct tap starts each block. The browser records the next 15 attempts, including the time, location and whether the tap hit the target. After six blocks, participants download the file and share it themselves.
+
+\paragraph{Running the benchmark.}
+A Python program computes the mean for each condition, sends the prompts, saves the replies, fits Fitts' law and scores every prediction.
+
+\paragraph{Checking a prediction.}
+In the \href{https://therealansh.com/projects/fittsbench/}{\textcolor{blue}{results explorer}}, select Mouse, GPT-6.1 Sol, three anchors and prompt v1. The three examples all had targets 212\,mm apart. Figure~\ref{fig:explorer} shows the remaining five conditions.
+
+Take the 118\,mm target at a distance of 353\,mm. The measured mean was 492.26\,ms. GPT predicted 467.70\,ms on its first call and Fitts' law predicted 467.68\,ms. Both estimates were about 25\,ms too low.
+\begin{figure*}[!t]
+\centering
+% Mouse, GPT-6.1 Sol, k=3, v1. Times are in milliseconds.
+% Each row gives y, nominal difficulty, distance, observed mean and mean prediction.
+\begin{tikzpicture}[x=1cm,y=1cm,font=\small]
+  \definecolor{early}{HTML}{0072B2}
+  \definecolor{late}{HTML}{B54A10}
+  \node[align=center] at (0,0) {Difficulty\\(bits)};
+  \node[align=center] at (1.85,0) {Distance\\(mm)};
+  \node[align=center] at (3.75,0) {Measured\\(ms)};
+  \node[align=center] at (5.65,0) {GPT mean\\(ms)};
+  \node at (11.1,.20) {Prediction error (ms)};
+  \node[early] at (9.45,-.22) {Too low};
+  \node[late] at (12.75,-.22) {Too high};
+  \draw[grey] (-1.25,-.54) -- (14.6,-.54);
+  \foreach \tick in {-100,-50,50,100}{
+    \draw[black!13] (11.1+.032*\tick,-.55) -- ++(0,-3.05);
+    \node[below] at (11.1+.032*\tick,-3.6) {\tick};
+  }
+  \draw[grey] (11.1,-.55) -- (11.1,-3.6) node[below] {0};
+  \foreach \y/\bits/\dist/\obs/\pred in {
+    -0.86/2/353/492.260569/467.696667,
+    -1.46/4/353/881.975413/856.936667,
+    -2.06/6/353/1215.608715/1247.970000,
+    -2.66/8/212/1727.597151/1633.540000,
+    -3.26/8/353/1601.248450/1633.976667}{
+    \node at (0,\y) {\bits};
+    \node at (1.85,\y) {\dist};
+    \node[anchor=east] at (4.36,\y)
+      {\pgfmathprintnumber[fixed,precision=1,fixed zerofill,1000 sep={}]{\obs}};
+    \node[anchor=east] at (6.26,\y)
+      {\pgfmathprintnumber[fixed,precision=1,fixed zerofill,1000 sep={}]{\pred}};
+    \pgfmathsetmacro{\err}{\pred-\obs}
+    \ifdim\err pt<0pt
+      \def\shadecolor{early}\def\side{east}
+    \else
+      \def\shadecolor{late}\def\side{west}
+    \fi
+    \draw[\shadecolor,line width=4pt] (11.1,\y) -- (11.1+.032*\err,\y)
+      node[anchor=\side,text=\shadecolor,inner xsep=4pt]
+      {$\pgfmathprintnumber[fixed,precision=1,fixed zerofill,showpos]{\err}$};
+  }
+\end{tikzpicture}
+\caption{Mouse predictions for the five test conditions with prompt v1. Each bar shows GPT's mean prediction over three calls minus the measured time. The fitted Fitts' law line was within 0.05\,ms of each GPT mean.}
+\label{fig:explorer}
+\Description{The largest error is an underestimate of 94 milliseconds for the eight-bit target at 212 millimetres.}
+\end{figure*}
+
+The last two rows of Figure~\ref{fig:explorer} show why it helps to check each condition. Both targets have a nominal difficulty of 8 bits. Fitts' law and GPT gave nearly identical times for the two targets. At 212\,mm GPT underestimated the time by 94\,ms. At 353\,mm it overestimated the time by 33\,ms. Averaging these two errors directly would hide part of the difference.
+
+\section{Study design}
+We used published stylus and mouse data so that others can check our results. The models may have seen these data during training, so we also collected new phone and trackpad recordings. We analysed each device separately because the studies measured time differently.
+
+\paragraph{Stylus.}
+We used the 16 conditions in MacKenzie's Table~1~\cite{mackenzie1992movement}. One source unit equals eight pixels. We kept the dimensions in pixels as the source gives no reliable conversion to millimetres. Our mean time of 645.125\,ms and miss rate of 3.6\% agree with the published values after rounding.
+
+\paragraph{Mouse.}
+The Pointing Dynamics Dataset~\cite{muller2017} has 7,732 retained trials from 12 participants. It covers two distances (212 and 353\,mm) and four difficulty levels at each distance. We checked the labels with the OFC4HCI loader~\cite{ofc4hci}.
+
+At 500\,Hz, the time between clicks at samples $N_0$ and $N_1$ is $2(N_1-N_0)$\,ms. We first averaged the times for each person and then gave each person equal weight. Starting the timer at movement onset would shorten the means by 39 to 52\,ms. We used the full interval between clicks. The file lacks the total attempt count needed to calculate the miss rate.
+
+\paragraph{Phone and trackpad.}
+We placed the targets 32 or 48\,mm apart. Each was 24\,mm high and 4, 8 or 12\,mm wide. We collected 1,530 pointing attempts across 17 sessions, with 720 attempts in eight phone sessions and 810 in nine trackpad sessions. We excluded practice and kept all recorded misses and interruptions, so each mean includes missed attempts. The target moved on after a miss. The two app versions handled practice and the starting tap differently, so we described the recorded interval in the prompts.
+
+We gave each participant code equal weight within a device. Seven phone sessions used one-handed thumb input and one used two-handed input with an index finger. We did not record age, gender or handedness.
+
+\subsection{Models and prompts}
+We fixed the OpenRouter provider for each model (Table~\ref{tab:models}). Both prompts gave the device, task and target dimensions. Prompt v2 changed the wording and order used in v1. Each model returned its estimates in milliseconds as JSON. Reasoning settings and token limits were not identical across models, so differences between models may partly reflect these settings.
+
+\begin{table*}[!t]
 \centering\small
-\caption{Data used in the study. TouchML is used only for spatial analysis.}
-\label{tab:data}
-\begin{tabularx}{\linewidth}{@{}l r X X@{}}
-\toprule
-Source & Conditions & Observations & Outcome \\
-\midrule
-MacKenzie stylus & 16 & Published condition means & Movement time; error rate \\
-PDD mouse & 8 & 12 participants; 7,732 retained trajectories & Click-to-click interval \\
-Collected phone & 6 & 8 participant codes; 720 attempts & Recorded pointing interval; hit \\
-Collected trackpad & 6 & 9 participant codes; 810 attempts & Recorded pointing interval; hit \\
-TouchML & 8 groups & 24 participants; 153,600 taps & Touch location; spatial hit \\
-\bottomrule
-\end{tabularx}
-\end{table}
-
-\paragraph{Published stylus data.}
-MacKenzie's Table~1~\cite{mackenzie1992movement} contains 16 distance--width conditions. One experimental unit equals eight pixels. The prompts use pixels because the source does not provide a reliable conversion to physical millimetres. The published rounded summaries are checked before analysis. The transcribed means give 645.125\,ms for time and 3.600\% for error rate. With the original index $\log_2(2A/W)$, the fitted intercept is 53.725\,ms, slope is 147.850\,ms/bit and correlation is 0.992111, consistent with the published rounded values.
-
-\paragraph{Published mouse data.}
-PDD contains two physical distances, 212 and 353\,mm, crossed with nominal difficulty levels 2, 4, 6 and 8. Condition mapping is checked against the OFC4HCI loader~\cite{ofc4hci}. The primary duration is $2(N_1-N_0)$ milliseconds, where the sample indices mark consecutive clicks. This uses the inherited 500\,Hz sampling rate; it was not remeasured. Means are first computed within participants and then averaged with equal participant weights. Threshold-onset-to-click time is retained as a separate sensitivity measure. The retained trajectory file does not contain the full attempt denominator needed to calculate an empirical PDD error rate.
-
-\paragraph{Collected phone and trackpad data.}
-The browser task has amplitudes of 32 and 48\,mm and widths of 4, 8 and 12\,mm. Target height is 24\,mm. Each session has 15 recorded attempts per condition, or 90 attempts. The target alternates after each attempt. A credit-card reference provides the session-specific pixel-to-millimetre conversion. Raw records include time, hit status, target geometry, touch or pointer coordinates, device and posture.
-
-All recorded attempts, including misses and interruptions, are retained; practice is excluded. Repeated sessions are averaged within a participant code before averaging codes within a device. Earlier and later collector versions are pooled. They differ in practice and validated starting presses, so the outcome is labelled \emph{recorded pointing-task interval}. The prompts disclose this pooled protocol. Seven phone sessions use a thumb and one uses an index finger. Eight trackpad sessions are seated and one is standing.
-
-Participant codes are supplied identifiers, not independently verified identities. Two known pilot codes across devices belong to one person. The device counts therefore cannot be added to claim 17 independent people. The full archive contains 17 sessions and 1,530 attempts. A second archive removes only trackpad session P-1GJN7I and contains 16 sessions and 1,440 attempts. Both are evaluated; no other session is silently excluded.
-
-\subsection{Model configurations and experiment matrix}
-The campaign evaluates the six deployment configurations in Table~\ref{tab:models}. Model names refer to the recorded API identifiers, not to an exhaustive ranking of current models. OpenRouter is the access layer. The upstream provider is pinned and fallbacks are disabled. Google and Google AI Studio labels are treated as the same first-party endpoint in the routing check.
-
-\begin{table}[htbp]
-\centering\small
-\caption{Final model configurations. Limits cover the API completion budget. Low reasoning is used except where shown. Provider defaults apply to sampling parameters not explicitly set in the request.}
+\caption{Models, providers and settings used for the final runs.}
 \label{tab:models}
-\begin{tabularx}{\linewidth}{@{}X l r l@{}}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}l l r l@{}}
 \toprule
-Recorded model identifier & Served provider & Token limit & Reasoning \\
+Recorded model identifier & Provider & Token limit & Reasoning \\
 \midrule
 \texttt{anthropic/claude-opus-5.5} & Anthropic & 8,192 & Low \\
 \texttt{openai/gpt-6.1-sol} & OpenAI & 8,192 & Low \\
@@ -142,183 +211,224 @@ Recorded model identifier & Served provider & Token limit & Reasoning \\
 \texttt{moonshotai/kimi-k3.1-pro} & Moonshot AI & 8,192 & None \\
 \texttt{z-ai/glm-5.3-flash} & Fireworks & 32,768 & Low \\
 \bottomrule
-\end{tabularx}
-\end{table}
+\end{tabular*}
+\end{table*}
 
-The main matrix has six datasets: stylus, mouse, and the including/excluding variants for each collected device. Each uses six models, four anchor counts ($k=0,1,3,5$), two prompt versions and three repeated calls. This gives $6\times6\times4\times2\times3=864$ cells. An additional 36 off-grid cells, nine representation cells and six error-rate cells give 915 completed cells in total. GPT has 165 cells and each other model has 150. A cell is a planned response, not an individual condition prediction or an HTTP retry.
+\subsection{How we chose the examples}
+We fixed the order of examples before comparing models (seed 518). We showed each model the measured times for the first $k$ conditions in Table~\ref{tab:anchors}, where $k$ was 0, 1, 3 or 5. We tested only the remaining conditions. With three examples, this left 13 stylus conditions, five mouse conditions and three each for phone and trackpad.
 
-The configurations do not have equal compute budgets. GLM needed a larger token allowance and a strict output schema. DeepSeek and Kimi were run without reasoning, while the other configurations used low reasoning. Earlier model choices were replaced after availability or response failures. These changes were operational decisions, not selections based on prediction accuracy. The final comparison therefore concerns the recorded configurations under these settings.
-
-\subsection{Prompts and calibration split}
-Both main prompts give target geometry, input device and task instructions. They request the mean time for each listed condition in milliseconds and require JSON keyed by condition identifier. Prompt v1 states the task before the condition list; v2 changes the wording and ordering. The underlying geometry and outcome remain the same. For example, a PDD condition describes centres 212\,mm apart, a width of 70.6\,mm, mouse input with constant gain 4.36, and the instruction to select quickly while keeping errors below five per cent. No human time is supplied for a scored condition.
-
-With anchors, the prompt also gives the measured times of $k$ conditions from that dataset. These conditions are removed from the scored set. Anchor sets are nested and fixed before model comparison. Table~\ref{tab:anchors} gives the order; its first one, three or five entries define the respective sets. The split seed is 518. Full prompts and geometry records are saved with each request.
-
-\begin{table}[htbp]
-\centering\small
-\caption{Anchor order. Stylus identifiers use the source's experimental units, while collected identifiers use millimetres. PDD identifiers encode nominal ID and distance in millimetres.}
+\begin{table*}[!t]\centering
+\caption{Examples in the order used. Each pair gives distance and width, except for the mouse where it gives difficulty in bits and distance in mm. One stylus unit equals eight pixels.}
 \label{tab:anchors}
-\begin{tabularx}{\linewidth}{@{}l X@{}}
-\toprule Dataset & Ordered conditions \\
-\midrule
-Stylus & A16W2, A64W1, A8W8, A16W8, A16W4 \\
-Mouse & ID6\_D212, ID2\_D212, ID4\_D212, ID8\_D212, ID6\_D353 \\
-Collected devices & A48W8, A32W12, A48W4, A32W4, A48W12 \\
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lccccc@{}}
+\toprule
+Device & First & Second & Third & Fourth & Fifth\\\midrule
+Stylus (source units) & (16, 2) & (64, 1) & (8, 8) & (16, 8) & (16, 4)\\
+Mouse (bits, mm) & (6, 212) & (2, 212) & (4, 212) & (8, 212) & (6, 353)\\
+Phone and trackpad (mm) & (48, 8) & (32, 12) & (48, 4) & (32, 4) & (48, 12)\\
 \bottomrule
-\end{tabularx}
+\end{tabular*}
+\end{table*}
+
+\subsection{How we compared predictions}
+For each device, we used the Shannon form of Fitts' law. Let $A$ be the distance between target centres and $W$ the target width, both in the same unit. A narrower or more distant target has a higher difficulty $I$. We predict its mean time $\widehat T$ using a straight line.
+\[
+ I=\log_2(1+A/W),\qquad \widehat T=a+bI.
+\]
+We fitted $a$ and $b$ by least squares using the same examples as the LLM. One example cannot determine both values, so we compared the two methods only at $k=3$ and $k=5$.
+
+For the three examples used to predict the mouse times in Figure~\ref{fig:explorer}, the fitted line is approximately
+\[
+  \widehat T = 80.0 + 194.1 I \quad \text{ms}.
+\]
+With unrounded values, the 2-bit target gives the 467.68\,ms in the worked example.
+
+\paragraph{Scoring a prediction.} We used the mean absolute error (MAE) over the $n$ test conditions and three calls.
+\[
+ \MAE=\frac{1}{3n}\sum_{r=1}^{3}\sum_{i=1}^{n}|\widehat T_{ir}-T_i|.
+\]
+Here $T_i$ is the measured mean for condition $i$ and $\widehat T_{ir}$ is the prediction on call $r$. We compared each prompt separately with Fitts' law and averaged both prompt scores in the results tables.
+
+For each condition, we averaged absolute errors across the three calls. We resampled $n$ conditions with replacement 10,000 times (seed 518) to obtain 95\% percentile intervals. For comparisons, we resampled the paired difference in errors. These intervals describe variation across conditions. We skipped them when only one test condition remained.
+
+\subsection{Checks and reproducibility}
+We ran the two published datasets and two versions of the collected data. In the second version, we removed one trackpad session with many misses. The phone data stayed the same.
+
+Six datasets, six models, four example counts, two prompts and three calls gave 864 replies, plus 36 for new sizes, nine for input formats and six for miss rates. We checked all 915 replies (5,568 predictions), confirmed that no test condition was an example and recalculated the scores.
+
+Run \code{make verify} to check the files and \code{make reproduce} to repeat the analysis offline. The code and saved replies are available at \url{https://github.com/therealansh/fittsbench}. The explorer is at \url{https://therealansh.com/projects/fittsbench/}.
+
+\begin{table*}[!t]\centering\caption{Stylus and mouse MAE in ms, averaged over both prompts. Lower values are better. Here $k$ is the number of measured examples. Bold marks the lowest LLM error in each column. Fitts' law uses the same examples.}\label{tab:public}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrrrr@{}}
+\toprule
+& \multicolumn{4}{c}{Stylus} & \multicolumn{4}{c}{Mouse}\\
+\cmidrule(lr){2-5}\cmidrule(l){6-9}
+Model & $k=0$ & $k=1$ & $k=3$ & $k=5$ & $k=0$ & $k=1$ & $k=3$ & $k=5$\\
+\midrule
+Claude Opus 5.5 & \textbf{67.5} & \textbf{38.3} & 45.4 & \textbf{21.8} & \textbf{83.7} & 78.7 & 58.3 & \textbf{49.8}\\
+DeepSeek V4.1 Flash 1017 & 140.2 & 139.9 & 104.2 & 107.8 & 311.3 & 341.3 & 127.0 & 114.0\\
+Gemini 4 Argon & 73.9 & 49.2 & 41.7 & 48.6 & 195.4 & 47.1 & 42.2 & 50.0\\
+Kimi K3.1 Pro & 182.3 & 111.8 & 117.7 & 45.0 & 234.4 & 124.5 & 95.3 & 100.9\\
+GPT-6.1 Sol & 123.0 & 58.5 & \textbf{20.7} & 22.5 & 216.7 & 47.7 & \textbf{41.7} & 57.3\\
+GLM 5.3 Flash & 142.4 & 90.5 & 70.9 & 70.6 & 217.0 & \textbf{45.5} & 76.2 & 54.9\\
+\midrule
+Fitts' law & -- & -- & 19.1 & 22.5 & -- & -- & 41.7 & 50.6\\
+\bottomrule
+\end{tabular*}
+\end{table*}
+
+\begin{figure*}[!t]
+\centering\includegraphics[width=.79\linewidth]{figures/calibration.pdf}
+\caption{Mean error by number of examples. Each panel has its own scale. We offset points slightly for readability. As $k$ increases, fewer test conditions remain. Table~\ref{tab:fixed} keeps them fixed. All phone and trackpad sessions are included.}\label{fig:calibration}
+\Description{Across four devices, errors often fall after three examples. One example increases phone error for all six models.}
+\end{figure*}
+
+\section{Evaluation and results}
+\subsection{Stylus and mouse}
+\textbf{Without examples (RQ1),} Opus had the lowest error on both devices (Table~\ref{tab:public}). Errors ranged from 67.5 to 182.3\,ms for the stylus and from 83.7 to 311.3\,ms for the mouse.
+
+\textbf{With examples (RQ2),} GPT came close to Fitts' law with three examples. Across six models, two prompts, two devices and two example counts (three and five), the LLMs had lower error than Fitts' law in only \textbf{10 of 48 comparisons}. Several comparisons used the same human measurements. On a fixed set of test conditions, three examples reduced the average LLM error on every device (Section~\ref{sec:sensitivity}).
+\paragraph{What changed after one example?}
+On the mouse task, GPT's error fell from 216.7 to 47.7\,ms. DeepSeek's error rose from 311.3 to 341.3\,ms. With three examples, both GPT and Fitts' law had an MAE of 41.7\,ms after rounding. With five, their errors were 57.3 and 50.6\,ms respectively.
+
+\begin{table*}[!t]\centering\caption{Phone and trackpad MAE in ms across both prompts and all sessions. Bold marks the lowest LLM error in each column. With five examples, only one condition remains for each device, so those columns have no bold entry.}\label{tab:collected}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrrrr@{}}
+\toprule
+& \multicolumn{4}{c}{Phone} & \multicolumn{4}{c}{Trackpad}\\
+\cmidrule(lr){2-5}\cmidrule(l){6-9}
+Model & $k=0$ & $k=1$ & $k=3$ & $k=5$ & $k=0$ & $k=1$ & $k=3$ & $k=5$\\
+\midrule
+Claude Opus 5.5 & 84.4 & 154.4 & 60.4 & 70.9 & \textbf{90.6} & 182.1 & 46.4 & 45.3\\
+DeepSeek V4.1 Flash 1017 & 121.7 & 148.8 & 51.2 & 49.5 & 160.1 & 180.5 & 117.3 & 15.2\\
+Gemini 4 Argon & 79.7 & 135.0 & \textbf{43.8} & 56.4 & 131.7 & 163.9 & 57.2 & 24.2\\
+Kimi K3.1 Pro & 83.1 & \textbf{105.9} & 90.1 & 49.5 & 290.8 & \textbf{97.2} & 108.2 & 52.7\\
+GPT-6.1 Sol & \textbf{67.2} & 140.3 & 56.2 & 145.7 & 91.3 & 172.9 & \textbf{38.1} & 58.2\\
+GLM 5.3 Flash & 127.7 & 140.6 & 61.9 & 64.1 & 211.2 & 161.2 & 41.6 & 45.5\\
+\midrule
+Fitts' law & -- & -- & 56.8 & 56.4 & -- & -- & 38.1 & 46.6\\
+\bottomrule
+\end{tabular*}
+\end{table*}
+
+\begin{figure*}[!t]
+\centering\includegraphics[width=.66\linewidth]{figures/secondary.pdf}
+\caption{Left, GPT made smaller timing errors when we supplied the dimensions as numbers. Right, the past hit rate for each width gave the lowest error when predicting phone hits. Section~\ref{sec:touch} explains this test.}\label{fig:secondary}
+\Description{GPT made its largest errors with drawings. The past hit rate predicted phone hits more accurately than either Gaussian model.}
+\end{figure*}
+
+\paragraph{How we counted the 48 comparisons.}
+We used unrounded errors for each model and prompt. With three examples, the LLMs won one of 12 comparisons for the stylus and three for the mouse. With five examples, they won three on each device.
+
+\paragraph{Were the wins reliable?}
+All 10 gains were below 5\,ms. For example, GPT scored 19.08\,ms against 19.15\,ms on the stylus. Of 48 paired intervals, 19 favoured Fitts' law and 29 included zero.
+
+\paragraph{GPT matched Fitts' law.}
+With three mouse examples, a line fitted to GPT's predictions was \mbox{$80.03+194.13I$\,ms}, and the line fitted to the examples was \mbox{$80.01+194.13I$\,ms}. On the trackpad, they were \mbox{$477.7+122.3I$} and \mbox{$478.1+122.2I$\,ms}. With three examples, GPT produced predictions almost identical to those obtained by fitting Fitts' law. This agreement does not show how GPT reached them.
+
+\subsection{Phone and trackpad}
+Without examples, GPT did best on the phone and Opus on the trackpad (Table~\ref{tab:collected}). With one example, all six models made larger errors on the phone than with none (Figure~\ref{fig:calibration}).
+
+With three examples, Gemini had the lowest phone error and GPT the lowest trackpad error. LLMs beat Fitts' law in eight of 12 phone comparisons and two of 12 trackpad comparisons. Repeating the calls on identical phone data reduced the count to five. Across the 24 original comparisons, five paired intervals favoured Fitts' law and 18 included zero. One favoured GLM on the phone (v1), with a gain of just 0.012\,ms in mean error. Each device had only three test conditions.
+
+\paragraph{Why the phone is hard for Fitts' law.}
+The phone means include misses, and the first example, (48, 8), contains a 12.57-second attempt (Section~\ref{sec:width}). The fitted slope was only 42.6\,ms per bit. Without that attempt, the example's mean falls from 663.3 to 570.2\,ms and the error of Fitts' law falls from 56.8 to 41.5\,ms, below all 12 LLM scores. The LLMs saw the original value, and repeating their calls would need new API requests, so this check is one-sided.
+
+\paragraph{Effect of one session.}
+One trackpad session had 38 misses in 90 attempts. When we removed it, the mean time rose from 815.35 to 840.19\,ms and the miss rate fell from 6.05\% to 1.53\%. GPT still had the lowest error with three examples (45.5\,ms). This check used fresh calls.
+
+\subsection{Does the input format matter? (RQ3)}
+For the comparison in Figure~\ref{fig:secondary}, we showed GPT the same eight mouse conditions as a JSON list, sentences or drawings with a 50\,mm scale bar. We kept the task instructions and output format fixed, gave no measured examples and made three calls per format.
+
+GPT's MAE was 111.84\,ms for JSON, 128.93\,ms for sentences and 354.10\,ms for drawings. This separate test used only GPT. Its prompt asked for the click-to-click time, whereas v1 asked for the time to complete one selection. This wording may explain why its JSON error is lower than in Table~\ref{tab:public} (216.7\,ms).
+
+At 2.5 pixels per mm, the 0.83\,mm target was about two pixels wide in the drawing, so GPT may not have been able to read it.
+
+For example, people took 1,728\,ms on average for the 0.83\,mm target. GPT estimated 1,048\,ms from the drawing and 1,427\,ms from the sentence.
+
+\subsection{How much do the results depend on the examples?}\label{sec:sensitivity}
+We tested Fitts' law on every set of three examples with distinct difficulty levels (376 stylus sets and 32 mouse sets). Our chosen set gave low error, at the 6th percentile for the stylus and the 19th for the mouse. With five examples, the percentiles were 53 and 41. We ran LLMs on only one order of examples.
+
+Adding examples also removes conditions from testing. To isolate the effect of examples, we rescored all predictions on the same conditions (Table~\ref{tab:fixed}). Three examples reduced average error on every device compared with none. One example raised phone error. Across all five remaining phone conditions, 175 of 180 predictions were too high.
+
+\par\smallskip\noindent\begin{minipage}{\linewidth}\centering
+\captionof{table}{MAE in ms on a fixed test set: the conditions not used as examples at $k=3$. Averages over six models, two prompts and three calls, using all sessions.}\label{tab:fixed}
+\begin{tabular}{@{}lrrr@{}}\toprule
+Device & $k=0$ & $k=1$ & $k=3$\\\midrule
+Stylus & 117.3 & 72.2 & 66.8\\
+Mouse & 237.8 & 113.7 & 73.4\\
+Phone & 77.9 & 131.3 & 60.6\\
+Trackpad & 151.6 & 115.7 & 68.1\\\bottomrule
+\end{tabular}
+\end{minipage}\par\smallskip
+
+For GPT with three examples and prompt v1, the stylus MAE was 19.08\,ms (95\% interval 10.69--29.46\,ms). The mouse MAE was 41.75\,ms (26.29--67.99\,ms). Without examples, the median standard deviation of MAE across the 12 model and prompt combinations was 38.5\,ms for the stylus and 44.4\,ms for the mouse.
+
+\section{Additional tests on timing and accuracy}
+
+\subsection{What happened when we reduced the button width?}\label{sec:width}
+At both distances, reducing the width from 8 to 4\,mm increased the median time and nearly doubled the miss rate (Table~\ref{tab:width}).
+
+\begin{table}[!h]\centering
+\caption{Phone distances and widths are in mm. Mean and median times are in ms. Each row covers 120 attempts, including misses.}
+\label{tab:width}
+\begin{tabular}{@{}rrrrrr@{}}
+\toprule
+Dist. & Width & Mean & Median & Misses & Miss rate\\
+\midrule
+32 & 4 & 568.3 & 445.0 & 37 & 30.8\%\\
+32 & 8 & 458.4 & 385.5 & 20 & 16.7\%\\
+32 & 12 & 470.8 & 363.0 & 8 & 6.7\%\\
+\midrule
+48 & 4 & 546.3 & 514.0 & 40 & 33.3\%\\
+48 & 8 & 663.3 & 417.5 & 21 & 17.5\%\\
+48 & 12 & 459.1 & 409.5 & 7 & 5.8\%\\
+\bottomrule
+\end{tabular}
 \end{table}
 
-Increasing $k$ changes both the information in the prompt and the scored set. It leaves 16, 15, 13 or 11 stylus conditions; 8, 7, 5 or 3 mouse conditions; and 6, 5, 3 or 1 collected conditions. Calibration curves must therefore be read as results of these fixed splits, not as controlled estimates of the effect of adding one more example.
+At 48\,mm, the mean alone suggests that the smaller target was faster. One attempt on the 8\,mm target took 12.57 seconds. We kept it because its cause is unknown.
 
-\subsection{Reference models and evaluation metrics}
-The primary baseline is the Shannon form of Fitts' law:
-\begin{equation}
- I_i=\log_2\left(1+\frac{A_i}{W_i}\right),\qquad
- \widehat{T}_i=a+bI_i .
- \label{eq:fitts}
-\end{equation}
-Distance $A$ and width $W$ use the same units. Time is in milliseconds and $b$ is in milliseconds per bit. Ordinary least squares fits $a$ and $b$ to the same measured anchors given to the LLM. The two parameters cannot be identified from a single anchor, so this comparison is made at $k=3$ and $k=5$. A full-data fit is used for source checks and proxy generation, not substituted for the same-anchor baseline. Linear interpolation is an additional reference only inside the anchor range; its smaller scoring subset is not treated as a full-test-set result.
+\subsection{Predicting individual phone results}\label{sec:touch}
+We fitted each method using seven participant codes and tested it on the eighth. We repeated this for all eight codes.
 
-Let $H$ be the held-out condition set, $T_i$ its observed mean, and $\widehat{T}_{ir}$ the prediction on repeat $r$. The primary score is
-\begin{equation}
- \MAE=\frac{1}{3}\sum_{r=1}^{3}\frac{1}{|H|}
-       \sum_{i\in H}|\widehat{T}_{ir}-T_i|.
- \label{eq:mae}
-\end{equation}
-Absolute error is calculated before averaging repeats. Averaging predictions first could hide errors of opposite signs. The report tables then average the two prompt scores equally. Datasets remain separate; no overall ranking combines different timing definitions. RMSE, repeat-level MAE standard deviation, Spearman correlation and fitted-slope diagnostics are also exported.
+\paragraph{Time.}
+The original Finger-Fitts model needs a finger-precision measure that we did not collect~\cite{bi2013}. We tried a version that adjusts the width to $\sqrt{W^2-c^2}$ and estimates $c$ from the training data~\cite{ko2021}. All eight fits gave $c=0$. Finger-Fitts and ordinary Fitts' law therefore gave the same MAE of 258.41\,ms. Using the mean of the other seven codes gave 262.27\,ms.
 
-The saved tables include 95\% condition-resampling intervals using 10,000 draws and seed 518. Each resampled item is a condition's mean absolute error across repeats. These intervals describe sensitivity to the sampled conditions, not uncertainty over a population of users. At collected $k=5$, only one condition remains, so correlation, a diagnostic slope and a condition-resampling interval are undefined. No significance test is inferred from these quantities.
+\paragraph{Chance of a hit.}
+We estimated the hit rate at each width as $(\mathrm{hits}+1)/(\mathrm{attempts}+2)$. We compared this with two models of horizontal tap spread. One assumes a constant spread. The Dual Gaussian model allows it to vary with width~\cite{bi2016,yamanaka2020}.
 
-For PDD, four pairs have the same nominal ID but different physical scale. The diagnostic is the absolute difference between their repeat-mean predictions. Actual Shannon IDs are slightly unequal because physical widths are rounded. This diagnostic tests scale sensitivity; it does not reveal the model's internal reasoning.
+We used Brier loss, the mean squared difference between the predicted probability and the actual hit (1) or miss (0). The past hit rate gave the lowest loss (0.1550). Both Gaussian models scored about 0.497, which is worse than always predicting a 50\% chance (0.25). We kept all taps, some nearly 50\,mm from the centre. They inflate the fitted spread, so this is a failed fit, not evidence against the Dual Gaussian model.
 
-\subsection{Representation and error-rate tasks}
-RQ3 uses GPT-6.1 Sol on the eight PDD conditions with no anchors. Structured input gives a JSON list of identifiers, distances and widths. Prose states the same numbers in sentences. The image condition provides eight labelled target layouts at a common scale, each with a 50\,mm scale bar. Device instructions and requested output are held fixed. Three calls per representation give nine cells. This is a test of this model and these representations, rather than a general comparison of text and vision.
+\subsection{Miss rates and new target sizes}
+On the 16 stylus conditions, GPT's miss-rate error was 0.95 (v1) and 0.86 (v2) percentage points, against 3.04 for the model of Wobbrock et al.~\cite{wobbrock2008}, which also used measured times. In 153,600 TouchML taps~\cite{buschek2015}, the index finger hit more often than the thumb for all three target types (keys: 68.55\% against 55.45\%). For 12 new sizes per published dataset, predictions differed from a line fitted to all measurements by 89.5 to 138.2\,ms for the stylus and 141.4 to 418.5\,ms for the mouse.
 
-The error-rate task also uses GPT only. It predicts MacKenzie's observed percentage errors for all 16 conditions under two prompts and three repeats. The Wobbrock model~\cite{wobbrock2008} supplies a secondary transfer reference:
-\begin{equation}
- \widehat{P}(E)=1-\erf\left[
- \frac{2.066}{\sqrt{2}}\frac{W}{A}
- \left(2^{(T_e-a)/b}-1\right)\right].
- \label{eq:error}
-\end{equation}
-Here $T_e$ is observed time, and $a,b$ come from a Shannon fit to the same aggregate table. This is not an equal-information prediction contest: the classical reference uses observed times, while the LLM receives geometry and instructions. Nor does it reproduce the original study's independent speed manipulation. Its results are reported as transfer to this table.
-
-\subsection{Optional touch and off-grid analyses}
-The two phone-model tests use all 720 phone attempts. Each of eight folds holds out one participant code and trains on the other seven. The test geometries are already present in training; the held-out unit is the recorded participant. These analyses were added after the main campaign and are exploratory.
-
-\paragraph{Finger-Fitts.}
-The original FFitts model requires an independent estimate of absolute finger precision~\cite{bi2013}. That calibration was not collected. The feasible comparison uses the published nominal-width Finger-Fitts-$W$-$c$ variant~\cite{ko2021}:
-\begin{equation}
- \widehat{T}=a+b\log_2\left(1+\frac{A}{\sqrt{W^2-c^2}}\right),
- \qquad 0\leq c<\min(W).
- \label{eq:ffitts}
-\end{equation}
-For each fold, six equal-participant training means are fitted. A 501-point grid over $c^2$ from zero to $\min(W)^2(1-10^{-6})$ is followed by bounded local refinement around the best grid value; both endpoints are also compared. For each candidate, ordinary least squares estimates $a,b$. Only training squared error chooses the parameters. Held-out condition means are compared with ordinary Shannon Fitts and with the training mean of each condition. No held-out endpoint spread or time enters fitting.
-
-\paragraph{Dual Gaussian accuracy.}
-Session calibration converts horizontal offsets to millimetres. Left and right targets are reflected into a common movement direction. Every phone miss is horizontal, so a one-dimensional success event is sufficient for these recordings. The fitted variance law and success probability are
-\begin{equation}
- \sigma^2(W)=\alpha W^2+\sigma_a^2,\qquad
- p(W)=\erf\left(\frac{W}{2\sqrt{2\sigma^2(W)}}\right).
- \label{eq:gaussian}
-\end{equation}
-The zero-centred Gaussian has nonnegative parameters. Training-only maximum likelihood minimises the mean of $[\log\sigma^2(W)+x^2/\sigma^2(W)]/2$ over endpoint offsets $x$. This fitting procedure is an adaptation of the variance model~\cite{bi2016,yamanaka2020}, not a replication of the source calibration. Comparators are a constant-variance Gaussian and the training success rate at each width, smoothed as $(h+1)/(n+2)$ for $h$ hits in $n$ attempts. Brier loss is the mean of $(p-y)^2$ over binary outcomes $y$; lower is better. Log loss and participant-by-width rate MAE are also reported. No endpoints are trimmed.
-
-\paragraph{Off-grid and TouchML.}
-For each published dataset, 12 deterministic geometries are generated within its observed Shannon-ID range, with non-integer IDs separated from observed values. Their reference times are predictions of a full-data Fitts line, not measurements from new people. Six models and three calls per dataset give 36 cells. These scores are labelled \emph{fit-proxy errors}. Separately, TouchML is analysed by posture and target type using touch-up offsets in source pixels~\cite{buschek2015}. Its zero-size crosshair hit flag is undefined. TouchML timestamps are not converted into the main benchmark's timing outcomes.
-
-\subsection{Record integrity and reproducibility}
-The campaign finished on 7 November 2026. The analysis uses the final eligible attempt for each cell and requires all three repeats before scoring a configuration. Raw responses, parsed values, model, provider and request parameters are retained. One Kimi response required removal of a literal \texttt{id } prefix from matching condition identifiers; its numbers and raw text were preserved. Earlier GLM records from a different provider are excluded.
-
-An offline audit verified 915 cells, 305 complete three-repeat configurations and 5,568 condition predictions. It checked source hashes, prompt identity, anchor separation, source outcomes, scores and same-anchor fits. Failed attempts remain archived separately. Tables and plots are generated from saved results without new model calls.
-
-\FloatBarrier
-\section{Validation and results}
-\subsection{Published timing data}
-Table~\ref{tab:public} gives the main numerical comparison. Zero-shot MAE ranges from 67.5 to 182.3\,ms on stylus data and from 83.7 to 311.3\,ms on mouse data. Opus has the lowest prompt-averaged zero-shot error on both. With three anchors, GPT reaches 20.7\,ms and 41.7\,ms, close to the respective Fitts errors of 19.1\,ms and 41.7\,ms. Five anchors do not improve every model.
-
-\begin{table}[htbp]
-\centering\small\setlength{\tabcolsep}{5pt}
-\caption{Published-data MAE in milliseconds. Values average the two prompts after per-call scoring. The lowest displayed value is not a significance claim.}
-\label{tab:public}
-\input{tables/public.tex}
-\end{table}
-
-Across six models, two prompts, two published datasets and the two identifiable calibration levels, LLM error is lower than same-anchor Fitts in 10 of 48 configurations. This count describes configurations, not independent participant experiments. It answers RQ2 narrowly: calibration often helps, but does not give a consistent advantage over the classical model. Figure~\ref{fig:calibration} includes the one-anchor setting and shows the uneven changes.
-
-\begin{figure}[htbp]
-\centering\includegraphics[width=\linewidth]{figures/calibration.pdf}
-\caption{Timing error across anchor counts. Each curve averages prompt-specific, per-call MAE. Panels use their own vertical scale. The collected panels retain all sessions. Changing $k$ changes the scored conditions as well as the available examples; collected $k=5$ tests one condition only.}
-\label{fig:calibration}
-\end{figure}
-
-The chosen split also matters. The three-anchor stylus baseline has 19.1\,ms MAE, near the sixth percentile among 376 admissible splits. The corresponding mouse baseline is near the nineteenth percentile among 32 splits. These checks vary the classical split only. Across the 12 zero-shot model--prompt configurations per dataset, the median standard deviation of three repeat MAEs is 38.5\,ms for stylus and 44.4\,ms for mouse. Mean scores therefore hide substantial response variation; three repeats cannot establish a precise population estimate.
-
-\subsection{Collected timing and exclusion sensitivity}
-The ranking changes across devices (Table~\ref{tab:collected}). GPT has the lowest zero-shot phone MAE, 67.2\,ms; Opus has the lowest zero-shot trackpad MAE, 90.6\,ms. At three anchors, Gemini reaches 43.8\,ms on phone data and GPT reaches 38.1\,ms on trackpad data. Eight of 12 phone model--prompt configurations beat same-anchor Fitts at this level, compared with two of 12 trackpad configurations. One anchor increases prompt-averaged phone error for every model on the chosen split.
-
-\begin{table}[htbp]
-\centering\small\setlength{\tabcolsep}{5pt}
-\caption{Collected-data MAE in milliseconds, including all sessions. The five-anchor result has a single held-out condition and should not be read as broad generalisation.}
-\label{tab:collected}
-\input{tables/collected.tex}
-\end{table}
-
-The flagged trackpad session P-1GJN7I has 38 misses in 90 attempts. Removing it raises the mean interval from 815.35 to 840.19\,ms and lowers the miss rate from 6.05\% to 1.53\%. GPT remains the lowest-error model at three anchors after exclusion, at 45.5\,ms. Both variants are retained because the session changes the observed speed--accuracy balance. Their LLM calls were generated separately, so score differences also include response variation. Phone observations are identical across these variants; any phone score difference cannot be attributed to the removed trackpad session.
-
-\subsection{Representation, equal ID and error rates}
-For RQ3, structured input gives GPT a primary MAE of 111.84\,ms, prose gives 128.93\,ms and rendered interfaces give 354.10\,ms (Figure~\ref{fig:secondary}a). The result concerns one model and the tested images. It does not identify whether scale reading, visual parsing or another factor caused the image-condition error.
-
-For PDD's nominal-ID pairs, observed large-distance minus small-distance times are $+42.4$, $-12.3$, $-14.4$ and $-126.3$\,ms. Zero-shot mean absolute predicted pair gaps range from 4.2\,ms for GLM to 123.5\,ms for DeepSeek, after prompt averaging. Since the human pair times are not identical, a nonzero predicted gap is not automatically an error. This diagnostic is separate from the primary per-call score.
-
-On MacKenzie's error rates, GPT's MAE is 0.948 percentage points for v1 and 0.856 for v2. The Wobbrock transfer reference gives 3.038 percentage points. Fitting its reference line to the same observed times makes residuals approximately centred and keeps predicted errors near the canonical four-per-cent region. The result therefore describes limited transfer to an aggregate table, not a rejection of the published error model.
-
-\subsection{Optional analyses}
-Finger-Fitts selects $c=0$ in every phone fold and becomes ordinary Shannon Fitts. Both give held-out participant-condition MAE of 258.41\,ms; the training-condition mean gives 262.27\,ms. These errors predict an individual code's condition means and are not directly comparable with the LLM scores against pooled means. The fitted extra parameter does not help this collection.
-
-\begin{figure}[htbp]
-\centering\includegraphics[width=\linewidth]{figures/secondary.pdf}
-\caption{Two separate evaluations. (a) GPT representation error on eight PDD conditions with three calls per representation. (b) Phone accuracy under leave-one-code-out evaluation. Lower is better in both panels, but the metrics and prediction targets differ.}
-\label{fig:secondary}
-\end{figure}
-
-The empirical width-rate predictor has Brier loss 0.1550, compared with 0.4973 for Dual Gaussian and 0.4972 for constant Gaussian (Figure~\ref{fig:secondary}b). Their respective log losses are 0.5181, 1.3130 and 1.3127. The Dual Gaussian variance floor ranges from 108.5 to 228.0\,mm$^2$, and its width term is zero in seven folds. Two phone sessions contain 31 and 41 offsets exceeding 12\,mm, with extremes near 50\,mm. These observations remain included. Their cause cannot be determined from the JSON alone, and the fitted variance floor should not be interpreted as ordinary finger precision. The poor result shows that the centred Gaussian assumption does not describe the full collection well.
-
-The off-grid fit-proxy MAEs range from 89.5 to 138.2\,ms for stylus and 141.4 to 418.5\,ms for mouse. Opus has the lowest stylus-proxy error and GPT the lowest mouse-proxy error. These are comparisons with a fitted line, not with newly measured people. TouchML's descriptive success rates for index finger versus thumb are 68.55\% versus 55.45\% for key targets, 93.11\% versus 88.69\% for app targets, and 94.97\% versus 93.59\% for full-width targets. The audit confirms its documented 153,600 taps. These aggregate spatial results do not establish a causal posture effect and are not added to the timing scores.
-
-\FloatBarrier
 \section{Discussion and future work}
-The main lesson is that plausible LLM timing estimates still need a measured reference. Calibration can bring some configurations close to Fitts' law, but a two-parameter model remains competitive. Rankings depend on device, prompt and anchor set. The representation test also shows that supplying a visual layout does not necessarily improve a numerical estimate.
+\textbf{RQ1.} Without examples, mean absolute errors ranged from 67 to 311\,ms across models and devices. These errors measure accuracy against human timings. We did not test whether an LLM beats a simpler predictor that also receives no examples.
+\textbf{RQ2.} Three examples reduced average error on every device, but no LLM consistently improved on Fitts' law. \textbf{RQ3.} GPT did best with numbers. Some targets may have been too small to read in the drawings.
 
-The study has clear limits. Published-data familiarity cannot be ruled out. There is one fixed anchor split and only three calls per configuration. Models have different compute settings. The collected sample is small, uses code-based identities and combines collection procedures and postures. Large off-centre taps affect the optional Gaussian analysis. The five-anchor collected result covers one geometry. These limits prevent claims about replacement of user studies or reliable individual prediction.
+\paragraph{Implications.} Before collecting timings, a designer can use an LLM for a rough estimate. A single noisy example may make it worse because one time cannot tell us how quickly movement time grows with difficulty. With a few measurements, Fitts' law is easy to fit and gives the same prediction every time. As in earlier work on simulated users~\cite{kuric2026,seshadri2026}, agreement on one measure gives limited evidence about other behaviour.
 
-Future work can test new human-measured geometries, repeat the comparison across anchor splits, and use a controlled collection protocol. The original calibration-based FFitts analysis would require a separate precision task paired with pointing measurements on matched participants, devices, fingers and postures. This additional collection is deferred to future work. A broader representation study could test whether the observed image disadvantage persists across models and rendering choices.
+For our phone example, we would keep the 8\,mm button if space permits. At 48\,mm, the 4\,mm width raised misses from 21 to 40 in 120 attempts, which the mean time hides. Because a real app needs a second tap after a miss, we would test both sizes with users, including correction time.
+
+\paragraph{Limitations.}
+We used one order of examples and three calls per setting. The phone and trackpad tests had three conditions, times included misses, and widths were nominal. We had no zero-shot baseline, reasoning settings differed, and models may have seen the published tables. Our sample was small, with mixed postures and two app versions. We tested prediction accuracy and have yet to study how designers use the explorer.
+
+\paragraph{Future work.}
+We would run the LLMs on the alternative example sets and the cleaned phone example, add a zero-shot baseline, use effective widths, measure finger precision and ask models to read image dimensions first.
 
 \section{Conclusion}
-FittsBench compares six LLM configurations with measured pointing data using saved inputs, repeated calls and same-anchor classical baselines. All 915 planned cells are complete. LLMs beat same-anchor Fitts in 10 of 48 calibrated published-data comparisons, and no model is best across all devices and calibration levels. The optional phone models add no advantage over their simpler references in this collection. The evidence supports a limited role for calibrated LLM estimates in early comparison, while retaining measured data and classical models as the basis for judging accuracy.
+Three examples reduced average LLM error on all four devices. GPT often matched the fitted line, but no LLM consistently beat Fitts' law. The phone comparison was sensitive to one unusually long attempt.
+
+We recommend fitting Fitts' law when timings are available and checking both time and misses with users.
 
 \section*{AI Usage Statement}
-I used OpenAI Codex to support implementation, data processing, numerical checks, report drafting and LaTeX preparation. The six models listed in Table~\ref{tab:models} were also used through OpenRouter as experimental predictors; their responses are part of the benchmark data. I selected the benchmark scope and model set, supplied the collected recordings, and decided which optional work to defer. AI-assisted outputs were checked against saved responses and source hashes, recomputed scores, software tests and rendered report pages.
+I designed the benchmark, selected the six models in Table~\ref{tab:models}, supplied the recordings and chose the scope of the study. I used OpenRouter to collect the model predictions. I used OpenAI Codex to help implement and debug the software, analyse the results, revise the report and prepare the figures and layout. We checked the source files, recalculated the scores from saved responses and tested the software.
 
-\section*{Acknowledgements}
-The author acknowledges the volunteers who supplied pointing recordings and the researchers who released the published datasets used in this study.
-
-\begingroup\small
-\begin{thebibliography}{12}
-\setlength{\itemsep}{3pt}
-\bibitem{hamalainen2023} P. H\"am\"al\"ainen, M. Tavast, and A. Kunnari. 2023. Evaluating Large Language Models in Generating Synthetic HCI Research Data: A Case Study. \emph{CHI}, Article 433. \url{https://doi.org/10.1145/3544548.3580688}
-\bibitem{fitts1954} P. M. Fitts. 1954. The information capacity of the human motor system in controlling the amplitude of movement. \emph{Journal of Experimental Psychology} 47(6), 381--391. \url{https://doi.org/10.1037/h0055392}
-\bibitem{mackenzie1992tool} I. S. MacKenzie. 1992. Fitts' law as a research and design tool in human-computer interaction. \emph{Human-Computer Interaction} 7(1), 91--139. \url{https://doi.org/10.1207/s15327051hci0701_3}
-\bibitem{mackenzie1992movement} I. S. MacKenzie. 1992. Movement time prediction in human-computer interfaces. \emph{Graphics Interface}, 140--150. \url{https://doi.org/10.20380/GI1992.17}
-\bibitem{muller2017} J. M\"uller, A. Oulasvirta, and R. Murray-Smith. 2017. Control theoretic models of pointing. \emph{ACM TOCHI} 24(4), Article 27. \url{https://doi.org/10.1145/3121431}
-\bibitem{park2025} J. Park, R. Badhwar, Z. Walji, and P. Dave. 2025. Human Performance Modeling with Natural Language (HPM-NL) for Upper-limb Prostheses: Generative pre Trained Transformer (GPT)-Based Rapid HPM Under Low Hallucination. \emph{Proceedings of the Human Factors and Ergonomics Society Annual Meeting} 69(1), 573--578. \url{https://doi.org/10.1177/10711813251360992}
-\bibitem{bi2013} X. Bi, Y. Li, and S. Zhai. 2013. FFitts law: Modeling finger touch with Fitts' law. \emph{CHI}, 1363--1372. \url{https://doi.org/10.1145/2470654.2466180}
-\bibitem{ko2021} Y.-J. Ko, H. Zhao, I. V. Ramakrishnan, S. Zhai, and X. Bi. 2021. Issues related to using Finger-Fitts law to model one-dimensional touch pointing tasks. \emph{Chinese CHI}. \url{https://doi.org/10.1145/3490355.3490360}
-\bibitem{bi2016} X. Bi and S. Zhai. 2016. Predicting finger-touch accuracy based on the Dual Gaussian Distribution Model. \emph{UIST}, 313--319. \url{https://doi.org/10.1145/2984511.2984546}
-\bibitem{yamanaka2020} S. Yamanaka and H. Usuba. 2020. Rethinking the Dual Gaussian Distribution Model for predicting touch accuracy in on-screen-start pointing tasks. \emph{Proceedings of the ACM on Human-Computer Interaction} 4(ISS), Article 205.
-\bibitem{buschek2015} D. Buschek and F. Alt. 2015. TouchML: A machine learning toolkit for modelling spatial touch targeting behaviour. \emph{IUI}. \url{https://doi.org/10.1145/2678025.2701381}
-\bibitem{ofc4hci} F. Fischer and collaborators. OFC4HCI repository. Condition mapping and loader cross-check. \url{https://github.com/fl0fischer/OFC4HCI}
-\bibitem{wobbrock2008} J. O. Wobbrock, E. Cutrell, S. Harada, and I. S. MacKenzie. 2008. An error model for pointing based on Fitts' law. \emph{CHI}, 1613--1622. \url{https://doi.org/10.1145/1357054.1357306}
-\end{thebibliography}
-\endgroup
+\begin{acks}
+I thank Prof.~Xiaojun Bi for his guidance and support. I also thank the participants and the researchers who shared their data.
+\end{acks}
+\setlength{\bibsep}{3pt plus 1pt minus 1pt}
+\balance
+\bibliographystyle{ACM-Reference-Format}
+\bibliography{references}
 \end{document}

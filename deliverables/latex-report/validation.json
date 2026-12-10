@@ -1,13 +1,16 @@
 {
-  "pages": 11,
-  "tables": 5,
-  "figures": 3,
-  "references": 13,
+  "pages": 7,
+  "tables": 6,
+  "figures": 5,
+  "references": 16,
   "all_pages_visually_reviewed": true,
   "unresolved_references": false,
   "overfull_or_underfull_boxes": false,
   "source_package_compiles_independently": true,
   "package_pdf_text_matches": true,
   "new_experiment_api_calls": 0,
-  "sha256": "a0b5badd027890e71e90a57d7f0946c4dd4a495f20ddb3a8def9638fb06e0a56"
+  "sha256": "0d88393149c9e01494036523f18b6ca64ca3baa567e992afda09f54156f101b6",
+  "main_text_pages": 7,
+  "document_class": "acmart 1.83 (sigconf, nonacm)",
+  "math_font_fallback": "NewTX"
 }

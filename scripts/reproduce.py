@@ -89,6 +89,7 @@ def main():
         'analyze', '--folder', str(output / CAMPAIGN))
     run(output / 'benchmark', 'script', output / 'scripts/final_audit.py')
     run(output / 'benchmark', 'script', output / 'scripts/build_paper_assets.py')
+    run(output, 'script', output / 'scripts/check_report_results.py')
     checked = []
     omitted = []
     for directory in [CAMPAIGN / 'results', AUDIT]:
