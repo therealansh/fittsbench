@@ -1,411 +1,147 @@
-<div align="center">
+# FittsBench
 
-# 🎯 FittsBench
+**Can language models predict pointing time better than Fitts’ law?**
 
-### Can a language model predict how fast a human points?
+Ansh Tyagi · Computer Science · Stony Brook University
 
-**A reproducible benchmark of six LLMs against Fitts' law on stylus, mouse, phone and trackpad data.**
+[Project report (PDF)](deliverables/latex-report/FittsBench_Project_Report-Ansh.pdf) ·
+[Live explorer](https://therealansh.com/projects/fittsbench/) ·
+[Reproduce the results](#reproduce-the-results) ·
+[Code structure](CODE_STRUCTURE.md) ·
+[LaTeX source](deliverables/FittsBench_LaTeX_Source.zip)
 
-![Python](https://img.shields.io/badge/python-3.14-3776AB?logo=python&logoColor=white)
-![Node](https://img.shields.io/badge/node-18%2B-339933?logo=node.js&logoColor=white)
-![Offline](https://img.shields.io/badge/reproduction-offline%2C%20no%20paid%20calls-2ea44f)
-![Cells](https://img.shields.io/badge/model%20cells-915-blueviolet)
-![Tests](https://img.shields.io/badge/tests-251%20core%20%2B%2025%20collector-informational)
-![Status](https://img.shields.io/badge/data%20frozen-7%20Nov%202026-lightgrey)
+FittsBench tests how well six language models predict the average time people take to select a target with a stylus, mouse, phone or trackpad. Each model sees the target distance and width. We vary how many measured examples it receives and score its predictions on the remaining conditions.
 
-[**📄 Read the paper**](deliverables/latex-report/FittsBench_Project_Report-Ansh.pdf) ·
-[**LaTeX source**](deliverables/FittsBench_LaTeX_Source.zip) ·
-[**▶️ Reproduce**](#%EF%B8%8F-reproduce-in-four-commands) ·
-[**📊 Results**](#-results-at-a-glance) ·
-[**🔍 Explorer**](#-explore-the-results) ·
-[**🧪 Collector**](web/README.md) ·
-[**📜 Protocol**](study/protocol.md)
+**Three examples reduced average LLM error on all four devices.** On the published stylus and mouse data, an LLM beat a Fitts line fitted to the same examples in **10 of 48 comparisons**. Every gain was below 5 ms. Of the 48 paired 95% intervals, 19 favoured Fitts’ law and 29 included zero.
 
-*Ansh Tyagi · Stony Brook University*
+## Results
 
-</div>
+We tested Claude Opus 5.5, DeepSeek V4.1 Flash 1017, Gemini 4 Argon, Kimi K3.1 Pro, GPT-6.1 Sol and GLM 5.3 Flash. The [routing table](experiments/glm-recheck-2026-11-07/results/table8_routing.csv) records the providers used for the study.
 
----
+### How much do examples help?
 
-## 💡 The idea in 30 seconds
+Giving a model more examples also removes conditions from the test set. To isolate the effect of the examples, Table 5 of the report scores all three settings on the **same test conditions**. Each value is mean absolute error (MAE) in milliseconds, averaged over six models, two prompts and three calls. Lower is better.
 
-LLMs answer "how long will this take a user?" in seconds and with confidence. A
-neat number can still be off by hundreds of milliseconds. HCI has had a
-two-number model for pointing since 1954:
+| Device | Test conditions | No examples | 1 example | 3 examples |
+|---|---:|---:|---:|---:|
+| Stylus | 13 | 117.3 | 72.2 | **66.8** |
+| Mouse | 5 | 237.8 | 113.7 | **73.4** |
+| Phone | 3 | 77.9 | 131.3 | **60.6** |
+| Trackpad | 3 | 151.6 | 115.7 | **68.1** |
+
+One example made phone predictions worse. Across the five phone conditions left after that example, 175 of 180 predictions were too high.
+
+![Mean absolute error by device, model and number of examples, with the fitted Fitts line shown for three and five examples](deliverables/latex-report/figures/calibration.png)
+
+The figure uses **all remaining conditions** at each example count. With five examples, only one phone condition and one trackpad condition remain. The [explorer](https://therealansh.com/projects/fittsbench/) lets you inspect individual predictions and measured times.
+
+### How does the comparison work?
+
+For each device, we reveal the first $k$ measured conditions in a fixed order (seed 518), where $k$ is 0, 1, 3 or 5. We call these examples *anchors*. We fit the Shannon form of Fitts’ law using the same anchors, with distance $A$ and width $W$ in the same units.
 
 $$
-T = a + b \cdot \log_2\!\left(1 + \frac{A}{W}\right)
+\widehat{T} = a + b \log_2(1 + A/W)
 $$
 
-*Pointing time **T** grows with distance **A** and falls as target width **W** grows.*
+Fitting both coefficients requires at least two distinct difficulty levels. We therefore compare against Fitts’ law at three and five anchors. The 48 comparisons cover six models, two prompts, two published datasets and two anchor counts. We use unrounded errors and resample paired test conditions 10,000 times for each interval.
 
-FittsBench puts the two side by side under the **same hints** and the **same unseen test**:
+- **Without examples**, MAE ranged from about 67 to 311 ms across models and devices. We measured absolute accuracy and did not evaluate a separate zero-shot baseline.
+- **With three mouse examples**, GPT-6.1 Sol and Fitts’ law both scored 41.7 ms after rounding. The LLMs saw only one example order, which gave a relatively good Fitts fit on both published datasets.
+- **Input format mattered in a separate GPT mouse test.** With no examples, MAE was 111.8 ms for JSON, 128.9 ms for sentences and 354.1 ms for drawings. The narrowest target was about two pixels wide.
 
-| 🐢 Human studies are slow | ⚡ LLMs answer instantly | 📐 Fitts' law already works |
-|:---:|:---:|:---:|
-| A good early estimate saves a whole study round. | A confident number can still miss the real scale. | Two fitted numbers, used in HCI since 1954. |
+For design decisions, check misses alongside timing. At a distance of 48 mm, narrowing the phone target from 8 to 4 mm raised misses from 21 to 40 in 120 attempts per width. One unusually long attempt made the wider target look slower on average.
 
-> **Headline:** close, but **Fitts' law still wins.** With 3 or 5 measured
-> anchors, an LLM beats a Fitts line fitted on the same anchors in only
-> **10 of 48** published-data comparisons.
+## Human data
 
----
+| Device | Conditions | Source and timing measure |
+|---|---:|---|
+| Stylus | 16 | MacKenzie’s published movement times, Table 1 |
+| Mouse | 8 | Pointing Dynamics Dataset, 7,732 trials from 12 participants, click to click at 500 Hz |
+| Phone | 6 | 720 recorded attempts in eight browser sessions |
+| Trackpad | 6 | 810 recorded attempts in nine browser sessions |
 
-## 🔢 By the numbers
+The browser task used distances of 32 and 48 mm and widths of 4, 8 and 12 mm. We excluded practice, kept misses and interruptions, and weighted participant codes equally within each device. The 17 sessions included repeat participation. The report also checks the effect of excluding one trackpad session with many misses.
 
-<div align="center">
+These predictions describe condition means. Individual users can vary substantially, and models may have seen the published data during training. See the [dataset notes](benchmark/data/README.md), [collection rules](study/collected-pipeline.md) and [study protocol](study/protocol.md).
 
-| **6** | **4** | **1,530** | **7,732** | **915** | **5,568** |
-|:---:|:---:|:---:|:---:|:---:|:---:|
-| language models | input devices | taps I collected | mouse trajectories | scored model responses | audited predictions |
+## Reproduce the results
 
-</div>
-
----
-
-## 🧭 How the benchmark works
-
-```mermaid
-flowchart LR
-    H["🧍 Human data<br/>stylus · mouse · phone · trackpad"] --> K{"k anchors<br/>reveal 0 / 1 / 3 / 5<br/>measured conditions"}
-    K --> L["🤖 6 LLMs<br/>Opus · GPT · Gemini<br/>DeepSeek · Kimi · GLM"]
-    K --> F["📐 Fitts' law<br/>fitted on the very<br/>same anchors"]
-    L --> S["🎯 Score on unseen conditions<br/>MAE (ms) per call,<br/>3 repeats × 2 prompts"]
-    F --> S
-```
-
-- **Fair fight.** Anchors and scored conditions never overlap. Every model gets
-  the same anchors from a frozen split (seed `518`).
-- **Repeated.** Each configuration is called **three times** with **two**
-  equivalent prompts. MAE is computed per call, then averaged.
-- **Traceable.** Every prediction links back to its raw prompt, response,
-  provider and source truth.
-
-### Research questions
-
-| | Question | Short answer |
-|---|---|---|
-| **RQ1** | How accurate are models with **no** measured examples? | **67.5 ms** at best (Opus, stylus); up to **311 ms** on mouse. |
-| **RQ2** | Do 1, 3 or 5 measured anchors close the gap with a same-anchor Fitts baseline? | They help, but LLMs beat Fitts in only **10 / 48** cases. Closest: **20.7 vs 19.1 ms**. |
-| **RQ3** | Does the *form* of the input matter? | Yes: a rendered interface has **3.2×** the error of structured JSON (354 vs 112 ms). |
-
----
-
-## 📊 Results at a glance
-
-![Calibration curves: MAE vs number of measured anchors for six LLMs and the Fitts baseline on four datasets](deliverables/latex-report/figures/calibration.png)
-
-<sub>MAE (ms) vs number of measured anchor conditions. The dashed black line is
-same-anchor Fitts, defined only at k = 3 and 5. Lower is better.</sub>
-
-### Published data: stylus (MacKenzie) and mouse (PDD)
-
-| Model | Stylus k0 | Stylus k3 | Stylus k5 | Mouse k0 | Mouse k3 | Mouse k5 |
-|---|---:|---:|---:|---:|---:|---:|
-| Claude Opus 5.5 | **67.5** | 45.4 | **21.8** | **83.7** | 58.3 | **49.8** |
-| DeepSeek V4.1 Flash 1017 | 140.2 | 104.2 | 107.8 | 311.3 | 127.0 | 114.0 |
-| Gemini 4 Argon | 73.9 | 41.7 | 48.6 | 195.4 | 42.2 | 50.0 |
-| Kimi K3.1 Pro | 182.3 | 117.7 | 45.0 | 234.4 | 95.3 | 100.9 |
-| GPT-6.1 Sol | 123.0 | 20.7 | 22.5 | 216.7 | **41.7** | 57.3 |
-| GLM 5.3 Flash | 142.4 | 70.9 | 70.6 | 217.0 | 76.2 | 54.9 |
-| 📐 **Same-anchor Fitts** | — | **19.1** | 22.5 | — | **41.7** | 50.6 |
-
-### Collected data: phone and trackpad
-
-| Model | Phone k0 | Phone k3 | Phone k5 | Track k0 | Track k3 | Track k5 |
-|---|---:|---:|---:|---:|---:|---:|
-| Claude Opus 5.5 | 84.4 | 60.4 | 70.9 | **90.6** | 46.4 | 45.3 |
-| DeepSeek V4.1 Flash 1017 | 121.7 | 51.2 | **49.5** | 160.1 | 117.3 | **15.2** |
-| Gemini 4 Argon | 79.7 | **43.8** | 56.4 | 131.7 | 57.2 | 24.2 |
-| Kimi K3.1 Pro | 83.1 | 90.1 | **49.5** | 290.8 | 108.2 | 52.7 |
-| GPT-6.1 Sol | **67.2** | 56.2 | 145.7 | 91.3 | **38.1** | 58.2 |
-| GLM 5.3 Flash | 127.7 | 61.9 | 64.1 | 211.2 | 41.6 | 45.5 |
-| 📐 **Same-anchor Fitts** | — | 56.8 | 56.4 | — | **38.1** | 46.6 |
-
-<sub>MAE in milliseconds, averaged over 2 prompts × 3 calls. Bold = lowest in
-column. k = 5 on collected data scores a single remaining condition, so read
-those columns with care.</sub>
-
-### What it means
-
-- 🏁 **No single winner.** The best zero-shot model changes with device: GPT on
-  phone (67.2 ms), Opus on trackpad (90.6 ms), Opus on stylus and mouse.
-- 🧷 **Anchors help, but not monotonically.** One anchor *worsens* phone MAE for
-  every model. Five anchors do not always beat three.
-- 📐 **Fitts is a tough baseline.** Two coefficients stay competitive with
-  frontier models given the same information.
-- 🖼️ **Representation matters (RQ3, GPT-6.1 Sol on PDD):** structured data
-  **111.8 ms** → natural language **128.9 ms** → rendered interface **354.1 ms**.
-- ❌ **Error rates (MacKenzie, GPT only):** 0.86–0.95 pp vs 3.04 pp for a
-  Wobbrock transfer baseline. This comes with a structural caveat; see §5 of the paper.
-
-### Exploratory touch models (phone, leave-one-participant-out)
-
-![Held-out phone timing error per participant, and out-of-fold success rate vs target width](results/final-audit-2026-11-07/phone_comparisons.png)
-
-| Timing model | Held-out MAE (ms) | | Accuracy model | Brier ↓ |
-|---|---:|---|---|---:|
-| Finger-Fitts-W-c | 258.41 | | Constant Gaussian | 0.4972 |
-| Shannon Fitts | 258.41 | | Dual Gaussian | 0.4973 |
-| Training condition mean | 262.27 | | **Training width rate** | **0.1550** |
-
-Finger-Fitts picks `c = 0` in all eight folds, so it reduces exactly to Fitts.
-A simple empirical success rate beats both Gaussian accuracy models. Predicting
-a *new person* is much harder than predicting a pooled mean.
-
----
-
-## 🗂️ The data
-
-| Source | Conditions | Observation base | Outcome |
-|---|---:|---|---|
-| ✏️ MacKenzie stylus | 16 | Published Table 1 means | Movement time, error rate |
-| 🖱️ PDD mouse | 8 | 12 participants · 7,732 trajectories | Click-to-click interval |
-| 📱 Collected phone | 6 | 8 participant codes · 720 taps | Pointing interval, hit |
-| 💻 Collected trackpad | 6 | 9 participant codes · 810 taps | Pointing interval, hit |
-| 👆 TouchML *(optional)* | 4 types × 2 postures | 24 participants · 153,600 taps | Touch location, spatial accuracy |
-
-The collected sessions use amplitudes **32 / 48 mm** × widths **4 / 8 / 12 mm**,
-15 attempts each, physically calibrated with a credit card. I built the
-browser collector in [`web/`](web/README.md) for this study.
-
----
-
-## 🔍 Explore the results
-
-[**Open the live explorer →**](https://therealansh.com/projects/fittsbench/)
-
-The interactive explorer in [`benchmark/web/index.html`](benchmark/web/index.html) plots each
-measured human condition mean, the saved LLM predictions (mean and range of the three calls)
-and both Fitts lines: the same-anchor predictive baseline (3 or 5 anchors only) and the
-full-data reference fit. Use it to switch between datasets, models, anchor counts, prompts and
-representations. It reads the final campaign's tables in place from
-`experiments/glm-recheck-2026-11-07/results/`, works offline and makes no model calls.
-
-Serve the **repository root** with any static server. Opening the file directly
-(`file://`) does not work, because browsers block local `fetch` requests:
-
-```sh
-python3 -m http.server 8000
-```
-
-Then open <http://localhost:8000/benchmark/web/>.
-
-Measured timing, error rate and off-grid fit proxies are separate modes. Only held-out
-conditions are scored. Anchors are drawn as open rings and are never scored. The controls
-only offer combinations that exist in the results.
-
-### Automatic website publishing
-
-Push explorer changes to `main` in this repository. The
-[Publish explorer workflow](.github/workflows/publish-explorer.yml) tests the
-source and deployment copy, then updates only `projects/fittsbench/` on the
-`master` branch of `therealansh/therealansh.github.io`. GitHub Pages publishes
-that commit at the live URL above. Changes to `benchmark/web/`, campaign results
-CSVs, the builder or the workflow trigger it; documentation-only changes do not.
-You can also run it manually from the Actions tab.
-
-The website copy is generated; edit the explorer here, not in the website repo.
-The `WEBSITE_DEPLOY_KEY` Actions secret is a deploy key with write access only
-to the website repository. No personal access token is needed. Failed tests
-leave the current website unchanged. Deployment takes a few minutes.
-
-For a local deployment preview, run `python3 scripts/build_explorer.py build/explorer`
-(the output directory must be new), then serve `build/` with a static server.
-
----
-
-## ▶️ Reproduce in four commands
-
-The default reproduction uses **saved model responses**. It runs **offline**,
-makes **no paid calls**, rebuilds the analysis in a fresh directory and checks
-every numerical table against the archived results.
-
-Use **Python 3.14** (pinned, validated environment) and **Node.js 18+** (collector
-tests). Run from this repository's root:
+Run from the repository root with Python 3.14, Make and Node.js 18+ for the collector tests. Installing dependencies needs network access. The analysis uses saved responses and runs offline without API keys or paid calls.
 
 ```sh
 python3.14 -m venv .venv
 .venv/bin/python -m pip install -r requirements.lock
-make verify      # SHA-256 inventory check
-make test        # core + collector test suites
-make reproduce   # full offline rebuild into build/reproduction/
+make verify
+make test
+make reproduce
 ```
 
-Installing dependencies needs internet access; the analysis does not. Both
-historical Python packages use the name `fittsbench`. The commands select the
-correct source directory in separate processes, so **do not** install both as
-editable packages into one environment.
+- `make verify` checks the files listed in [SHA256SUMS](SHA256SUMS).
+- `make test` runs the browser collector, session pipeline, benchmark and archived runner tests.
+- `make reproduce` rebuilds the analysis in `build/reproduction/`. It checks 915 saved responses, compares 23 CSV tables with the archive, and verifies Table 5, the phone sensitivity check and 72 paired intervals.
 
-<details>
-<summary><b>What <code>make reproduce</code> does</b></summary>
+Check `build/reproduction/reproduction-check.json` for the outcome. The interval estimates are in `build/reproduction/deliverables/latex-report/tables/paired_intervals.csv`. A negative difference means the LLM had lower MAE.
 
-It writes only to `build/reproduction/`, leaving archived inputs, runs and results untouched:
-
-1. Verifies the release's SHA-256 inventory.
-2. Rebuilds the 17-session collected-data analysis (1,530 recorded attempts).
-3. Rescores the final 915 saved model-call cells and regenerates their tables and figures.
-4. Recomputes the final audit and exploratory phone comparisons.
-5. Regenerates the analysis tables and figures. Checks Table 5 on fixed test
-   conditions, the phone refit and all 72 paired intervals in Section 5.
-   The intervals are written to `deliverables/latex-report/tables/paired_intervals.csv`
-   inside the reproduction directory. The manuscript itself is edited separately.
-6. Compares 23 CSV tables with the archived values (absolute tolerance 1e-8,
-   relative tolerance 1e-10) and writes `reproduction-check.json`.
-
-Network connections are disabled inside the analysis workers. The command
-refuses to overwrite an existing output directory. To repeat it:
+The script preserves existing output directories. For a second run, choose a fresh path.
 
 ```sh
 .venv/bin/python scripts/reproduce.py --output build/reproduction-second
 ```
 
-The recorded models, routes and prompts are historical observations, not a claim
-that those endpoints remain available. Fresh model calls are stochastic and
-cannot be expected to recreate these response bytes.
-
-</details>
-
 <details>
-<summary><b>Optional: TouchML reproduction</b></summary>
+<summary>Optional TouchML check</summary>
 
-The source archive has no explicit redistribution license, so its raw ZIP and
-SQLite database are not included. All original local data remains in the
-separate private backup. To fetch the exact archive from its official source:
+The archive includes the summary. The raw database is distributed separately. To check the additional CSV, download the dataset and run the analysis again. The downloader checks the archive hash before extraction.
 
 ```sh
 make touchml
 .venv/bin/python scripts/reproduce.py --output build/reproduction-with-touchml
 ```
 
-The fetcher checks the archived SHA-256 before extraction, then validates 153,600
-taps, 384 trials and 24 participants. Reproduction then checks the 24th CSV table
-and reports the TouchML audit as verified. The published numerical summary is
-included even when the raw database is absent. The download URL has not been
-revalidated as part of packaging.
-
 </details>
 
 <details>
-<summary><b>Rebuild the paper and run the collector</b></summary>
+<summary>Compile the seven-page report</summary>
 
-Read `deliverables/latex-report/FittsBench_Project_Report-Ansh.pdf`. After reproducing,
-compile the regenerated source from `build/reproduction/deliverables/latex-report/`:
+The [report source](deliverables/latex-report/) includes the manuscript, bibliography and figures. The offline analysis checks the numbers and regenerates supporting assets. The manuscript is maintained separately. To compile it locally with Tectonic, run
 
 ```sh
+cd deliverables/latex-report
 tectonic FittsBench_Project_Report.tex
 ```
 
-First use may download TeX packages. PDF bytes need not be identical because
-document metadata can vary.
-
-Serve the collector locally:
-
-```sh
-.venv/bin/python -m http.server 8000 --directory web/public
-```
-
-Follow [`web/README.md`](web/README.md) for physical calibration and device pilot
-procedures. This packaging task did not repeat a hardware study.
+The first build may download TeX packages. See the [build notes](deliverables/latex-report/README.md) for XeLaTeX and Overleaf.
 
 </details>
 
----
+## Code structure
 
-## ✅ Audit trail
+The repository has two Python packages named `fittsbench`. The root package processes browser sessions. The package under `benchmark/` evaluates predictions. [The reproduction script](scripts/reproduce.py) runs them in separate processes so each imports the correct package.
 
-| Check | Verified result |
+| Location | What to look for |
 |---|---|
-| 🔒 Frozen provenance | 4,575 manifest hash entries match their source files |
-| 🧩 Completed matrix | 915 unique successful cells; 305 complete three-repeat configurations |
-| 🔗 Prediction integrity | 5,568 condition predictions linked to raw records and source truth |
-| 🧮 Numerical checks | 372 primary-score rows, 144 same-anchor fits and 56 representation/error scores recomputed |
-| 📊 Collected aggregation | All 24 device × condition × variant means recomputed |
-| 👆 Optional source check | TouchML table reproduced from the 153,600-tap database |
-| 🧪 Test suite | 251 core tests; 25 collector tests and 9 subtests |
+| [web/](web/) | Browser tapping task, calibration and session export |
+| [data/](data/) and [fittsbench/](fittsbench/) | Collected sessions, validation, pooling and figures |
+| [benchmark/data/](benchmark/data/) and [benchmark/fittsbench/](benchmark/fittsbench/) | Published data, loaders, example selection, prompts, Fitts fits and scoring |
+| [experiments/glm-recheck-2026-11-07/](experiments/glm-recheck-2026-11-07/) | Final inputs, prompts, saved responses and [scored tables](experiments/glm-recheck-2026-11-07/results/) |
+| [scripts/](scripts/) and [results/](results/) | Reproduction, independent checks, report assets and archived audit |
+| [benchmark/web/](benchmark/web/) | Interactive results explorer |
+| [tests/](tests/) and [benchmark/tests/](benchmark/tests/) | Session, release and benchmark tests |
+| [deliverables/](deliverables/) and [study/](study/) | Report, [pitch](deliverables/FittsBench_3_Minute_Pitch.html), protocol and provenance |
 
-<sub>The main matrix is 6 datasets × 6 models × 4 anchor levels × 2 prompts × 3
-repeats = 864 cells. Off-grid (36), representation (9) and error-rate (6) cells
-bring the total to 915. The cumulative spend ledger, including all earlier and
-failed trials, is about $3.58.</sub>
+See the **[code guide](CODE_STRUCTURE.md)** for individual modules, the execution order and a worked example from Figure 3. Earlier campaigns reuse some responses. Use the final campaign alone when computing scores.
 
----
+## Run the explorer or collector locally
 
-## 📁 What is included
+Serve the repository root so the explorer can load the saved CSV files.
 
-| Location | Contents |
-|---|---|
-| `study/protocol.md` | Audited research plan; later amendments are in campaign records |
-| `study/collected-pipeline.md` | Collected-session schema, timing rules, weighting and audit rules |
-| `heldout-*.json`, `data/heldout/` | Six legacy and eleven v2 session exports, with name-like labels pseudonymized |
-| `data/comparisons/` | Including/excluding sensitivity archives |
-| `benchmark/data/` | MacKenzie table, PDD geometry and 7,732 trial indices, frozen splits and off-grid geometry |
-| `benchmark/fittsbench/`, `benchmark/tests/` | Classical models, benchmark analysis, provider adapters and tests |
-| `fittsbench/`, `tests/` | Collected-session pipeline and tests |
-| `web/` | Browser collector, deployment configuration and 13 behavior checks |
-| `benchmark/web/` | Results explorer for the final campaign, and its data-loading checks |
-| `experiments/` | All seven November campaign folders, frozen inputs, requests, run records and saved results |
-| `benchmark/runs/`, `benchmark/experiments/` | Earlier protocol runs and frozen specifications |
-| `results/final-audit-2026-11-07/` | Archived final audit and phone comparisons |
-| `deliverables/latex-report/` | Final paper PDF, LaTeX source, figures and tables |
-| `study/history/` | Earlier plans and design documents, retained as history |
-| `study/export-provenance.json`, `SHA256SUMS` | Original source digests, export transformations and release integrity |
+```sh
+python3 -m http.server 8000 --bind 127.0.0.1
+```
 
-> [!IMPORTANT]
-> The canonical results are in `experiments/glm-recheck-2026-11-07/results/`.
-> Earlier campaigns contain incomplete runs, failures and superseded records.
-> They are kept as evidence and must **not** be pooled as independent repeats.
-> The final campaign's `superseded_run_ids` controls scoring.
+- Open the [results explorer](http://127.0.0.1:8000/benchmark/web/) to compare predictions with human measurements. The full-data line is a reference fit. Only the line fitted on the revealed examples is a predictive baseline.
+- Open the [tapping task](http://127.0.0.1:8000/web/public/) to try the collector. Follow the [calibration and pilot instructions](web/README.md) before recording data.
 
----
+## Data use
 
-## ⚠️ Data and interpretation
-
-The collected sample mixes legacy, pilot and study sessions. The final campaign
-pools within device with equal participant weighting. The separate
-collected-data pipeline keeps version, purpose and posture groups distinct.
-There are **17 sessions, not necessarily 17 independent people**: the two pilot
-device sessions belong to one person. Phone and trackpad results stay separate.
-
-- All 90 measured attempts per session, **including misses**, stay in the
-  primary analysis. Practice is separate.
-- The exclusion sensitivity removes trackpad session **P-1GJN7I** only (42.2%
-  miss rate). Removing it raises the mean trackpad interval by 24.84 ms and
-  lowers the miss rate from 6.05% to 1.53%. Both variants are reported.
-- With five anchors, the collected design has just **one** held-out condition.
-- PDD timing uses 2 ms per processed sample, inherited from the source paper.
-- Off-grid results use fitted proxies, not measured human ground truth.
-- The phone Finger-Fitts and Dual Gaussian comparisons are exploratory.
-- The benchmark predicts **condition means**. It does not create validated
-  synthetic participants or rule out memorization of published datasets.
-
-**Bottom line:** the results support calibrated LLM estimates as **screening
-aids**. They do not replace measured human data or classical baselines.
-
-See [dataset provenance](benchmark/data/README.md) and
-[release notes](study/RELEASE.md) for source and publication limitations.
-
----
-
-## 📚 Key references
-
-1. MacKenzie, I. S. 1992. Movement time prediction in human-computer interfaces. *Graphics Interface.* [doi](https://doi.org/10.20380/GI1992.17)
-2. Müller, J., Oulasvirta, A., Murray-Smith, R. 2017. Control theoretic models of pointing. *ACM TOCHI* 24(4). [doi](https://doi.org/10.1145/3121431)
-3. Wobbrock, J. O. et al. 2008. An error model for pointing based on Fitts' law. *CHI.* [doi](https://doi.org/10.1145/1357054.1357306)
-4. Bi, X., Li, Y., Zhai, S. 2013. FFitts law: Modeling finger touch with Fitts' law. *CHI.* [doi](https://doi.org/10.1145/2470654.2466180)
-5. Bi, X., Zhai, S. 2016. Predicting finger-touch accuracy based on the Dual Gaussian Distribution Model. *UIST.* [doi](https://doi.org/10.1145/2984511.2984546)
-6. Buschek, D., Alt, F. 2015. TouchML. *IUI.* [dataset](https://www.medien.ifi.lmu.de/touchml/)
-
-The full reference list is in the [paper](deliverables/latex-report/FittsBench_Project_Report-Ansh.pdf).
-
----
-
-## 📢 Publication status
-
-The study repository is [therealansh/fittsbench](https://github.com/therealansh/fittsbench).
-The private workspace backup is not part of this repository. No blanket license
-is assigned on behalf of the author or third-party data owners. The recorded
-consent permits course-project use. It does not explicitly grant permission for
-unrestricted public redistribution. Confirm participant-data publication
-permission before publishing. Pseudonymization is not a claim of complete
-anonymization.
+The recorded consent covers course-project use. Confirm permission before redistributing participant data. Participant codes are pseudonyms and may repeat across sessions. Third-party datasets retain their own terms. See the [release notes](study/RELEASE.md) and [report references](deliverables/latex-report/references.bib).
